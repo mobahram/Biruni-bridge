@@ -449,7 +449,7 @@ def hub_main(lang: str, wa: str) -> str:
     cards = []
     seen = set()
     for item in DATA["hub_items"]:
-        href = f"/{lang}/cost-of-treatment/{item['slug']}/"
+        href = item.get("href_" + lang) or f"/{lang}/cost-of-treatment/{item['slug']}/"
         name = item["ar"] if lang == "ar" else item["en"]
         price = item["price_ar"] if lang == "ar" else item["price_en"]
         rows.append(f'<tr><th><a href="{href}">{name}</a></th><td><span dir="ltr">{price}</span></td></tr>')

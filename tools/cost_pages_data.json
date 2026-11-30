@@ -86,7 +86,9 @@
       "ar": "زراعة نخاع العظم",
       "en": "Bone marrow transplant",
       "price_ar": "ابتداءً من 15,000 يورو",
-      "price_en": "From EUR 15,000"
+      "price_en": "From EUR 15,000",
+      "href_ar": "/ar/bone-marrow-transplant-cost-turkey/",
+      "href_en": "/en/bone-marrow-transplant-cost-turkey/"
     },
     {
       "slug": "robotic-cardiac-surgery",
@@ -946,56 +948,6 @@
           "a_ar": "تواصل مع فريق بيروني لنحدد الباقة المناسبة ونضع عرضا مكتوبا.",
           "q_en": "How do I book a health check up?",
           "a_en": "Contact the Biruni team so we can agree the right package and prepare a written quote."
-        }
-      ]
-    },
-    {
-      "slug": "bone-marrow-transplant",
-      "path": "cost-of-treatment/bone-marrow-transplant/",
-      "title_ar": "سعر زراعة نخاع العظم في تركيا | بيروني بريدج",
-      "title_en": "Bone marrow transplant price in Turkey | Biruni Bridge",
-      "desc_ar": "سعر زراعة نخاع العظم في بيروني بريدج بإسطنبول ابتداءً من 15,000 يورو. لا توجد هنا أسعار لدول أخرى لعدم توفر مصدر منشور لنفس النطاق. السعر يُؤكد كتابة.",
-      "desc_en": "Bone marrow transplant at Biruni Bridge in Istanbul starts from EUR 15,000. Other country prices are omitted; no published source is used for that scope.",
-      "h1_ar": "سعر زراعة نخاع العظم في تركيا",
-      "h1_en": "Bone marrow transplant price in Turkey",
-      "pill_ar": "زراعة النخاع",
-      "pill_en": "Bone marrow transplant",
-      "lede_ar": "نحن في بيروني بريدج، بالتنسيق مع فريق مستشفى بيروني، نبدأ سعر زراعة نخاع العظم من 15,000 يورو. هذا سعر ابتداءً للفئة، من دون تقسيم منشور هنا بين الزراعة الذاتية والزراعة من متبرع.",
-      "lede_en": "We at Biruni Bridge, in coordination with the Biruni Hospital team, start bone marrow transplant from EUR 15,000. This is a starting category price, with no published split here between autologous and donor transplants.",
-      "price_ar": "ابتداءً من 15,000 يورو",
-      "price_en": "From EUR 15,000",
-      "cover_ar": "السعر النهائي يُؤكد في عرض مكتوب بعد مراجعة الملف الطبي ونوع الزراعة المناسب.",
-      "cover_en": "The final price is confirmed in a written quote after your medical file is reviewed and the appropriate transplant type is agreed.",
-      "gap_ar": "لم نضع أسعارا لدول أخرى في هذه الصفحة لأننا لم نعتمد مصدرا منشورا يقارن نفس نطاق الخدمة.",
-      "gap_en": "We do not list other country prices on this page because we do not have a published source for the same service scope.",
-      "related": [
-        {
-          "ar": "/ar/bone-marrow-transplant-turkey/",
-          "en": "/en/bone-marrow-transplant-turkey/",
-          "ar_l": "زراعة نخاع العظم في تركيا",
-          "en_l": "Bone marrow transplant in Turkey"
-        }
-      ],
-      "rows": [],
-      "sources": [],
-      "faqs": [
-        {
-          "q_ar": "كم يبلغ سعر زراعة نخاع العظم؟",
-          "a_ar": "يبدأ السعر من 15,000 يورو. السعر النهائي يُؤكد في عرض مكتوب بعد مراجعة الملف الطبي.",
-          "q_en": "How much is a bone marrow transplant?",
-          "a_en": "The starting price is EUR 15,000. The final price is confirmed in a written quote after your medical file is reviewed."
-        },
-        {
-          "q_ar": "هل يختلف سعر الزراعة الذاتية عن الزراعة من متبرع؟",
-          "a_ar": "الخطة تحدد النوع بعد مراجعة الملف. الرقم المنشور هنا سعر ابتداءً للفئة من دون تقسيم منشور بين النوعين.",
-          "q_en": "Does an autologous transplant cost a different amount from a donor transplant?",
-          "a_en": "The plan sets the type after the file is reviewed. The figure published here is a starting category price, with no published split between the two types."
-        },
-        {
-          "q_ar": "كيف أحصل على عرض لحالتي؟",
-          "a_ar": "تواصل مع فريق بيروني وأرسل ملفك الطبي.",
-          "q_en": "How do I get a quote for my case?",
-          "a_en": "Contact the Biruni team and send your medical file."
         }
       ]
     },
