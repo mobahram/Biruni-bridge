@@ -1,0 +1,1093 @@
+{
+  "hub": {
+    "slug": "",
+    "path": "cost-of-treatment/",
+    "title_ar": "أسعار العلاج في إسطنبول مقارنة بالدول | بيروني بريدج",
+    "title_en": "Treatment prices in Istanbul compared | Biruni Bridge",
+    "desc_ar": "أسعار العلاج في بيروني بريدج بإسطنبول ابتداءً من قيم منشورة، مع مقارنة بمصادر في بريطانيا وأمريكا. السعر النهائي يُؤكد في عرض مكتوب بعد مراجعة الملف.",
+    "desc_en": "Starting prices at Biruni Bridge in Istanbul, shown beside published UK and US figures. The final price is confirmed in a written quote after file review.",
+    "h1_ar": "أسعار العلاج في إسطنبول مقارنة بالدول",
+    "h1_en": "Treatment prices in Istanbul compared with other countries",
+    "lede_ar": "نحن في بيروني بريدج، بالتنسيق مع فريق مستشفى بيروني، ننشر هنا أسعارا ابتداءً من قيم معتمدة لكل علاج، وإلى جانبها أرقام منشورة من مصادر في المملكة المتحدة والولايات المتحدة حين يتوفر مصدر نعتمده. السعر النهائي يُؤكد في عرض مكتوب بعد مراجعة الملف الطبي.",
+    "lede_en": "We at Biruni Bridge, in coordination with the Biruni Hospital team, publish starting prices for each treatment, shown beside published figures from the United Kingdom and the United States when we have a source we can cite. The final price is confirmed in a written quote after your medical file is reviewed."
+  },
+  "ecb": {
+    "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+    "ar": "أسعار الصرف التقريبية وفق نشرة البنك المركزي الأوروبي بتاريخ 30 نوفمبر 2026: 1 يورو = 1.0894 دولار = 0.83490 جنيه إسترليني. المبالغ المحولة تقريبية للعرض فقط، والسعر المعتمد هو المبلغ المنشور بعملته الأصلية.",
+    "en": "Approximate exchange rates from the European Central Bank reference rates dated 30 November 2026: 1 EUR = 1.0894 USD = 0.83490 GBP. Converted amounts are for display only; the published figure in its original currency is the one we cite."
+  },
+  "hub_items": [
+    {
+      "slug": "ivf",
+      "ar": "أطفال الأنابيب",
+      "en": "IVF",
+      "price_ar": "ابتداءً من 1,500 يورو",
+      "price_en": "From EUR 1,500"
+    },
+    {
+      "slug": "knee-replacement",
+      "ar": "تغيير مفصل الركبة",
+      "en": "Knee replacement",
+      "price_ar": "ابتداءً من 6,000 يورو",
+      "price_en": "From EUR 6,000"
+    },
+    {
+      "slug": "knee-replacement",
+      "ar": "تغيير مفصل الركبة الروبوتي",
+      "en": "Robotic knee replacement",
+      "price_ar": "ابتداءً من 10,000 يورو",
+      "price_en": "From EUR 10,000",
+      "anchor": "robotic"
+    },
+    {
+      "slug": "hip-replacement",
+      "ar": "تغيير مفصل الورك الروبوتي",
+      "en": "Robotic hip replacement",
+      "price_ar": "ابتداءً من 8,000 يورو",
+      "price_en": "From EUR 8,000"
+    },
+    {
+      "slug": "cabg",
+      "ar": "جراحة مجازة القلب",
+      "en": "Heart bypass surgery",
+      "price_ar": "ابتداءً من 7,500 يورو",
+      "price_en": "From EUR 7,500"
+    },
+    {
+      "slug": "robotic-prostate-surgery",
+      "ar": "جراحة البروستاتا الروبوتية",
+      "en": "Robotic prostate surgery",
+      "price_ar": "ابتداءً من 12,500 يورو",
+      "price_en": "From EUR 12,500"
+    },
+    {
+      "slug": "lu-177-psma",
+      "ar": "علاج Lu 177 PSMA",
+      "en": "Lu 177 PSMA treatment",
+      "price_ar": "ابتداءً من 4,250 يورو",
+      "price_en": "From EUR 4,250"
+    },
+    {
+      "slug": "hair-transplant",
+      "ar": "زراعة الشعر",
+      "en": "Hair transplant",
+      "price_ar": "ابتداءً من 2,000 دولار",
+      "price_en": "From USD 2,000"
+    },
+    {
+      "slug": "check-up",
+      "ar": "الفحص الطبي الشامل",
+      "en": "Health check up",
+      "price_ar": "ابتداءً من 450 دولارا",
+      "price_en": "From USD 450"
+    },
+    {
+      "slug": "bone-marrow-transplant",
+      "ar": "زراعة نخاع العظم",
+      "en": "Bone marrow transplant",
+      "price_ar": "ابتداءً من 15,000 يورو",
+      "price_en": "From EUR 15,000",
+      "href_ar": "/ar/bone-marrow-transplant-cost-turkey/",
+      "href_en": "/en/bone-marrow-transplant-cost-turkey/"
+    },
+    {
+      "slug": "robotic-cardiac-surgery",
+      "ar": "جراحة القلب الروبوتية",
+      "en": "Robotic heart surgery",
+      "price_ar": "ابتداءً من 20,000 يورو",
+      "price_en": "From EUR 20,000"
+    },
+    {
+      "slug": "heart-valve",
+      "ar": "علاج صمامات القلب",
+      "en": "Heart valve treatment",
+      "price_ar": "ابتداءً من 12,500 يورو",
+      "price_en": "From EUR 12,500"
+    },
+    {
+      "slug": "endoscopic-disc-surgery",
+      "ar": "جراحة الديسك بالمنظار",
+      "en": "Endoscopic disc surgery",
+      "price_ar": "ابتداءً من 4,750 يورو",
+      "price_en": "From EUR 4,750"
+    }
+  ],
+  "treatments": [
+    {
+      "slug": "ivf",
+      "path": "cost-of-treatment/ivf/",
+      "title_ar": "سعر أطفال الأنابيب في تركيا | بيروني بريدج",
+      "title_en": "IVF price in Turkey compared | Biruni Bridge",
+      "desc_ar": "سعر أطفال الأنابيب في بيروني بريدج بإسطنبول ابتداءً من 1,500 يورو، مع أسعار منشورة في بريطانيا وأمريكا. السعر النهائي يُؤكد في عرض مكتوب بعد مراجعة الملف.",
+      "desc_en": "IVF at Biruni Bridge in Istanbul starts from EUR 1,500, shown beside published UK and US prices. The final price is confirmed in a written quote.",
+      "h1_ar": "سعر أطفال الأنابيب في تركيا",
+      "h1_en": "IVF price in Turkey",
+      "pill_ar": "أطفال الأنابيب",
+      "pill_en": "IVF",
+      "lede_ar": "نحن في بيروني بريدج، بالتنسيق مع فريق مستشفى بيروني، نبدأ سعر دورة أطفال الأنابيب من 1,500 يورو. في الجدول أدناه أرقام منشورة لدورة واحدة في بريطانيا والولايات المتحدة، مع بيان ما يشمله كل رقم وما لا يشمله.",
+      "lede_en": "We at Biruni Bridge, in coordination with the Biruni Hospital team, start an IVF cycle from EUR 1,500. The table below shows published figures for one cycle in the United Kingdom and the United States, with the scope of each figure stated clearly.",
+      "price_ar": "ابتداءً من 1,500 يورو",
+      "price_en": "From EUR 1,500",
+      "cover_ar": "السعر المنشور هنا هو سعر ابتداءً لدورة أطفال الأنابيب في إسطنبول. قد يحتاج بعض المرضى أكثر من دورة، وقد تضاف أدوية أو إجراءات بحسب الخطة. السعر النهائي يُؤكد في عرض مكتوب بعد مراجعة الملف الطبي.",
+      "cover_en": "The figure published here is a starting price for an IVF cycle in Istanbul. Some patients need more than one cycle, and medicines or added procedures may apply according to the plan. The final price is confirmed in a written quote after your medical file is reviewed.",
+      "related": [
+        {
+          "ar": "/ar/medical-centers/ivf/",
+          "en": "/en/medical-centers/ivf/",
+          "ar_l": "مركز أطفال الأنابيب",
+          "en_l": "IVF centre"
+        }
+      ],
+      "rows": [
+        {
+          "code": "TR",
+          "hl": true,
+          "eur": 1500,
+          "name_ar": "بيروني بريدج، إسطنبول",
+          "name_en": "Biruni Bridge, Istanbul",
+          "price_ar": "ابتداءً من 1,500 يورو",
+          "price_en": "From EUR 1,500",
+          "eq_ar": "",
+          "eq_en": "",
+          "scope_ar": "سعر ابتداءً لدورة أطفال الأنابيب.",
+          "scope_en": "Starting price for one IVF cycle."
+        },
+        {
+          "code": "UK",
+          "hl": false,
+          "eur": 4731,
+          "name_ar": "المملكة المتحدة",
+          "name_en": "United Kingdom",
+          "price_ar": "ابتداءً من 3,950 جنيها",
+          "price_en": "From GBP 3,950",
+          "eq_ar": "نحو 4,731 يورو",
+          "eq_en": "About EUR 4,731",
+          "scope_ar": "سعر قائمة منشور لدورة أطفال الأنابيب، من دون الأدوية.",
+          "scope_en": "Published list price for an IVF cycle, excluding drugs."
+        },
+        {
+          "code": "US",
+          "hl": false,
+          "eur": 18359,
+          "name_ar": "الولايات المتحدة",
+          "name_en": "United States",
+          "price_ar": "من 15,000 إلى 25,000 دولار",
+          "price_en": "USD 15,000 to 25,000",
+          "eq_ar": "نحو 13,769 إلى 22,948 يورو",
+          "eq_en": "About EUR 13,769 to 22,948",
+          "scope_ar": "تقدير منشور لدورة واحدة في رأي لجنة الجمعية الأمريكية للطب الإنجابي لعام 2025.",
+          "scope_en": "Published estimate for a single cycle in the 2025 ASRM committee opinion."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://mft.nhs.uk/app/uploads/sites/4/2026/09/New-Price-List-September-2026.pdf-006.pdf",
+          "ar": "قائمة أسعار مستشفى سانت ماري (خدمة الصحة الوطنية) اعتبارا من 1 سبتمبر 2026: دورة أطفال الأنابيب 3,950 جنيها، من دون الأدوية.",
+          "en": "Saint Mary's Hospital (NHS) price list from 1 September 2026: IVF cycle GBP 3,950, excluding drugs."
+        },
+        {
+          "url": "https://www.bournhall.co.uk/our-prices/",
+          "ar": "أسعار بورن هول المنشورة: دورة أطفال الأنابيب 4,495 جنيها.",
+          "en": "Bourn Hall published prices: IVF cycle GBP 4,495."
+        },
+        {
+          "url": "https://carefertility.com/hubfs/Fee%20Schedules/Fee%20Schedule%202026%20-Care%20Fertility%20Group%201.pdf",
+          "ar": "جدول رسوم Care Fertility لعام 2026 اعتبارا من 1 يناير 2026: الدورة 4,950 جنيها، والأدوية من 1,121 إلى 2,973 جنيها.",
+          "en": "Care Fertility 2026 fee schedule from 1 January 2026: cycle GBP 4,950, drugs GBP 1,121 to 2,973."
+        },
+        {
+          "url": "https://www.asrm.org/practice-guidance/practice-committee-documents/improving-access-to-care-and-delivery-to-marginalized-and-vulnerable-populations-a-committee-opinion-2025/",
+          "ar": "رأي لجنة الجمعية الأمريكية للطب الإنجابي (2025): تكلفة الدورة الواحدة من 15,000 إلى 25,000 دولار. نُشر في Fertil Steril 2025, volume 124, pages 974 to 984.",
+          "en": "ASRM committee opinion (2025): a single IVF cycle can cost USD 15,000 to 25,000. Fertil Steril 2025, volume 124, pages 974 to 984."
+        },
+        {
+          "url": "https://www.thefertilityindex.com/research/us-ivf-prices",
+          "ar": "مؤشر الخصوبة (The Fertility Index)، تحديث 30 أكتوبر 2026: الوسيط الحسابي للسعر المنشور لدى 175 عيادة أمريكية تنشر سعر الدورة هو 13,125 دولارا. هذا وسيط للأسعار المعلنة، وليس فاتورة كاملة، وقد لا يشمل الأدوية.",
+          "en": "The Fertility Index, updated 30 October 2026: median published price among 175 US clinics that list a cycle price is USD 13,125. This is a median of published prices, not a full bill, and may exclude medicines."
+        }
+      ],
+      "faqs": [
+        {
+          "q_ar": "كم يبلغ سعر أطفال الأنابيب في بيروني بريدج؟",
+          "a_ar": "يبدأ السعر من 1,500 يورو لدورة أطفال الأنابيب في إسطنبول. السعر النهائي يُؤكد في عرض مكتوب بعد مراجعة الملف الطبي.",
+          "q_en": "How much is IVF at Biruni Bridge?",
+          "a_en": "The starting price is EUR 1,500 for an IVF cycle in Istanbul. The final price is confirmed in a written quote after your medical file is reviewed."
+        },
+        {
+          "q_ar": "هل يشمل الرقم المنشور الأدوية؟",
+          "a_ar": "سعر بيروني بريدج هو سعر ابتداءً للدورة. بعض الأرقام البريطانية المنشورة في المصادر تُذكر صراحة من دون الأدوية، ونبيّن ذلك في الجدول.",
+          "q_en": "Does the published figure include medicines?",
+          "a_en": "The Biruni Bridge figure is a starting cycle price. Some published UK list prices in the sources are stated excluding drugs, and that scope is shown in the table."
+        },
+        {
+          "q_ar": "لماذا تختلف الأرقام بين الدول؟",
+          "a_ar": "كل رقم مأخوذ من مصدره المنشور، ونطاق الخدمة قد يختلف: دورة واحدة أو قائمة أسعار من دون أدوية أو تقدير لدورة كاملة. لذلك نعرض الرقم مع نطاقه لا كفاتورة واحدة متماثلة.",
+          "q_en": "Why do the country figures differ?",
+          "a_en": "Each figure comes from its published source, and the scope may differ: one cycle, a list price excluding drugs, or an estimate for a full cycle. We show the figure with its scope, not as an identical bill."
+        },
+        {
+          "q_ar": "كيف أحصل على عرض لحالتي؟",
+          "a_ar": "تواصل مع فريق بيروني وأرسل ملفك الطبي. نراجع الحالة بالتنسيق مع فريق مستشفى بيروني ونضع عرضا مكتوبا.",
+          "q_en": "How do I get a quote for my case?",
+          "a_en": "Contact the Biruni team and send your medical file. We review the case in coordination with the Biruni Hospital team and prepare a written quote."
+        }
+      ]
+    },
+    {
+      "slug": "knee-replacement",
+      "path": "cost-of-treatment/knee-replacement/",
+      "title_ar": "سعر تغيير مفصل الركبة في تركيا | بيروني بريدج",
+      "title_en": "Knee replacement price in Turkey | Biruni Bridge",
+      "desc_ar": "سعر تغيير مفصل الركبة في بيروني بريدج بإسطنبول ابتداءً من 6,000 يورو، والروبوتي من 10,000 يورو، مع مصادر منشورة في بريطانيا والولايات المتحدة.",
+      "desc_en": "Knee replacement at Biruni Bridge in Istanbul starts from EUR 6,000, and robotic knee surgery from EUR 10,000, beside published UK and US figures.",
+      "h1_ar": "سعر تغيير مفصل الركبة في تركيا",
+      "h1_en": "Knee replacement price in Turkey",
+      "pill_ar": "جراحة العظام",
+      "pill_en": "Orthopedics",
+      "lede_ar": "نحن في بيروني بريدج، بالتنسيق مع فريق مستشفى بيروني، نبدأ سعر تغيير مفصل الركبة من 6,000 يورو، وسعر الجراحة الروبوتية للركبة من 10,000 يورو. الأرقام البريطانية والأمريكية أدناه لباقات أو حلقات علاجية منشورة، وقد لا تكون للجراحة الروبوتية.",
+      "lede_en": "We at Biruni Bridge, in coordination with the Biruni Hospital team, start knee replacement from EUR 6,000, and robotic knee surgery from EUR 10,000. The UK and US figures below are published standard packages or insurance episodes, and may not be for robotic surgery.",
+      "price_ar": "ابتداءً من 6,000 يورو",
+      "price_en": "From EUR 6,000",
+      "extra_price_ar": "الجراحة الروبوتية للركبة ابتداءً من 10,000 يورو.",
+      "extra_price_en": "Robotic knee surgery starts from EUR 10,000.",
+      "cover_ar": "السعر النهائي يُؤكد في عرض مكتوب بعد مراجعة الملف الطبي، وفق نوع المفصل والخطة الجراحية.",
+      "cover_en": "The final price is confirmed in a written quote after your medical file is reviewed, according to the implant and surgical plan.",
+      "related": [
+        {
+          "ar": "/ar/medical-centers/orthopedics/",
+          "en": "/en/medical-centers/orthopedics/",
+          "ar_l": "مركز جراحة العظام",
+          "en_l": "Orthopedics centre"
+        }
+      ],
+      "rows": [
+        {
+          "code": "TR",
+          "hl": true,
+          "eur": 6000,
+          "name_ar": "بيروني بريدج، إسطنبول",
+          "name_en": "Biruni Bridge, Istanbul",
+          "price_ar": "ابتداءً من 6,000 يورو",
+          "price_en": "From EUR 6,000",
+          "eq_ar": "",
+          "eq_en": "",
+          "scope_ar": "سعر ابتداءً لتغيير مفصل الركبة. الجراحة الروبوتية ابتداءً من 10,000 يورو.",
+          "scope_en": "Starting price for knee replacement. Robotic knee surgery starts from EUR 10,000."
+        },
+        {
+          "code": "UK",
+          "hl": false,
+          "eur": 19510,
+          "name_ar": "المملكة المتحدة",
+          "name_en": "United Kingdom",
+          "price_ar": "من 14,341 إلى 18,236 جنيها",
+          "price_en": "GBP 14,341 to 18,236",
+          "eq_ar": "نحو 17,177 إلى 21,842 يورو",
+          "eq_en": "About EUR 17,177 to 21,842",
+          "scope_ar": "متوسط أسعار الباقات ذات الدفع المباشر المنشورة لدى PHIN، بيانات مارس 2026، لباقات قياسية وليست بالضرورة روبوتية.",
+          "scope_en": "PHIN published average self pay package prices, March 2026 data, for standard packages, not necessarily robotic."
+        },
+        {
+          "code": "US",
+          "hl": false,
+          "eur": 41225,
+          "name_ar": "الولايات المتحدة",
+          "name_en": "United States",
+          "price_ar": "44,911 دولارا في المتوسط",
+          "price_en": "USD 44,911 on average",
+          "eq_ar": "نحو 41,225 يورو",
+          "eq_en": "About EUR 41,225",
+          "scope_ar": "متوسط تكلفة حلقة العلاج للتأمين التجاري وفق تحليل Claritev كما نُشر في D Magazine عام 2025. هذا ليس سعر دفع مباشر للمريض.",
+          "scope_en": "Average commercial insurance episode cost from a Claritev analysis, as published in D Magazine in 2025. This is not a patient self pay price."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.phin.org.uk/help/average-package-prices",
+          "ar": "PHIN: متوسط أسعار باقات تغيير مفصل الركبة ذات الدفع المباشر من 14,341 إلى 18,236 جنيها. البيانات لمارس 2026، وحدّثت الصفحة في 22 أبريل 2026.",
+          "en": "PHIN: average self pay knee replacement packages GBP 14,341 to 18,236. Data for March 2026; page updated 22 April 2026."
+        },
+        {
+          "url": "https://www.dmagazine.com/healthcare-business/2025/05/how-much-is-a-joint-replacement-in-north-texas/",
+          "ar": "D Magazine، 6 مايو 2025، نقلًا عن تحليل Claritev: المتوسط الوطني لحلقة تغيير مفصل الركبة في التأمين التجاري 44,911 دولارا، ويشمل المنشأة والزرعة والتخدير والجراحة.",
+          "en": "D Magazine, 6 May 2025, reporting a Claritev analysis: national average commercial insurance episode for knee replacement is USD 44,911, including facility, implant, anesthesia, and surgery."
+        }
+      ],
+      "faqs": [
+        {
+          "q_ar": "كم يبلغ سعر تغيير مفصل الركبة؟",
+          "a_ar": "يبدأ السعر من 6,000 يورو، وتبدأ الجراحة الروبوتية للركبة من 10,000 يورو. السعر النهائي يُؤكد في عرض مكتوب بعد مراجعة الملف الطبي.",
+          "q_en": "How much is knee replacement?",
+          "a_en": "The starting price is EUR 6,000, and robotic knee surgery starts from EUR 10,000. The final price is confirmed in a written quote after your medical file is reviewed."
+        },
+        {
+          "q_ar": "هل أرقام بريطانيا وأمريكا للجراحة الروبوتية؟",
+          "a_ar": "لا. الأرقام المنشورة هناك لباقات قياسية أو لحلقات تأمين تجاري، وقد لا تشمل الجراحة الروبوتية. نبيّن ذلك بجانب كل رقم.",
+          "q_en": "Are the UK and US figures for robotic surgery?",
+          "a_en": "No. Those published figures are for standard packages or commercial insurance episodes, and may not include robotic surgery. That scope is stated beside each figure."
+        },
+        {
+          "q_ar": "ماذا يعني رقم الولايات المتحدة؟",
+          "a_ar": "هو متوسط تكلفة الحلقة العلاجية التي يدفعها التأمين التجاري، وليس سعر دفع مباشر يسدده المريض من جيبه.",
+          "q_en": "What does the United States figure mean?",
+          "a_en": "It is an average episode cost paid by commercial insurance, not a self pay price paid by the patient."
+        },
+        {
+          "q_ar": "كيف أحصل على عرض لحالتي؟",
+          "a_ar": "تواصل مع فريق بيروني وأرسل ملفك الطبي لنضع عرضا مكتوبا بالتنسيق مع فريق مستشفى بيروني.",
+          "q_en": "How do I get a quote for my case?",
+          "a_en": "Contact the Biruni team and send your medical file so we can prepare a written quote in coordination with the Biruni Hospital team."
+        }
+      ]
+    },
+    {
+      "slug": "hip-replacement",
+      "path": "cost-of-treatment/hip-replacement/",
+      "title_ar": "سعر تغيير مفصل الورك الروبوتي في تركيا | بيروني بريدج",
+      "title_en": "Robotic hip replacement price | Biruni Bridge",
+      "desc_ar": "سعر تغيير مفصل الورك الروبوتي في بيروني بريدج بإسطنبول ابتداءً من 8,000 يورو، مع باقات منشورة في بريطانيا وأمريكا. السعر النهائي يُؤكد في عرض مكتوب.",
+      "desc_en": "Robotic hip replacement at Biruni Bridge in Istanbul starts from EUR 8,000, shown beside published package figures in the UK and the US after file review.",
+      "h1_ar": "سعر تغيير مفصل الورك الروبوتي في تركيا",
+      "h1_en": "Robotic hip replacement price in Turkey",
+      "pill_ar": "جراحة العظام",
+      "pill_en": "Orthopedics",
+      "lede_ar": "نحن في بيروني بريدج، بالتنسيق مع فريق مستشفى بيروني، نبدأ سعر تغيير مفصل الورك الروبوتي من 8,000 يورو. أرقام بريطانيا أدناه لباقات قياسية منشورة، ورقم الولايات المتحدة لحلقة تأمين تجاري، وليست بالضرورة للجراحة الروبوتية.",
+      "lede_en": "We at Biruni Bridge, in coordination with the Biruni Hospital team, start robotic hip replacement from EUR 8,000. The UK figures below are published standard packages, and the US figure is a commercial insurance episode, not necessarily for robotic surgery.",
+      "price_ar": "ابتداءً من 8,000 يورو",
+      "price_en": "From EUR 8,000",
+      "cover_ar": "السعر النهائي يُؤكد في عرض مكتوب بعد مراجعة الملف الطبي.",
+      "cover_en": "The final price is confirmed in a written quote after your medical file is reviewed.",
+      "related": [
+        {
+          "ar": "/ar/medical-centers/orthopedics/",
+          "en": "/en/medical-centers/orthopedics/",
+          "ar_l": "مركز جراحة العظام",
+          "en_l": "Orthopedics centre"
+        }
+      ],
+      "rows": [
+        {
+          "code": "TR",
+          "hl": true,
+          "eur": 8000,
+          "name_ar": "بيروني بريدج، إسطنبول",
+          "name_en": "Biruni Bridge, Istanbul",
+          "price_ar": "ابتداءً من 8,000 يورو",
+          "price_en": "From EUR 8,000",
+          "eq_ar": "",
+          "eq_en": "",
+          "scope_ar": "سعر ابتداءً لتغيير مفصل الورك الروبوتي.",
+          "scope_en": "Starting price for robotic hip replacement."
+        },
+        {
+          "code": "UK",
+          "hl": false,
+          "eur": 18797,
+          "name_ar": "المملكة المتحدة",
+          "name_en": "United Kingdom",
+          "price_ar": "من 13,847 إلى 17,540 جنيها",
+          "price_en": "GBP 13,847 to 17,540",
+          "eq_ar": "نحو 16,585 إلى 21,009 يورو",
+          "eq_en": "About EUR 16,585 to 21,009",
+          "scope_ar": "متوسط أسعار الباقات ذات الدفع المباشر المنشورة لدى PHIN، بيانات مارس 2026، لباقات قياسية وليست بالضرورة روبوتية.",
+          "scope_en": "PHIN published average self pay package prices, March 2026 data, for standard packages, not necessarily robotic."
+        },
+        {
+          "code": "US",
+          "hl": false,
+          "eur": 42225,
+          "name_ar": "الولايات المتحدة",
+          "name_en": "United States",
+          "price_ar": "46,000 دولار في المتوسط",
+          "price_en": "USD 46,000 on average",
+          "eq_ar": "نحو 42,225 يورو",
+          "eq_en": "About EUR 42,225",
+          "scope_ar": "متوسط تكلفة حلقة العلاج للتأمين التجاري وفق تحليل Claritev كما نُشر في D Magazine عام 2025. هذا ليس سعر دفع مباشر للمريض.",
+          "scope_en": "Average commercial insurance episode cost from a Claritev analysis, as published in D Magazine in 2025. This is not a patient self pay price."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.phin.org.uk/help/average-package-prices",
+          "ar": "PHIN: متوسط أسعار باقات تغيير مفصل الورك ذات الدفع المباشر من 13,847 إلى 17,540 جنيها. البيانات لمارس 2026، وحدّثت الصفحة في 22 أبريل 2026.",
+          "en": "PHIN: average self pay hip replacement packages GBP 13,847 to 17,540. Data for March 2026; page updated 22 April 2026."
+        },
+        {
+          "url": "https://www.dmagazine.com/healthcare-business/2025/05/how-much-is-a-joint-replacement-in-north-texas/",
+          "ar": "D Magazine، 6 مايو 2025، نقلًا عن تحليل Claritev: المتوسط الوطني لحلقة تغيير مفصل الورك في التأمين التجاري 46,000 دولار.",
+          "en": "D Magazine, 6 May 2025, reporting a Claritev analysis: national average commercial insurance episode for total hip replacement is USD 46,000."
+        }
+      ],
+      "faqs": [
+        {
+          "q_ar": "كم يبلغ سعر تغيير مفصل الورك الروبوتي؟",
+          "a_ar": "يبدأ السعر من 8,000 يورو. السعر النهائي يُؤكد في عرض مكتوب بعد مراجعة الملف الطبي.",
+          "q_en": "How much is robotic hip replacement?",
+          "a_en": "The starting price is EUR 8,000. The final price is confirmed in a written quote after your medical file is reviewed."
+        },
+        {
+          "q_ar": "هل أرقام الدول الأخرى للجراحة الروبوتية؟",
+          "a_ar": "ليست بالضرورة كذلك. باقات PHIN قياسية، ورقم الولايات المتحدة لحلقة تأمين تجاري.",
+          "q_en": "Are the other country figures for robotic surgery?",
+          "a_en": "Not necessarily. The PHIN packages are standard, and the United States figure is a commercial insurance episode."
+        },
+        {
+          "q_ar": "كيف أحصل على عرض لحالتي؟",
+          "a_ar": "تواصل مع فريق بيروني وأرسل ملفك الطبي.",
+          "q_en": "How do I get a quote for my case?",
+          "a_en": "Contact the Biruni team and send your medical file."
+        }
+      ]
+    },
+    {
+      "slug": "cabg",
+      "path": "cost-of-treatment/cabg/",
+      "title_ar": "سعر جراحة مجازة القلب في تركيا | بيروني بريدج",
+      "title_en": "Heart bypass surgery price in Turkey | Biruni Bridge",
+      "desc_ar": "سعر جراحة مجازة القلب في بيروني بريدج بإسطنبول ابتداءً من 7,500 يورو، مع باقة مستشفى منشورة في بريطانيا وتكلفة مستشفى منشورة في الولايات المتحدة.",
+      "desc_en": "Heart bypass surgery at Biruni Bridge in Istanbul starts from EUR 7,500, shown beside a published UK hospital package and a US hospital cost figure.",
+      "h1_ar": "سعر جراحة مجازة القلب في تركيا",
+      "h1_en": "Heart bypass surgery price in Turkey",
+      "pill_ar": "جراحة القلب",
+      "pill_en": "Cardiac surgery",
+      "lede_ar": "نحن في بيروني بريدج، بالتنسيق مع فريق مستشفى بيروني، نبدأ سعر جراحة مجازة الشرايين التاجية من 7,500 يورو. الرقم البريطاني أدناه باقة مستشفى منشورة، وقد تُضاف إليها أتعاب الاستشاري. الرقم الأمريكي متوسط تكلفة مستشفى منشور، من دون أتعاب الطبيب.",
+      "lede_en": "We at Biruni Bridge, in coordination with the Biruni Hospital team, start coronary artery bypass surgery from EUR 7,500. The UK figure below is a published hospital package, and consultant fees may be added. The US figure is a published average hospital cost, excluding physician fees.",
+      "price_ar": "ابتداءً من 7,500 يورو",
+      "price_en": "From EUR 7,500",
+      "cover_ar": "السعر النهائي يُؤكد في عرض مكتوب بعد مراجعة الملف الطبي.",
+      "cover_en": "The final price is confirmed in a written quote after your medical file is reviewed.",
+      "related": [
+        {
+          "ar": "/ar/medical-centers/cardiology/",
+          "en": "/en/medical-centers/cardiology/",
+          "ar_l": "مركز القلب",
+          "en_l": "Cardiology centre"
+        }
+      ],
+      "rows": [
+        {
+          "code": "TR",
+          "hl": true,
+          "eur": 7500,
+          "name_ar": "بيروني بريدج، إسطنبول",
+          "name_en": "Biruni Bridge, Istanbul",
+          "price_ar": "ابتداءً من 7,500 يورو",
+          "price_en": "From EUR 7,500",
+          "eq_ar": "",
+          "eq_en": "",
+          "scope_ar": "سعر ابتداءً لجراحة مجازة الشرايين التاجية.",
+          "scope_en": "Starting price for coronary artery bypass surgery."
+        },
+        {
+          "code": "UK",
+          "hl": false,
+          "eur": 30345,
+          "name_ar": "المملكة المتحدة",
+          "name_en": "United Kingdom",
+          "price_ar": "ابتداءً من 25,335 جنيها",
+          "price_en": "From GBP 25,335",
+          "eq_ar": "نحو 30,345 يورو",
+          "eq_en": "About EUR 30,345",
+          "scope_ar": "باقة مستشفى منشورة. أتعاب الاستشاري قد تُضاف. تتوفر أيضا باقة ثابتة منشورة ابتداءً من 42,340 جنيها.",
+          "scope_en": "Published hospital package. Consultant fees may be added. A published fixed package is also listed from GBP 42,340."
+        },
+        {
+          "code": "US",
+          "hl": false,
+          "eur": 44061,
+          "name_ar": "الولايات المتحدة",
+          "name_en": "United States",
+          "price_ar": "نحو 48,000 دولار",
+          "price_en": "About USD 48,000",
+          "eq_ar": "نحو 44,061 يورو",
+          "eq_en": "About EUR 44,061",
+          "scope_ar": "متوسط تكلفة المستشفى لعام 2022 وفق بيانات HCUP NIS، من دون أتعاب الطبيب.",
+          "scope_en": "Average 2022 hospital cost from HCUP NIS data, excluding physician fees."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.cromwellhospital.com/services-specialties/coronary-artery-bypass-graft/",
+          "ar": "صفحة Cromwell Hospital لجراحة مجازة الشرايين التاجية: باقة المستشفى ابتداءً من 25,335 جنيها، وأتعاب الاستشاري إضافية. باقة ثابتة ابتداءً من 42,340 جنيها.",
+          "en": "Cromwell Hospital coronary artery bypass graft page: hospital package from GBP 25,335, with consultant fees extra. Fixed package from GBP 42,340."
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13059863/",
+          "ar": "دراسة منشورة تعتمد بيانات HCUP NIS لعام 2022: متوسط تكلفة المستشفى لجراحة مجازة الشرايين التاجية نحو 48,000 دولار، من دون أتعاب الطبيب.",
+          "en": "Published study using 2022 HCUP NIS data: average hospital cost for coronary artery bypass grafting about USD 48,000, excluding physician fees."
+        }
+      ],
+      "faqs": [
+        {
+          "q_ar": "كم يبلغ سعر جراحة مجازة القلب؟",
+          "a_ar": "يبدأ السعر من 7,500 يورو. السعر النهائي يُؤكد في عرض مكتوب بعد مراجعة الملف الطبي.",
+          "q_en": "How much is heart bypass surgery?",
+          "a_en": "The starting price is EUR 7,500. The final price is confirmed in a written quote after your medical file is reviewed."
+        },
+        {
+          "q_ar": "هل باقة بريطانيا شاملة لكل شيء؟",
+          "a_ar": "الباقة المنشورة للمستشفى قد لا تشمل أتعاب الاستشاري. المصدر يذكر أيضا باقة ثابتة ابتداءً من 42,340 جنيها.",
+          "q_en": "Is the UK package all inclusive?",
+          "a_en": "The published hospital package may not include consultant fees. The source also lists a fixed package from GBP 42,340."
+        },
+        {
+          "q_ar": "ماذا يشمل الرقم الأمريكي؟",
+          "a_ar": "هو متوسط تكلفة المستشفى من بيانات 2022، ولا يشمل أتعاب الطبيب.",
+          "q_en": "What does the US figure include?",
+          "a_en": "It is an average hospital cost from 2022 data, and it excludes physician fees."
+        },
+        {
+          "q_ar": "كيف أحصل على عرض لحالتي؟",
+          "a_ar": "تواصل مع فريق بيروني وأرسل ملفك الطبي.",
+          "q_en": "How do I get a quote for my case?",
+          "a_en": "Contact the Biruni team and send your medical file."
+        }
+      ]
+    },
+    {
+      "slug": "robotic-prostate-surgery",
+      "path": "cost-of-treatment/robotic-prostate-surgery/",
+      "title_ar": "سعر جراحة البروستاتا الروبوتية في تركيا | بيروني بريدج",
+      "title_en": "Robotic prostate surgery price | Biruni Bridge",
+      "desc_ar": "سعر جراحة البروستاتا الروبوتية في بيروني بريدج بإسطنبول ابتداءً من 12,500 يورو، مع أسعار إرشادية منشورة في بريطانيا. السعر النهائي يُؤكد في عرض مكتوب.",
+      "desc_en": "Robotic prostate surgery at Biruni Bridge in Istanbul starts from EUR 12,500, shown beside published self pay guide prices in the United Kingdom.",
+      "h1_ar": "سعر جراحة البروستاتا الروبوتية في تركيا",
+      "h1_en": "Robotic prostate surgery price in Turkey",
+      "pill_ar": "الجراحة الروبوتية",
+      "pill_en": "Robotic surgery",
+      "lede_ar": "نحن في بيروني بريدج، بالتنسيق مع فريق مستشفى بيروني، نبدأ سعر جراحة البروستاتا الروبوتية من 12,500 يورو. الأرقام البريطانية أدناه أسعار إرشادية منشورة للدفع المباشر، روجعت في أكتوبر 2026.",
+      "lede_en": "We at Biruni Bridge, in coordination with the Biruni Hospital team, start robotic prostate surgery from EUR 12,500. The UK figures below are published self pay guide prices, reviewed in October 2026.",
+      "price_ar": "ابتداءً من 12,500 يورو",
+      "price_en": "From EUR 12,500",
+      "cover_ar": "السعر النهائي يُؤكد في عرض مكتوب بعد مراجعة الملف الطبي.",
+      "cover_en": "The final price is confirmed in a written quote after your medical file is reviewed.",
+      "related": [
+        {
+          "ar": "/ar/medical-centers/surgical-oncology/",
+          "en": "/en/medical-centers/surgical-oncology/",
+          "ar_l": "مركز الجراحة الأورامية",
+          "en_l": "Surgical oncology centre"
+        }
+      ],
+      "rows": [
+        {
+          "code": "TR",
+          "hl": true,
+          "eur": 12500,
+          "name_ar": "بيروني بريدج، إسطنبول",
+          "name_en": "Biruni Bridge, Istanbul",
+          "price_ar": "ابتداءً من 12,500 يورو",
+          "price_en": "From EUR 12,500",
+          "eq_ar": "",
+          "eq_en": "",
+          "scope_ar": "سعر ابتداءً لجراحة البروستاتا الروبوتية.",
+          "scope_en": "Starting price for robotic prostate surgery."
+        },
+        {
+          "code": "UK",
+          "hl": false,
+          "eur": 23832,
+          "name_ar": "المملكة المتحدة",
+          "name_en": "United Kingdom",
+          "price_ar": "19,200 و20,595 جنيها",
+          "price_en": "GBP 19,200 and 20,595",
+          "eq_ar": "نحو 22,997 إلى 24,668 يورو",
+          "eq_en": "About EUR 22,997 to 24,668",
+          "scope_ar": "أسعار إرشادية منشورة للدفع المباشر في أبريل 2026، روجعت في 22 أكتوبر 2026.",
+          "scope_en": "Published self pay guide prices from April 2026, reviewed on 22 October 2026."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://mrhaldar.com/robotic-prostatectomy-cost-uk/",
+          "ar": "دليل أسعار منشور لجراحة استئصال البروستاتا الروبوتية في بريطانيا: 19,200 جنيها و20,595 جنيها. الصفحة مؤرخة في أبريل 2026 ورُوجعت في 22 أكتوبر 2026. أسماء المستشفيات مذكورة في المصدر لا في الجدول.",
+          "en": "Published UK guide prices for robotic prostatectomy: GBP 19,200 and GBP 20,595. The page is dated April 2026 and was reviewed on 22 October 2026. Hospital names appear in the source, not in the table."
+        }
+      ],
+      "faqs": [
+        {
+          "q_ar": "كم يبلغ سعر جراحة البروستاتا الروبوتية؟",
+          "a_ar": "يبدأ السعر من 12,500 يورو. السعر النهائي يُؤكد في عرض مكتوب بعد مراجعة الملف الطبي.",
+          "q_en": "How much is robotic prostate surgery?",
+          "a_en": "The starting price is EUR 12,500. The final price is confirmed in a written quote after your medical file is reviewed."
+        },
+        {
+          "q_ar": "من أين جاءت أرقام بريطانيا؟",
+          "a_ar": "من دليل أسعار منشور للدفع المباشر، روجع في 22 أكتوبر 2026. تفاصيل المصدر في قسم المصادر.",
+          "q_en": "Where do the UK figures come from?",
+          "a_en": "They come from a published self pay price guide, reviewed on 22 October 2026. Source details are in the sources section."
+        },
+        {
+          "q_ar": "كيف أحصل على عرض لحالتي؟",
+          "a_ar": "تواصل مع فريق بيروني وأرسل ملفك الطبي.",
+          "q_en": "How do I get a quote for my case?",
+          "a_en": "Contact the Biruni team and send your medical file."
+        }
+      ]
+    },
+    {
+      "slug": "lu-177-psma",
+      "path": "cost-of-treatment/lu-177-psma/",
+      "title_ar": "سعر علاج Lu 177 PSMA في تركيا | بيروني بريدج",
+      "title_en": "Lu 177 PSMA treatment price in Turkey | Biruni Bridge",
+      "desc_ar": "سعر علاج Lu 177 PSMA في بيروني بريدج بإسطنبول ابتداءً من 4,250 يورو، مع سعر دواء منشور في بريطانيا والولايات المتحدة. النطاق مختلف ويُوضح في المصادر.",
+      "desc_en": "Lu 177 PSMA treatment at Biruni Bridge in Istanbul starts from EUR 4,250, shown beside published UK and US drug list prices with different scopes.",
+      "h1_ar": "سعر علاج Lu 177 PSMA في تركيا",
+      "h1_en": "Lu 177 PSMA treatment price in Turkey",
+      "pill_ar": "الطب النووي",
+      "pill_en": "Nuclear medicine",
+      "lede_ar": "نحن في بيروني بريدج، بالتنسيق مع فريق مستشفى بيروني، نبدأ سعر علاج Lu 177 PSMA من 4,250 يورو. هذا سعر ابتداءً للعلاج. الأرقام البريطانية والأمريكية أدناه أسعار قائمة للدواء في كل دورة، وليست باقة مستشفى كاملة.",
+      "lede_en": "We at Biruni Bridge, in coordination with the Biruni Hospital team, start Lu 177 PSMA treatment from EUR 4,250. That is a starting treatment price. The UK and US figures below are drug list prices per cycle, not a full hospital package.",
+      "price_ar": "ابتداءً من 4,250 يورو",
+      "price_en": "From EUR 4,250",
+      "cover_ar": "لا نساوي بين سعر العلاج المبتدئ وسعر قائمة الدواء. نعرضهما معا لأنهما الرقمان المنشوران اللذان يمكن الاستشهاد بهما، مع بيان اختلاف النطاق. السعر النهائي يُؤكد في عرض مكتوب بعد مراجعة الملف الطبي.",
+      "cover_en": "We do not treat a starting treatment price as the same thing as a drug list price. We show both because they are the published figures we can cite, and we state the different scopes. The final price is confirmed in a written quote after your medical file is reviewed.",
+      "related": [
+        {
+          "ar": "/ar/medical-centers/nuclear-medicine/",
+          "en": "/en/medical-centers/nuclear-medicine/",
+          "ar_l": "مركز الطب النووي",
+          "en_l": "Nuclear medicine centre"
+        }
+      ],
+      "rows": [
+        {
+          "code": "TR",
+          "hl": true,
+          "eur": 4250,
+          "name_ar": "بيروني بريدج، إسطنبول",
+          "name_en": "Biruni Bridge, Istanbul",
+          "price_ar": "ابتداءً من 4,250 يورو",
+          "price_en": "From EUR 4,250",
+          "eq_ar": "",
+          "eq_en": "",
+          "scope_ar": "سعر ابتداءً للعلاج، وليس سعر قائمة للدواء وحده.",
+          "scope_en": "Starting treatment price, not a drug list price alone."
+        },
+        {
+          "code": "UK",
+          "hl": false,
+          "eur": 23955,
+          "name_ar": "المملكة المتحدة",
+          "name_en": "United Kingdom",
+          "price_ar": "20,000 جنيه لكل دورة",
+          "price_en": "GBP 20,000 per cycle",
+          "eq_ar": "نحو 23,955 يورو",
+          "eq_en": "About EUR 23,955",
+          "scope_ar": "سعر قائمة الدواء في توجيه NICE TA930، للدواء في كل دورة، وليس باقة مستشفى كاملة.",
+          "scope_en": "NICE TA930 drug list price per cycle, not a full hospital package."
+        },
+        {
+          "code": "US",
+          "hl": false,
+          "eur": 46969,
+          "name_ar": "الولايات المتحدة",
+          "name_en": "United States",
+          "price_ar": "51,168.13 دولارا",
+          "price_en": "USD 51,168.13",
+          "eq_ar": "نحو 46,969 يورو",
+          "eq_en": "About EUR 46,969",
+          "scope_ar": "سعر الجملة المنشور للدواء (WAC) في 7 يناير 2026، وهو سعر الدواء لا باقة العلاج الكاملة.",
+          "scope_en": "Published wholesale acquisition cost (WAC) as of 7 January 2026, for the drug, not the full treatment package."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.nice.org.uk/guidance/ta930/chapter/2-Information-about-lutetium-177-vipivotide-tetraxetan",
+          "ar": "توجيه NICE TA930: سعر قائمة الدواء 20,000 جنيه لكل دورة من lutetium 177 vipivotide tetraxetan. هذا سعر الدواء، لا باقة المستشفى.",
+          "en": "NICE TA930: list price of GBP 20,000 per cycle of lutetium 177 vipivotide tetraxetan. This is the drug list price, not a hospital package."
+        },
+        {
+          "url": "https://us.pluvicto.com/pluvicto-cost-information",
+          "ar": "صفحة معلومات تكلفة PLUVICTO الرسمية: سعر الجملة (WAC) 51,168.13 دولارا اعتبارا من 7 يناير 2026.",
+          "en": "Official PLUVICTO cost information: wholesale acquisition cost (WAC) USD 51,168.13 as of 7 January 2026."
+        }
+      ],
+      "faqs": [
+        {
+          "q_ar": "كم يبلغ سعر علاج Lu 177 PSMA؟",
+          "a_ar": "يبدأ السعر من 4,250 يورو. السعر النهائي يُؤكد في عرض مكتوب بعد مراجعة الملف الطبي.",
+          "q_en": "How much is Lu 177 PSMA treatment?",
+          "a_en": "The starting price is EUR 4,250. The final price is confirmed in a written quote after your medical file is reviewed."
+        },
+        {
+          "q_ar": "لماذا أرقام بريطانيا وأمريكا أعلى بهذا الشكل؟",
+          "a_ar": "لأنها أسعار قائمة للدواء في كل دورة، وليست سعر علاج مبتدئ في باقة سريرية. النطاق مختلف، وهو مبيّن في الجدول.",
+          "q_en": "Why are the UK and US figures so much higher?",
+          "a_en": "Because they are drug list prices per cycle, not a starting clinical treatment price. The scopes differ, and that is stated in the table."
+        },
+        {
+          "q_ar": "كيف أحصل على عرض لحالتي؟",
+          "a_ar": "تواصل مع فريق بيروني وأرسل ملفك الطبي.",
+          "q_en": "How do I get a quote for my case?",
+          "a_en": "Contact the Biruni team and send your medical file."
+        }
+      ]
+    },
+    {
+      "slug": "hair-transplant",
+      "path": "cost-of-treatment/hair-transplant/",
+      "title_ar": "سعر زراعة الشعر في تركيا | بيروني بريدج",
+      "title_en": "Hair transplant price in Turkey | Biruni Bridge",
+      "desc_ar": "سعر زراعة الشعر في بيروني بريدج بإسطنبول ابتداءً من 2,000 دولار، مع النطاق الرسمي المنشور لدى هيئة الصحة البريطانية. السعر النهائي يُؤكد في عرض مكتوب.",
+      "desc_en": "Hair transplant at Biruni Bridge in Istanbul starts from USD 2,000, shown beside the official published UK health service range, confirmed in writing.",
+      "h1_ar": "سعر زراعة الشعر في تركيا",
+      "h1_en": "Hair transplant price in Turkey",
+      "pill_ar": "زراعة الشعر",
+      "pill_en": "Hair transplant",
+      "lede_ar": "نحن في بيروني بريدج، بالتنسيق مع فريق مستشفى بيروني، نبدأ سعر زراعة الشعر من 2,000 دولار. النطاق البريطاني أدناه هو النطاق الرسمي المنشور لدى هيئة الخدمات الصحية الوطنية، وهو نطاق واسع لأن الحالات تختلف كثيرا.",
+      "lede_en": "We at Biruni Bridge, in coordination with the Biruni Hospital team, start a hair transplant from USD 2,000. The UK figure below is the official range published by the National Health Service, and it is wide because cases differ a great deal.",
+      "price_ar": "ابتداءً من 2,000 دولار",
+      "price_en": "From USD 2,000",
+      "cover_ar": "نحو 1,836 يورو وفق نشرة البنك المركزي الأوروبي بتاريخ 30 نوفمبر 2026. السعر النهائي يُؤكد في عرض مكتوب بعد مراجعة حالتك.",
+      "cover_en": "About EUR 1,836 at the European Central Bank reference rate dated 30 November 2026. The final price is confirmed in a written quote after your case is reviewed.",
+      "related": [],
+      "rows": [
+        {
+          "code": "TR",
+          "hl": true,
+          "eur": 1836,
+          "name_ar": "بيروني بريدج، إسطنبول",
+          "name_en": "Biruni Bridge, Istanbul",
+          "price_ar": "ابتداءً من 2,000 دولار",
+          "price_en": "From USD 2,000",
+          "eq_ar": "نحو 1,836 يورو",
+          "eq_en": "About EUR 1,836",
+          "scope_ar": "سعر ابتداءً لزراعة الشعر.",
+          "scope_en": "Starting price for a hair transplant."
+        },
+        {
+          "code": "UK",
+          "hl": false,
+          "eur": null,
+          "name_ar": "المملكة المتحدة",
+          "name_en": "United Kingdom",
+          "price_ar": "من 1,000 إلى 30,000 جنيه",
+          "price_en": "GBP 1,000 to 30,000",
+          "eq_ar": "نحو 1,198 إلى 35,932 يورو",
+          "eq_en": "About EUR 1,198 to 35,932",
+          "scope_ar": "نطاق رسمي منشور لدى هيئة الخدمات الصحية الوطنية. النطاق واسع، لذلك لا نختصره في عمود مقارنة واحد.",
+          "scope_en": "Official range published by the National Health Service. The range is wide, so we do not reduce it to a single comparison bar."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.nhs.uk/tests-and-treatments/cosmetic-procedures/cosmetic-surgery/hair-transplant/",
+          "ar": "صفحة هيئة الخدمات الصحية الوطنية عن زراعة الشعر: التكلفة في القطاع الخاص من 1,000 إلى 30,000 جنيه.",
+          "en": "NHS page on hair transplant: private treatment can cost from GBP 1,000 to 30,000."
+        }
+      ],
+      "faqs": [
+        {
+          "q_ar": "كم يبلغ سعر زراعة الشعر؟",
+          "a_ar": "يبدأ السعر من 2,000 دولار. السعر النهائي يُؤكد في عرض مكتوب بعد مراجعة حالتك.",
+          "q_en": "How much is a hair transplant?",
+          "a_en": "The starting price is USD 2,000. The final price is confirmed in a written quote after your case is reviewed."
+        },
+        {
+          "q_ar": "لماذا نطاق بريطانيا واسع إلى هذا الحد؟",
+          "a_ar": "لأن المصدر الرسمي ينشر نطاقا يبدأ من 1,000 جنيه ويصل إلى 30,000 جنيه بحسب الحالة. لذلك نعرض النطاق كما هو من دون اختصاره إلى رقم واحد.",
+          "q_en": "Why is the UK range so wide?",
+          "a_en": "Because the official source publishes a range from GBP 1,000 to 30,000, depending on the case. We show that range as published, without reducing it to one number."
+        },
+        {
+          "q_ar": "كيف أحصل على عرض لحالتي؟",
+          "a_ar": "تواصل مع فريق بيروني لنراجع حالتك ونضع عرضا مكتوبا.",
+          "q_en": "How do I get a quote for my case?",
+          "a_en": "Contact the Biruni team so we can review your case and prepare a written quote."
+        }
+      ]
+    },
+    {
+      "slug": "check-up",
+      "path": "cost-of-treatment/check-up/",
+      "title_ar": "أسعار الفحص الطبي الشامل في تركيا | بيروني بريدج",
+      "title_en": "Health check up prices in Turkey | Biruni Bridge",
+      "desc_ar": "أسعار الفحص الشامل في بيروني بريدج بإسطنبول: الكلاسيكي 450 دولارا، والذهبي 700، والمميز 1,100، والتنفيذي 1,750، مع باقات تقييم منشورة في بريطانيا.",
+      "desc_en": "Health check up prices at Biruni Bridge in Istanbul: Classic USD 450, Gold 700, Premium 1,100, Executive 1,750, beside published UK assessment prices.",
+      "h1_ar": "أسعار الفحص الطبي الشامل في تركيا",
+      "h1_en": "Health check up prices in Turkey",
+      "pill_ar": "الفحص الشامل",
+      "pill_en": "Health check up",
+      "lede_ar": "نحن في بيروني بريدج، بالتنسيق مع فريق مستشفى بيروني، ننشر أسعار باقات الفحص الطبي الشامل بالدولار. وإلى جانبها باقات تقييم صحي منشورة في بريطانيا. محتويات الباقات ليست متطابقة، لذلك نعرض كل مجموعة كما نُشرت.",
+      "lede_en": "We at Biruni Bridge, in coordination with the Biruni Hospital team, publish health check up package prices in US dollars, shown beside published health assessment packages in the United Kingdom. The package contents are not identical, so we present each set as published.",
+      "price_ar": "ابتداءً من 450 دولارا",
+      "price_en": "From USD 450",
+      "cover_ar": "السعر النهائي للباقة المختارة يُؤكد في عرض مكتوب بعد تحديد الفحوص المناسبة.",
+      "cover_en": "The final price for the chosen package is confirmed in a written quote after the right tests are agreed.",
+      "packages_ar_title": "باقات بيروني بريدج",
+      "packages_en_title": "Biruni Bridge packages",
+      "packages": [
+        {
+          "ar": "الكلاسيكي",
+          "en": "Classic",
+          "price_ar": "ابتداءً من 450 دولارا",
+          "price_en": "From USD 450",
+          "eq_ar": "نحو 413 يورو",
+          "eq_en": "About EUR 413"
+        },
+        {
+          "ar": "الذهبي",
+          "en": "Gold",
+          "price_ar": "ابتداءً من 700 دولار",
+          "price_en": "From USD 700",
+          "eq_ar": "نحو 643 يورو",
+          "eq_en": "About EUR 643"
+        },
+        {
+          "ar": "المميز",
+          "en": "Premium",
+          "price_ar": "ابتداءً من 1,100 دولار",
+          "price_en": "From USD 1,100",
+          "eq_ar": "نحو 1,010 يورو",
+          "eq_en": "About EUR 1,010"
+        },
+        {
+          "ar": "التنفيذي",
+          "en": "Executive",
+          "price_ar": "ابتداءً من 1,750 دولارا",
+          "price_en": "From USD 1,750",
+          "eq_ar": "نحو 1,606 يورو",
+          "eq_en": "About EUR 1,606"
+        }
+      ],
+      "uk_packages_ar_title": "باقات تقييم منشورة في بريطانيا",
+      "uk_packages_en_title": "Published UK assessment packages",
+      "uk_packages": [
+        {
+          "ar": "Be.Motivated",
+          "en": "Be.Motivated",
+          "price_ar": "289 جنيها",
+          "price_en": "GBP 289",
+          "eq_ar": "نحو 346 يورو",
+          "eq_en": "About EUR 346"
+        },
+        {
+          "ar": "Be.Reassured",
+          "en": "Be.Reassured",
+          "price_ar": "929 جنيها",
+          "price_en": "GBP 929",
+          "eq_ar": "نحو 1,113 يورو",
+          "eq_en": "About EUR 1,113"
+        },
+        {
+          "ar": "Be.Ahead",
+          "en": "Be.Ahead",
+          "price_ar": "1,199 جنيها",
+          "price_en": "GBP 1,199",
+          "eq_ar": "نحو 1,436 يورو",
+          "eq_en": "About EUR 1,436"
+        },
+        {
+          "ar": "Mature Health",
+          "en": "Mature Health",
+          "price_ar": "1,009 جنيهات",
+          "price_en": "GBP 1,009",
+          "eq_ar": "نحو 1,209 يورو",
+          "eq_en": "About EUR 1,209"
+        }
+      ],
+      "related": [
+        {
+          "ar": "/ar/check-up/",
+          "en": "/en/check-up/",
+          "ar_l": "صفحة الفحص الطبي الشامل",
+          "en_l": "Health check page"
+        }
+      ],
+      "rows": [
+        {
+          "code": "TR",
+          "hl": true,
+          "eur": 413,
+          "name_ar": "بيروني بريدج، إسطنبول",
+          "name_en": "Biruni Bridge, Istanbul",
+          "price_ar": "ابتداءً من 450 دولارا",
+          "price_en": "From USD 450",
+          "eq_ar": "نحو 413 يورو",
+          "eq_en": "About EUR 413",
+          "scope_ar": "أدنى باقة منشورة (الكلاسيكي). الباقات الأعلى في الجدول أدناه.",
+          "scope_en": "Lowest published package (Classic). Higher packages are listed in the table below."
+        },
+        {
+          "code": "UK",
+          "hl": false,
+          "eur": 1113,
+          "name_ar": "المملكة المتحدة",
+          "name_en": "United Kingdom",
+          "price_ar": "من 289 إلى 1,199 جنيها",
+          "price_en": "GBP 289 to 1,199",
+          "eq_ar": "نحو 346 إلى 1,436 يورو",
+          "eq_en": "About EUR 346 to 1,436",
+          "scope_ar": "نطاق باقات التقييم الحضوري المنشورة لدى بوبا. محتويات الباقات تختلف عن باقات بيروني بريدج.",
+          "scope_en": "Range of published in person Bupa health assessment packages. Package contents differ from the Biruni Bridge packages."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.bupa.co.uk/health/health-assessments",
+          "ar": "صفحة بوبا الرسمية لتقييمات الصحة: Be.Motivated 289 جنيها، وBe.Reassured 929 جنيها، وBe.Ahead 1,199 جنيها، وMature Health 1,009 جنيهات. تُوبعت الصفحة في 30 نوفمبر 2026.",
+          "en": "Official Bupa health assessments page: Be.Motivated GBP 289, Be.Reassured GBP 929, Be.Ahead GBP 1,199, and Mature Health GBP 1,009. The page was checked on 30 November 2026."
+        }
+      ],
+      "faqs": [
+        {
+          "q_ar": "كم تبلغ أسعار الفحص الشامل؟",
+          "a_ar": "الكلاسيكي ابتداءً من 450 دولارا، والذهبي 700، والمميز 1,100، والتنفيذي 1,750. يُؤكد اختيار الباقة في عرض مكتوب.",
+          "q_en": "How much are the health check up packages?",
+          "a_en": "Classic starts from USD 450, Gold from 700, Premium from 1,100, and Executive from 1,750. The chosen package is confirmed in a written quote."
+        },
+        {
+          "q_ar": "هل باقات بريطانيا مطابقة لباقات بيروني بريدج؟",
+          "a_ar": "لا. المحتويات مختلفة. نعرض كل مجموعة كما نُشرت في مصدرها.",
+          "q_en": "Are the UK packages the same as the Biruni Bridge packages?",
+          "a_en": "No. The contents differ. We present each set as published by its source."
+        },
+        {
+          "q_ar": "كيف أحجز فحصا شاملا؟",
+          "a_ar": "تواصل مع فريق بيروني لنحدد الباقة المناسبة ونضع عرضا مكتوبا.",
+          "q_en": "How do I book a health check up?",
+          "a_en": "Contact the Biruni team so we can agree the right package and prepare a written quote."
+        }
+      ]
+    },
+    {
+      "slug": "robotic-cardiac-surgery",
+      "path": "cost-of-treatment/robotic-cardiac-surgery/",
+      "title_ar": "سعر جراحة القلب الروبوتية في تركيا | بيروني بريدج",
+      "title_en": "Robotic heart surgery price in Turkey | Biruni Bridge",
+      "desc_ar": "سعر جراحة القلب الروبوتية طفيفة التوغل في بيروني بريدج بإسطنبول ابتداءً من 20,000 يورو. لم نضع أسعارا لدول أخرى هنا لعدم توفر مصدر منشور لنفس نطاق الخدمة.",
+      "desc_en": "Robotic heart surgery at Biruni Bridge in Istanbul starts from EUR 20,000. Other country prices are omitted; no published source is used for that scope.",
+      "h1_ar": "سعر جراحة القلب الروبوتية في تركيا",
+      "h1_en": "Robotic heart surgery price in Turkey",
+      "pill_ar": "جراحة القلب",
+      "pill_en": "Cardiac surgery",
+      "lede_ar": "نحن في بيروني بريدج، بالتنسيق مع فريق مستشفى بيروني، نبدأ سعر جراحة القلب الروبوتية طفيفة التوغل من 20,000 يورو.",
+      "lede_en": "We at Biruni Bridge, in coordination with the Biruni Hospital team, start minimally invasive robotic heart surgery from EUR 20,000.",
+      "price_ar": "ابتداءً من 20,000 يورو",
+      "price_en": "From EUR 20,000",
+      "cover_ar": "السعر النهائي يُؤكد في عرض مكتوب بعد مراجعة الملف الطبي والخطة الجراحية.",
+      "cover_en": "The final price is confirmed in a written quote after your medical file and surgical plan are reviewed.",
+      "gap_ar": "لم نضع أسعارا لدول أخرى في هذه الصفحة لأننا لم نعتمد مصدرا منشورا يقارن نفس نطاق الخدمة.",
+      "gap_en": "We do not list other country prices on this page because we do not have a published source for the same service scope.",
+      "related": [
+        {
+          "ar": "/ar/medical-centers/cardiology/",
+          "en": "/en/medical-centers/cardiology/",
+          "ar_l": "مركز القلب",
+          "en_l": "Cardiology centre"
+        }
+      ],
+      "rows": [],
+      "sources": [],
+      "faqs": [
+        {
+          "q_ar": "كم يبلغ سعر جراحة القلب الروبوتية؟",
+          "a_ar": "يبدأ السعر من 20,000 يورو. السعر النهائي يُؤكد في عرض مكتوب بعد مراجعة الملف الطبي.",
+          "q_en": "How much is robotic heart surgery?",
+          "a_en": "The starting price is EUR 20,000. The final price is confirmed in a written quote after your medical file is reviewed."
+        },
+        {
+          "q_ar": "كيف أحصل على عرض لحالتي؟",
+          "a_ar": "تواصل مع فريق بيروني وأرسل ملفك الطبي.",
+          "q_en": "How do I get a quote for my case?",
+          "a_en": "Contact the Biruni team and send your medical file."
+        }
+      ]
+    },
+    {
+      "slug": "heart-valve",
+      "path": "cost-of-treatment/heart-valve/",
+      "title_ar": "سعر علاج صمامات القلب في تركيا | بيروني بريدج",
+      "title_en": "Heart valve treatment price in Turkey | Biruni Bridge",
+      "desc_ar": "سعر علاج صمامات القلب في بيروني بريدج بإسطنبول ابتداءً من 12,500 يورو لفئة الجراحة أو الاستبدال، وليس لإجراء واحد بعينه. السعر النهائي يُؤكد في عرض مكتوب.",
+      "desc_en": "Heart valve treatment at Biruni Bridge in Istanbul starts from EUR 12,500 for the surgery or replacement category, not one named procedure, in writing.",
+      "h1_ar": "سعر علاج صمامات القلب في تركيا",
+      "h1_en": "Heart valve treatment price in Turkey",
+      "pill_ar": "جراحة القلب",
+      "pill_en": "Cardiac surgery",
+      "lede_ar": "نحن في بيروني بريدج، بالتنسيق مع فريق مستشفى بيروني، نبدأ سعر علاج صمامات القلب من 12,500 يورو. هذا سعر ابتداءً لفئة الجراحة أو الاستبدال، وليس لسعر إجراء واحد باسمه.",
+      "lede_en": "We at Biruni Bridge, in coordination with the Biruni Hospital team, start heart valve treatment from EUR 12,500. This is a starting price for the surgery or replacement category, not a price for one named procedure.",
+      "price_ar": "ابتداءً من 12,500 يورو",
+      "price_en": "From EUR 12,500",
+      "cover_ar": "السعر النهائي يُؤكد في عرض مكتوب بعد تحديد نوع الصمام والخطة العلاجية.",
+      "cover_en": "The final price is confirmed in a written quote after the valve type and treatment plan are agreed.",
+      "gap_ar": "لم نضع أسعارا لدول أخرى في هذه الصفحة لأننا لم نعتمد مصدرا منشورا يقارن نفس نطاق الخدمة.",
+      "gap_en": "We do not list other country prices on this page because we do not have a published source for the same service scope.",
+      "related": [
+        {
+          "ar": "/ar/medical-centers/cardiology/",
+          "en": "/en/medical-centers/cardiology/",
+          "ar_l": "مركز القلب",
+          "en_l": "Cardiology centre"
+        }
+      ],
+      "rows": [],
+      "sources": [],
+      "faqs": [
+        {
+          "q_ar": "كم يبلغ سعر علاج صمامات القلب؟",
+          "a_ar": "يبدأ السعر من 12,500 يورو لفئة الجراحة أو الاستبدال. السعر النهائي يُؤكد في عرض مكتوب بعد تحديد الإجراء.",
+          "q_en": "How much is heart valve treatment?",
+          "a_en": "The starting price is EUR 12,500 for the surgery or replacement category. The final price is confirmed in a written quote after the procedure is agreed."
+        },
+        {
+          "q_ar": "هل هذا سعر إجراء واحد محدد؟",
+          "a_ar": "لا. الرقم المنشور سعر ابتداءً للفئة، ويُحدد الإجراء المناسب بعد مراجعة الملف الطبي.",
+          "q_en": "Is this the price of one named procedure?",
+          "a_en": "No. The published figure is a starting category price. The appropriate procedure is set after your medical file is reviewed."
+        },
+        {
+          "q_ar": "كيف أحصل على عرض لحالتي؟",
+          "a_ar": "تواصل مع فريق بيروني وأرسل ملفك الطبي.",
+          "q_en": "How do I get a quote for my case?",
+          "a_en": "Contact the Biruni team and send your medical file."
+        }
+      ]
+    },
+    {
+      "slug": "endoscopic-disc-surgery",
+      "path": "cost-of-treatment/endoscopic-disc-surgery/",
+      "title_ar": "سعر جراحة الديسك بالمنظار في تركيا | بيروني بريدج",
+      "title_en": "Endoscopic disc surgery price in Turkey | Biruni Bridge",
+      "desc_ar": "سعر جراحة الديسك بالمنظار في بيروني بريدج بإسطنبول ابتداءً من 4,750 يورو. لا توجد هنا أسعار لدول أخرى لعدم توفر مصدر منشور لنفس النطاق. السعر يُؤكد كتابة.",
+      "desc_en": "Endoscopic disc surgery at Biruni Bridge in Istanbul starts from EUR 4,750. Other country prices are omitted; no published source is used for that scope.",
+      "h1_ar": "سعر جراحة الديسك بالمنظار في تركيا",
+      "h1_en": "Endoscopic disc surgery price in Turkey",
+      "pill_ar": "جراحة العمود الفقري",
+      "pill_en": "Spine surgery",
+      "lede_ar": "نحن في بيروني بريدج، بالتنسيق مع فريق مستشفى بيروني، نبدأ سعر جراحة الديسك بالمنظار من 4,750 يورو.",
+      "lede_en": "We at Biruni Bridge, in coordination with the Biruni Hospital team, start endoscopic disc surgery from EUR 4,750.",
+      "price_ar": "ابتداءً من 4,750 يورو",
+      "price_en": "From EUR 4,750",
+      "cover_ar": "السعر النهائي يُؤكد في عرض مكتوب بعد مراجعة الصور والخطة الجراحية.",
+      "cover_en": "The final price is confirmed in a written quote after the images and surgical plan are reviewed.",
+      "gap_ar": "لم نضع أسعارا لدول أخرى في هذه الصفحة لأننا لم نعتمد مصدرا منشورا يقارن نفس نطاق الخدمة.",
+      "gap_en": "We do not list other country prices on this page because we do not have a published source for the same service scope.",
+      "related": [
+        {
+          "ar": "/ar/medical-centers/neurosurgery/",
+          "en": "/en/medical-centers/neurosurgery/",
+          "ar_l": "مركز جراحة الأعصاب",
+          "en_l": "Neurosurgery centre"
+        }
+      ],
+      "rows": [],
+      "sources": [],
+      "faqs": [
+        {
+          "q_ar": "كم يبلغ سعر جراحة الديسك بالمنظار؟",
+          "a_ar": "يبدأ السعر من 4,750 يورو. السعر النهائي يُؤكد في عرض مكتوب بعد مراجعة الملف الطبي.",
+          "q_en": "How much is endoscopic disc surgery?",
+          "a_en": "The starting price is EUR 4,750. The final price is confirmed in a written quote after your medical file is reviewed."
+        },
+        {
+          "q_ar": "كيف أحصل على عرض لحالتي؟",
+          "a_ar": "تواصل مع فريق بيروني وأرسل صور الأشعة وملفك الطبي.",
+          "q_en": "How do I get a quote for my case?",
+          "a_en": "Contact the Biruni team and send your scans and medical file."
+        }
+      ]
+    }
+  ]
+}
