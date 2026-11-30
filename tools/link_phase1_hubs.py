@@ -1,0 +1,21 @@
+#!/usr/bin/env python3
+"""Add Phase 1 decision pages to the related-pages strip of the CAR-T and BMT hub pages (ar, en). Idempotent."""
+import re, sys, os
+sys.path.insert(0, os.path.dirname(__file__))
+import phase1_ar, phase1_en
+C = {'ar': phase1_ar.PAGES, 'en': phase1_en.PAGES}
+HUBS = {
+  'car-t-cell-therapy-turkey': ['is-car-t-available-in-turkey', 'car-t-treatment-journey-turkey', 'car-t-side-effects-crs-icans', 'car-t-vs-bmt-vs-chemotherapy', 'car-t-bmt-cost-turkey', 'second-opinion-turkey'],
+  'bone-marrow-transplant-turkey': ['hla-matching-bone-marrow-donor', 'pediatric-bone-marrow-transplant-turkey', 'car-t-vs-bmt-vs-chemotherapy', 'car-t-bmt-cost-turkey', 'second-opinion-turkey'],
+}
+for lang in ('ar', 'en'):
+    for hub, slugs in HUBS.items():
+        f = f'{lang}/{hub}/index.html'
+        s = open(f, encoding='utf-8').read()
+        m = re.search(r'<div class="qa-rel">(.*?)</div>', s, re.S)
+        inner = m.group(1)
+        add = ''.join(f'<a href="/{lang}/{sl}/">{C[lang][sl]["crumb"]}</a>' for sl in slugs if f'href="/{lang}/{sl}/"' not in inner)
+        if not add: continue
+        s = s[:m.start(1)] + add + inner + s[m.end(1):]
+        open(f, 'w', encoding='utf-8').write(s)
+        print('linked', f)

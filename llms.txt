@@ -12,3 +12,28 @@ Biruni Bridge (https://birunibridge.com/) coordinates international patient care
 - [Portafolio de tratamientos del Hospital Biruni](https://birunibridge.com/es/treatment-portfolio/): ES version.
 - [بیرونی ہسپتال کے علاج کی فہرست](https://birunibridge.com/ur/treatment-portfolio/): UR version.
 - [Portfolio PDF](https://birunibridge.com/files/biruni-hospital-treatment-service-portfolio.pdf): 4-page PDF version (English).
+
+## Decision guides: CAR-T, bone marrow transplant, second opinion
+
+- [Is CAR-T Available in Turkey? Answer and Steps](https://birunibridge.com/en/is-car-t-available-in-turkey/): Yes. CAR-T therapy is available in Turkey through Biruni Cell Therapy with RIMQARTO® and local GMP manufacturing. Who is assessed, timing and how to start.
+- [هل علاج CAR-T متوفر في تركيا؟ الإجابة والخطوات](https://birunibridge.com/ar/is-car-t-available-in-turkey/): AR version.
+- [CAR-T and Bone Marrow Transplant Cost in Turkey](https://birunibridge.com/en/car-t-bmt-cost-turkey/): CAR-T and bone marrow transplant cost in Turkey: what sets the amount, what the written estimate covers, transplant from 15,000 EUR, and how to request it.
+- [تكلفة علاج CAR-T وزراعة النخاع في تركيا](https://birunibridge.com/ar/car-t-bmt-cost-turkey/): AR version.
+- [CAR-T vs Bone Marrow Transplant vs Chemotherapy](https://birunibridge.com/en/car-t-vs-bmt-vs-chemotherapy/): CAR-T, bone marrow transplant and chemotherapy compared: how each works, source of cells, hospital stay, side effects and when each is chosen.
+- [CAR-T أم زراعة النخاع أم الكيميائي؟ مقارنة](https://birunibridge.com/ar/car-t-vs-bmt-vs-chemotherapy/): AR version.
+- [CAR-T Treatment Journey in Turkey, Step by Step](https://birunibridge.com/en/car-t-treatment-journey-turkey/): The CAR-T journey in Turkey from sending reports to going home: assessment, cell collection, GMP manufacturing, infusion, monitoring and length of stay.
+- [رحلة علاج CAR-T في تركيا خطوة بخطوة](https://birunibridge.com/ar/car-t-treatment-journey-turkey/): AR version.
+- [CAR-T Side Effects: CRS and ICANS Explained](https://birunibridge.com/en/car-t-side-effects-crs-icans/): Cytokine release syndrome (CRS) and ICANS after CAR-T: when they appear, how they are graded and treated, and what a companion watches for after discharge.
+- [الآثار الجانبية لعلاج CAR-T: CRS وICANS](https://birunibridge.com/ar/car-t-side-effects-crs-icans/): AR version.
+- [HLA Matching for Bone Marrow Transplant Donors](https://birunibridge.com/en/hla-matching-bone-marrow-donor/): HLA typing for bone marrow transplant: full and half matches, the chance a sibling matches, registry donors, and what to send from home before you travel.
+- [فحص HLA لزراعة النخاع واختيار المتبرع](https://birunibridge.com/ar/hla-matching-bone-marrow-donor/): AR version.
+- [Pediatric Bone Marrow Transplant in Turkey](https://birunibridge.com/en/pediatric-bone-marrow-transplant-turkey/): Pediatric bone marrow transplant in Turkey: conditions treated, parents and siblings as donors, stages, length of stay and what to send for your child.
+- [زراعة نخاع العظم للأطفال في تركيا: دليل الأسرة](https://birunibridge.com/ar/pediatric-bone-marrow-transplant-turkey/): AR version.
+- [Medical Second Opinion from Istanbul: A Guide](https://birunibridge.com/en/second-opinion-turkey/): How to request a medical second opinion from Istanbul for cancer and blood disorders: when to ask, which documents and images to send, what you receive.
+- [الرأي الطبي الثاني من إسطنبول: دليل خطوة بخطوة](https://birunibridge.com/ar/second-opinion-turkey/): AR version.
+- [CAR-T and BMT in Turkey from Saudi Arabia](https://birunibridge.com/en/patients-from-saudi-arabia/): CAR-T, bone marrow transplant and cancer care in Turkey for patients from Saudi Arabia: entry without a visa up to 90 days, direct flights and follow up.
+- [علاج CAR-T وزراعة النخاع في تركيا من السعودية](https://birunibridge.com/ar/patients-from-saudi-arabia/): AR version.
+- [CAR-T and BMT in Turkey from Libya](https://birunibridge.com/en/patients-from-libya/): CAR-T, bone marrow transplant and cancer care in Turkey for patients from Libya: visa rules by age, direct flights from Tripoli and Benghazi, follow up.
+- [علاج CAR-T وزراعة النخاع في تركيا من ليبيا](https://birunibridge.com/ar/patients-from-libya/): AR version.
+- [CAR-T and BMT in Turkey from Kenya](https://birunibridge.com/en/patients-from-kenya/): CAR-T, bone marrow transplant and cancer care in Turkey for patients from Kenya: visa and invitation letter, direct flights from Nairobi, and follow up.
+- [علاج CAR-T وزراعة النخاع في تركيا من كينيا](https://birunibridge.com/ar/patients-from-kenya/): AR version.
