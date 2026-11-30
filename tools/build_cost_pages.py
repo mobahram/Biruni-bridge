@@ -2,6 +2,7 @@
 """Generate Arabic and English cost comparison pages for Biruni Bridge."""
 from __future__ import annotations
 
+import hashlib
 import json
 import re
 from pathlib import Path
@@ -14,6 +15,19 @@ TODAY = "2026-11-30"
 WIDTHS = [8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30, 32, 35, 38, 40, 42, 45, 48, 50, 55, 60, 65, 70, 75, 80, 85, 90, 95, 100]
 CRUMB_SVG_AR = '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>'
 CRUMB_SVG_EN = '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>'
+
+
+def asset_hash(rel: str) -> str:
+    data = (ROOT / rel).read_bytes()
+    return hashlib.sha256(data).hexdigest()[:8]
+
+def css_href() -> str:
+    return f"/assets/cost-comparison.css?v={asset_hash('assets/cost-comparison.css')}"
+
+def js_href() -> str:
+    return f"/assets/cost-comparison.js?v={asset_hash('assets/cost-comparison.js')}"
+
+BOOT_SCRIPT = '<script>(function(){try{if(!window.matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("pc-anim");}catch(e){}})();</script>\n'
 
 def wa_url(lang: str, topic: str) -> str:
     msg = (
@@ -96,18 +110,27 @@ def rewrite_head(head: str, lang: str, path: str, title: str, desc: str, schema:
         f'<script type="application/ld+json">{schema_json}</script>\n</head>',
         1,
     )
-    if 'href="/assets/cost-comparison.css"' not in head:
-        head = head.replace(
-            '<link rel="stylesheet" href="/assets/site.css">',
-            '<link rel="stylesheet" href="/assets/site.css">\n<link rel="stylesheet" href="/assets/cost-comparison.css">',
-            1,
-        )
-        if 'href="/assets/cost-comparison.css"' not in head:
+    href = css_href()
+    if "cost-comparison.css?v=" not in head:
+        if 'href="/assets/cost-comparison.css"' in head:
             head = head.replace(
-                'href="/assets/site.css"',
-                'href="/assets/site.css">\n<link rel="stylesheet" href="/assets/cost-comparison.css"',
+                'href="/assets/cost-comparison.css"',
+                f'href="{href}"',
+            )
+        elif '<link rel="stylesheet" href="/assets/site.css">' in head:
+            head = head.replace(
+                '<link rel="stylesheet" href="/assets/site.css">',
+                f'<link rel="stylesheet" href="/assets/site.css">\n<link rel="stylesheet" href="{href}">',
                 1,
             )
+        else:
+            head = head.replace(
+                'href="/assets/site.css"',
+                f'href="/assets/site.css">\n<link rel="stylesheet" href="{href}"',
+                1,
+            )
+    if "pc-anim" not in head:
+        head = head.replace("</head>", BOOT_SCRIPT + "</head>", 1)
     # language switcher: AR and EN only
     def lang_block(m=None):
         ar_on = ' class="on"' if lang == "ar" else ""
@@ -326,6 +349,20 @@ def assemble(lang: str, path: str, title: str, desc: str, schema: dict, main_htm
         f'href="{wa}"',
         foot,
     )
+    js = js_href()
+    if "cost-comparison.js?v=" not in foot:
+        if '<script src="/assets/site.js" defer></script>' in foot:
+            foot = foot.replace(
+                '<script src="/assets/site.js" defer></script>',
+                f'<script src="/assets/site.js" defer></script>\n<script src="{js}" defer></script>',
+                1,
+            )
+        elif '<script src="/assets/site.js" defer>\n</script>' in foot:
+            foot = foot.replace(
+                '<script src="/assets/site.js" defer>\n</script>',
+                f'<script src="/assets/site.js" defer></script>\n<script src="{js}" defer></script>',
+                1,
+            )
     return head + "<main>\n" + main_html + "\n</main>" + foot
 
 def write_page(lang: str, path: str, title: str, desc: str, html: str) -> Path:

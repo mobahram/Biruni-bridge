@@ -55,3 +55,72 @@
   .pc-srow .pc-bar { grid-column: 1 / -1; }
   .pc-price { margin-inline-start: 0; flex-basis: 100%; }
 }
+
+
+/* Entrance and count-up. Rows stay visible without JS. html.pc-anim is set by a head script when motion is allowed. */
+.pc-count {
+  position: relative;
+  display: inline-block;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  hyphens: none;
+}
+.pc-count-sizer {
+  visibility: hidden;
+  pointer-events: none;
+}
+.pc-count-live {
+  position: absolute;
+  inset: 0;
+  text-align: start;
+  white-space: nowrap;
+}
+
+html.pc-anim .pc-row,
+html.pc-anim .pc-card,
+html.pc-anim .pc-summary,
+html.pc-anim .pc-table tbody tr {
+  opacity: 0;
+  transform: translateY(12px);
+}
+html.pc-anim .pc-row.is-in,
+html.pc-anim .pc-card.is-in,
+html.pc-anim .pc-summary.is-in,
+html.pc-anim .pc-table tbody tr.is-in {
+  opacity: 1;
+  transform: none;
+  transition: opacity 0.55s ease, transform 0.55s ease;
+}
+
+/* If the script fails to load, reveal after a short wait so prices are never left hidden. */
+html.pc-anim .pc-row:not(.is-in),
+html.pc-anim .pc-card:not(.is-in),
+html.pc-anim .pc-summary:not(.is-in),
+html.pc-anim .pc-table tbody tr:not(.is-in) {
+  animation: pc-fallback-show 0s linear 2.5s forwards;
+}
+html.pc-anim .pc-row.is-in,
+html.pc-anim .pc-card.is-in,
+html.pc-anim .pc-summary.is-in,
+html.pc-anim .pc-table tbody tr.is-in {
+  animation: none;
+}
+@keyframes pc-fallback-show {
+  to { opacity: 1; transform: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html.pc-anim .pc-row,
+  html.pc-anim .pc-card,
+  html.pc-anim .pc-summary,
+  html.pc-anim .pc-table tbody tr,
+  html.pc-anim .pc-row:not(.is-in),
+  html.pc-anim .pc-card:not(.is-in),
+  html.pc-anim .pc-summary:not(.is-in),
+  html.pc-anim .pc-table tbody tr:not(.is-in) {
+    opacity: 1;
+    transform: none;
+    transition: none;
+    animation: none;
+  }
+}
