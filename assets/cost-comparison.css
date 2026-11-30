@@ -1,0 +1,57 @@
+/* Cost comparison pages. Separate file so this PR does not edit site.css. */
+.pc, .pc h1, .pc h2, .pc h3, .pc p, .pc li, .pc th, .pc td, .pc button, .pc .pc-name {
+  hyphens: none;
+  -webkit-hyphens: none;
+  overflow-wrap: normal;
+}
+.pc { max-width: 880px; margin: 0 auto; padding-bottom: 2.5rem; }
+.pc .lede { font-size: 1.12rem; color: var(--navy-70); margin: 0.6rem 0 1.3rem; }
+.pc-note { font-size: 0.95rem; color: var(--navy-70); margin: 0 0 1.2rem; }
+.pc-tablewrap { overflow-x: auto; margin: 1rem 0 1.6rem; border: 1px solid var(--line); border-radius: 16px; background: #fff; }
+.pc-table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+.pc-table th, .pc-table td { padding: 0.75rem 0.9rem; text-align: start; border-bottom: 1px solid var(--line); vertical-align: top; }
+.pc-table th { background: var(--tq-08); font-weight: 700; color: var(--navy); }
+.pc-table tr:last-child th, .pc-table tr:last-child td { border-bottom: 0; }
+.pc-table .num, .pc-table [dir="ltr"] { white-space: nowrap; }
+.pc-table a { color: var(--navy); font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
+.pc-summary { background: var(--navy); color: #fff; border-radius: 20px; padding: 1.25rem 1.3rem; margin: 0 0 1.2rem; }
+.pc-summary h2, .pc-summary h3 { color: #fff; margin: 0 0 0.9rem; font-size: 1.15rem; }
+.pc-slist, .pc-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.8rem; }
+.pc-srow { display: grid; grid-template-columns: 10rem 1fr auto; align-items: center; gap: 0.7rem; }
+.pc-sname { font-weight: 600; }
+.pc-sval { font-size: 0.95rem; text-align: end; }
+.pc-bar { position: relative; display: block; height: 12px; border-radius: 999px; background: rgba(255,255,255,0.12); overflow: hidden; }
+.pc-list .pc-bar { background: #e8eef5; }
+.pc-fill { position: absolute; inset-block: 0; inset-inline-start: 0; border-radius: 999px; background: #9aa8bb; display: block; }
+.pc-srow-tr .pc-fill, .pc-row-tr .pc-fill { background: #8fd9ec; }
+.pc-row { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 0.9rem 1rem; }
+.pc-row-tr { border: 2px solid var(--tq); }
+.pc-head { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem 0.7rem; margin-bottom: 0.55rem; }
+.pc-code { display: inline-flex; align-items: center; justify-content: center; min-width: 2.4rem; height: 2rem; padding-inline: 0.4rem; border-radius: 8px; background: var(--tq-08); color: var(--navy); font-weight: 700; font-size: 0.8rem; letter-spacing: 0.04em; direction: ltr; }
+.pc-code-tr { background: var(--tq); color: #fff; }
+.pc-name { font-weight: 700; color: var(--navy); }
+.pc-price { margin-inline-start: auto; font-weight: 700; color: var(--navy); }
+.pc-equiv { display: block; font-weight: 500; font-size: 0.85rem; color: var(--navy-70); margin-top: 0.15rem; }
+.pc-scope { margin: 0.55rem 0 0; font-size: 0.9rem; color: var(--navy-70); }
+.pc-grid { display: grid; gap: 0.8rem; margin: 1rem 0 1.6rem; }
+@media (min-width: 700px) { .pc-grid { grid-template-columns: 1fr 1fr; } }
+.pc-card { display: block; border: 1px solid var(--line); border-radius: 16px; padding: 1rem 1.1rem; background: #fff; color: inherit; text-decoration: none; }
+.pc-card:hover { border-color: var(--tq); }
+.pc-card h3 { margin: 0 0 0.35rem; font-size: 1.05rem; }
+.pc-card p { margin: 0; color: var(--navy-70); font-size: 0.95rem; }
+.pc-cta { margin: 1.8rem 0 0; padding: 1.3rem 1.4rem; background: var(--tq-08); border-radius: 16px; }
+.pc-cta h2 { margin: 0 0 0.5rem; font-size: 1.25rem; }
+.pc-cta .ctas { display: flex; flex-wrap: wrap; gap: 0.7rem; margin-top: 0.9rem; }
+.sp-src-box { margin: 1.8rem 0 0; border: 1px solid var(--line); border-radius: 14px; background: #fff; padding: 0 1.1rem; }
+.sp-src-box summary { cursor: pointer; font-weight: 700; padding: 1rem 0; }
+.sp-src-box ol, .sp-src-box ul { margin: 0 0 1rem; padding-inline-start: 1.2rem; }
+.sp-src-box li { margin: 0 0 0.45rem; font-size: 0.92rem; color: var(--navy-70); }
+.sp-src-box a { color: var(--navy); }
+.pc-attr { margin: 1.4rem 0 0; font-size: 0.92rem; color: var(--navy-70); }
+.pc-related { margin: 1.4rem 0 0; }
+.pc-w-8{width:8%}.pc-w-10{width:10%}.pc-w-12{width:12%}.pc-w-14{width:14%}.pc-w-16{width:16%}.pc-w-18{width:18%}.pc-w-20{width:20%}.pc-w-22{width:22%}.pc-w-24{width:24%}.pc-w-26{width:26%}.pc-w-28{width:28%}.pc-w-30{width:30%}.pc-w-32{width:32%}.pc-w-35{width:35%}.pc-w-38{width:38%}.pc-w-40{width:40%}.pc-w-42{width:42%}.pc-w-45{width:45%}.pc-w-48{width:48%}.pc-w-50{width:50%}.pc-w-55{width:55%}.pc-w-60{width:60%}.pc-w-65{width:65%}.pc-w-70{width:70%}.pc-w-75{width:75%}.pc-w-80{width:80%}.pc-w-85{width:85%}.pc-w-90{width:90%}.pc-w-95{width:95%}.pc-w-100{width:100%}
+@media (max-width: 640px) {
+  .pc-srow { grid-template-columns: 1fr auto; }
+  .pc-srow .pc-bar { grid-column: 1 / -1; }
+  .pc-price { margin-inline-start: 0; flex-basis: 100%; }
+}
