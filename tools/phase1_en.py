@@ -206,7 +206,7 @@ PAGES['pediatric-bone-marrow-transplant-turkey'] = dict(
   meta='Pediatric bone marrow transplant in Turkey: conditions treated, parents and siblings as donors, the stages, length of stay, the family’s role, and what to send for review.',
   h1='Pediatric bone marrow transplant in Turkey: a guide for families',
   crumb='Pediatric BMT',
-  lead=('Yes. Bone marrow transplants for children are performed at Biruni University Hospital in Istanbul, in a dedicated pediatric center with isolation rooms and a specialist team available around the clock. '
+  lead=('Bone marrow transplants for children are performed at Biruni University Hospital in Istanbul, in a dedicated pediatric center with isolation rooms and a specialist team available around the clock. '
         'The team assesses your child’s case after reviewing the reports and explains the type of transplant and the suitable donor before you travel.'),
   sections=[
     dict(h='Which conditions are treated with transplant in children?', faq=True, b=(
