@@ -4,19 +4,24 @@ Run from the repo root: python3 tools/build_phase1_pages.py
 Copy lives in tools/phase1_ar.py and tools/phase1_en.py."""
 import html, json, os, re, sys, urllib.parse
 sys.path.insert(0, os.path.dirname(__file__))
-import phase1_ar, phase1_en
+import phase1_ar, phase1_en, phase1_ru
 
 BASE = 'https://birunibridge.com'
 DATE, DATE_AR, DATE_EN = '2026-12-01', '1 ديسمبر 2026', '1 December 2026'
 LANGS_ALL = [('ar', 'ar', 'AR'), ('en', 'en', 'EN'), ('ru', 'ru', 'RU'), ('es', 'es', 'ES'), ('fr', 'fr', 'FR'),
              ('ur', 'ur', 'UR'), ('fa', 'fa', 'FA'), ('tr', 'tr', 'TR'), ('pt', 'pt-BR', 'PT')]
-BUILT = ['ar', 'en']
-CONTENT = {'ar': phase1_ar.PAGES, 'en': phase1_en.PAGES}
+BUILT = ['ar', 'en', 'ru']
+CONTENT = {'ar': phase1_ar.PAGES, 'en': phase1_en.PAGES, 'ru': phase1_ru.PAGES}
+REMOVED = ['car-t-bmt-cost-turkey']  # replaced by car-t-cost-turkey and bone-marrow-transplant-cost-turkey (never live)
+
+def langs_for(slug):
+    return [lg for lg in BUILT if slug in CONTENT[lg]]
 
 # parent crumb, hero image, fallback page for languages without this page
 META = {
   'is-car-t-available-in-turkey': ('cellular-therapy', '/assets/img/cell.jpg', 'car-t-cell-therapy-turkey'),
-  'car-t-bmt-cost-turkey': ('hematology', '/assets/img/tablet.jpg', 'car-t-cell-therapy-turkey'),
+  'car-t-cost-turkey': ('cellular-therapy', '/assets/img/tablet.jpg', 'car-t-cell-therapy-turkey'),
+  'bone-marrow-transplant-cost-turkey': ('bone-marrow-transplant', '/assets/img/tablet.jpg', 'bone-marrow-transplant-turkey'),
   'car-t-vs-bmt-vs-chemotherapy': ('hematology', '/assets/img/lab_microscope.jpg', 'car-t-cell-therapy-turkey'),
   'car-t-treatment-journey-turkey': ('cellular-therapy', '/assets/img/fac/room-1600.webp', 'car-t-cell-therapy-turkey'),
   'car-t-side-effects-crs-icans': ('cellular-therapy', '/assets/img/fac/icu-1600.webp', 'car-t-cell-therapy-turkey'),
@@ -36,10 +41,15 @@ PARENTS = {
          'hematology': ('/en/medical-centers/hematology/', 'Hematology center', True),
          'bone-marrow-transplant': ('/en/medical-centers/bone-marrow-transplant/', 'Bone marrow transplant', True),
          'patient-journey': ('/en/patient-journey/', 'Patient journey', False)},
+  'ru': {'cellular-therapy': ('/ru/medical-centers/cellular-therapy/', 'Клеточная терапия и CAR-T', True),
+         'hematology': ('/ru/medical-centers/hematology/', 'Центр гематологии', True),
+         'bone-marrow-transplant': ('/ru/medical-centers/bone-marrow-transplant/', 'Трансплантация костного мозга', True),
+         'patient-journey': ('/ru/patient-journey/', 'Путь пациента', False)},
 }
 EXISTING = {
   'ar': {'car-t-cell-therapy-turkey': 'العلاج بخلايا CAR-T في تركيا', 'bone-marrow-transplant-turkey': 'زراعة نخاع العظم في تركيا', 'cancer-treatment-turkey': 'علاج السرطان في تركيا'},
   'en': {'car-t-cell-therapy-turkey': 'CAR-T cell therapy in Turkey', 'bone-marrow-transplant-turkey': 'Bone marrow transplant in Turkey', 'cancer-treatment-turkey': 'Cancer treatment in Turkey'},
+  'ru': {'car-t-cell-therapy-turkey': 'CAR-T терапия в Турции', 'bone-marrow-transplant-turkey': 'Трансплантация костного мозга в Турции', 'cancer-treatment-turkey': 'Лечение рака в Турции'},
 }
 L = {
   'ar': dict(home='الرئيسية', centers='المراكز الطبية', pill='دليل القرار', cta='تواصل مع فريق بيروني', wa='واتساب',
@@ -52,6 +62,11 @@ L = {
              src='Sources', spec='Specialties involved', spec_p='Your file is reviewed by the relevant specialty at Biruni University Hospital, and we at Biruni Bridge coordinate that review.',
              spec_note='The hospital team assigns your treating physician after reviewing your reports, and we share their details with you during coordination.',
              rel='Related pages', hello='Hello', line="I'd like to ask about…", brand='Biruni Bridge', locale='en_US', form='Contact the Biruni team'),
+  'ru': dict(home='Главная', centers='Медицинские центры', pill='Руководство для решения', cta='Свяжитесь с командой Бируни', wa='WhatsApp',
+             attr='Подготовлено Biruni Bridge в координации с командой больницы Бируни. Последнее обновление: <time datetime="%s">%s</time>.' % (DATE, '1 декабря 2026'),
+             src='Источники', spec='Задействованные специальности', spec_p='Ваши документы рассматривает профильная специальность больницы Университета Бируни, а мы в Biruni Bridge координируем этот процесс.',
+             spec_note='Лечащего врача назначает команда больницы после изучения ваших документов, и мы сообщаем вам его данные в ходе координации.',
+             rel='Связанные страницы', hello='Здравствуйте', line='Хочу уточнить информацию', brand='Biruni Bridge', locale='ru_RU', form='Свяжитесь с командой Бируни'),
 }
 
 def plain(h):
@@ -71,10 +86,10 @@ def tmpl(lang):
     t['body_pre'] = s[s.find('</head>'):s.find('<nav class="crumbs"')]
     t['tail'] = s[s.find('<aside class="side">'):]
     t['chev'] = re.search(r'<nav class="crumbs"[^>]*><a [^>]*>[^<]*</a>(<svg.*?</svg>)', s).group(1)
-    m = re.search(r'<span class="pill">(<svg.*?</svg>)', s); t['pill_svg'] = m.group(1)
-    m = re.search(r'<a class="btn white" href="#form">(<svg.*?</svg>)', s); t['up_svg'] = m.group(1)
-    m = re.search(r'(<svg class="ico wa-g".*?</svg>)', s, re.S); t['wa_svg'] = m.group(1)
-    m = re.search(r'<a class="more qa-top" href="[^"]*">(<svg.*?</svg>).*?(<svg.*?</svg>)</a>', s); t['qa_svg1'], t['qa_svg2'] = m.group(1), m.group(2)
+    m = re.search(r'<span class="pill">(<svg.*?</svg>)', s); t['pill_svg'] = m.group(1) if m else ''
+    m = re.search(r'<a class="btn white" href="#form">(<svg.*?</svg>)', s); t['up_svg'] = m.group(1) if m else ''
+    m = re.search(r'(<svg class="ico wa-g".*?</svg>)', s, re.S); t['wa_svg'] = m.group(1) if m else ''
+    m = re.search(r'<a class="more qa-top" href="[^"]*">(<svg.*?</svg>).*?(<svg.*?</svg>)</a>', s); t['qa_svg1'], t['qa_svg2'] = (m.group(1), m.group(2)) if m else ('', '')
     m = re.search(r'<summary>[^<]*(<svg.*?</svg>)</summary>', s); t['sum_svg'] = m.group(1) if m else ''
     return t
 
@@ -82,7 +97,11 @@ AR_T = tmpl('ar')
 EN_T = tmpl('en')
 if not EN_T['sum_svg']:
     EN_T['sum_svg'] = AR_T['sum_svg']
-T = {'ar': AR_T, 'en': EN_T}
+RU_T = tmpl('ru')
+for _k in ('qa_svg1', 'qa_svg2', 'sum_svg', 'pill_svg', 'up_svg', 'wa_svg'):
+    if not RU_T[_k]:
+        RU_T[_k] = EN_T[_k]
+T = {'ar': AR_T, 'en': EN_T, 'ru': RU_T}
 
 def wa_href(lang, name):
     msg = L[lang]['hello'] + ' (Biruni Bridge) – ' + name + ': ' + L[lang]['line']
@@ -99,7 +118,7 @@ def build(lang, slug, p):
     wa = wa_href(lang, page_name(p['title']))
     esc = lambda x: html.escape(x, quote=True)
     # head
-    alts = ''.join(f'<link rel="alternate" hreflang="{lg}" href="{BASE}/{lg}/{slug}/">' for lg in BUILT)
+    alts = ''.join(f'<link rel="alternate" hreflang="{lg}" href="{BASE}/{lg}/{slug}/">' for lg in langs_for(slug))
     alts += f'<link rel="alternate" hreflang="x-default" href="{BASE}/en/{slug}/">'
     faqs = [s for s in p['sections'] if s.get('faq')]
     ld_faq = {"@context": "https://schema.org", "@type": "FAQPage", "@id": url + '#faq',
@@ -127,7 +146,7 @@ def build(lang, slug, p):
     # body chrome
     body = t['body_pre']
     langs = '<div class="langs">' + ''.join(
-        f'<a class="{"on" if lg == lang else ""}" href="/{lg}/{slug if lg in BUILT else fallback}/" hreflang="{hl}" lang="{hl}">{lab}</a>'
+        f'<a class="{"on" if lg == lang else ""}" href="/{lg}/{slug if lg in langs_for(slug) else fallback}/" hreflang="{hl}" lang="{hl}">{lab}</a>'
         for lg, hl, lab in LANGS_ALL) + '</div>'
     body = re.sub(r'<div class="langs">.*?</div>', langs, body, count=1, flags=re.S)
     crumb_html = '<nav class="crumbs" aria-label="breadcrumb">' + t['chev'].join(
@@ -161,6 +180,11 @@ def build(lang, slug, p):
 
 def main():
     written = []
+    import shutil
+    for old in REMOVED:
+        for lang in BUILT:
+            if os.path.isdir(f'{lang}/{old}'):
+                shutil.rmtree(f'{lang}/{old}')
     for lang in BUILT:
         for slug, p in CONTENT[lang].items():
             d = f'{lang}/{slug}'
@@ -169,11 +193,13 @@ def main():
             written.append(d)
     # sitemap
     sm = open('sitemap.xml', encoding='utf-8').read()
+    for old in REMOVED:
+        sm = re.sub(r'<url><loc>' + re.escape(BASE) + r'/[a-z]{2}/' + re.escape(old) + r'/</loc>.*?</url>\n?', '', sm)
     for slug in CONTENT['ar']:
-        for lang in BUILT:
+        for lang in langs_for(slug):
             loc = f'{BASE}/{lang}/{slug}/'
             sm = re.sub(r'<url><loc>' + re.escape(loc) + r'</loc>.*?</url>\n?', '', sm)
-            links = ''.join(f'<xhtml:link rel="alternate" hreflang="{lg}" href="{BASE}/{lg}/{slug}/"/>' for lg in BUILT)
+            links = ''.join(f'<xhtml:link rel="alternate" hreflang="{lg}" href="{BASE}/{lg}/{slug}/"/>' for lg in langs_for(slug))
             links += f'<xhtml:link rel="alternate" hreflang="x-default" href="{BASE}/en/{slug}/"/>'
             entry = f'<url><loc>{loc}</loc><lastmod>{DATE}</lastmod>{links}</url>\n'
             # insert after the CAR-T hub group (keeps the end of the file free for other open PRs)

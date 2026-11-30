@@ -10,11 +10,21 @@ SRC_CART = ['Kim WS et al., Blood 2026، دراسة CRC01-01 المرحلة ال
             'إعلان شركة Curocell الرسمي، 25 فبراير 2026.',
             'بيانات برنامج Biruni Cell Therapy في مستشفى جامعة بيروني.']
 SRC_NCI = '<a href="https://www.cancer.gov/about-cancer/treatment/research/car-t-cells" rel="noopener noreferrer" target="_blank" dir="ltr">National Cancer Institute. CAR T Cells</a>'
-SRC_ASTCT = '<a href="https://doi.org/10.1016/j.bbmt.2018.12.758" rel="noopener noreferrer" target="_blank" dir="ltr">Lee DW et al. ASTCT Consensus Grading for CRS and Neurologic Toxicity. Biol Blood Marrow Transplant 2019</a>'
-SRC_NMDP = '<a href="https://www.nmdp.org/patients/understanding-transplant/hla-matching" rel="noopener noreferrer" target="_blank" dir="ltr">NMDP. HLA matching</a>'
 SRC_NCI_BMT = '<a href="https://www.cancer.gov/about-cancer/treatment/types/stem-cell-transplant" rel="noopener noreferrer" target="_blank" dir="ltr">National Cancer Institute. Stem Cell Transplants in Cancer Treatment</a>'
 SRC_MFA = '<a href="https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa" rel="noopener noreferrer" target="_blank" dir="ltr">Republic of Türkiye Ministry of Foreign Affairs. Visa Information for Foreigners</a>'
 SRC_ONC = 'كتيب مركز الأورام في مستشفى جامعة بيروني، 2026.'
+SRC_ASTCT = '<a href="https://pubmed.ncbi.nlm.nih.gov/30592986/" rel="noopener noreferrer" target="_blank" dir="ltr">Lee DW et al. ASTCT Consensus Grading for Cytokine Release Syndrome and Neurologic Toxicity Associated with Immune Effector Cells. Biol Blood Marrow Transplant 2019;25:625–638</a>'
+SRC_FDA_REMS = '<a href="https://www.fda.gov/vaccines-blood-biologics/safety-availability-biologics/fda-eliminates-risk-evaluation-and-mitigation-strategies-rems-autologous-chimeric-antigen-receptor" rel="noopener noreferrer" target="_blank" dir="ltr">FDA Safety Communication, 26 June 2025: REMS eliminated for autologous CAR T cell immunotherapies; labels advise avoiding driving for two weeks</a>'
+SRC_NMDP = '<a href="https://www.nmdp.org/patients/understanding-transplant/finding-a-donor/hla-typing-matching" rel="noopener noreferrer" target="_blank" dir="ltr">NMDP. What is HLA? HLA typing and matching</a>'
+SRC_EBMT = '<a href="https://www.ncbi.nlm.nih.gov/books/NBK553927/" rel="noopener noreferrer" target="_blank" dir="ltr">The EBMT Handbook, 7th ed. (2019), Chapter 9: Histocompatibility</a>'
+SRC_TK_SA = '<a href="https://www.turkishairlines.com/en-ro/flights/country/saudi-arabia/" rel="noopener noreferrer" target="_blank" dir="ltr">Turkish Airlines. Flights to Saudi Arabia</a>'
+SRC_TK_LY = '<a href="https://www.turkishairlines.com/en-int/flights/flights-to-tripoli/" rel="noopener noreferrer" target="_blank" dir="ltr">Turkish Airlines. Flights to Tripoli</a>'
+SRC_FT_LY = '<a href="https://flyteam.jp/en/airline_route/ist_mra" rel="noopener noreferrer" target="_blank" dir="ltr">FlyTeam (OAG data). Istanbul to Misrata schedules</a>'
+SRC_DF_KE = '<a href="https://www.directflights.com/NBO-IST" rel="noopener noreferrer" target="_blank" dir="ltr">Directflights.com. Nairobi to Istanbul nonstop schedule (Turkish Airlines TK608)</a>'
+SRC_HMPI = '<a href="https://hmpi.org/2026/02/18/car-t-therapy-escalating-costs-in-an-expanding-market/" rel="noopener noreferrer" target="_blank" dir="ltr">Health Management, Policy and Innovation, February 2026. CAR-T therapy: escalating costs in an expanding market (US list prices, 2025)</a>'
+SRC_NICE = '<a href="https://www.nice.org.uk/guidance/ta975/chapter/2-Information-about-tisagenlecleucel" rel="noopener noreferrer" target="_blank" dir="ltr">NICE TA975. Information about tisagenlecleucel (UK list price)</a>'
+SRC_NEWS = '<a href="/ar/news/car-t-updates-october-2026/">بيروني بريدج: مستجدات CAR-T، أكتوبر 2026</a>'
+
 
 PAGES = {}
 
@@ -41,6 +51,15 @@ PAGES['is-car-t-available-in-turkey'] = dict(
       '<p>في الدراسة المحورية من المرحلة الثانية CRC01-01 (Kim WS et al., Blood 2026)، لدى البالغين المصابين بلمفومة الخلايا البائية الكبيرة المنتكسة أو المقاومة بعد خطين علاجيين أو أكثر:</p>'
       '<ul><li>معدل الاستجابة الموضوعية (تراجع المرض بوضوح): 75.3%.</li><li>معدل الاستجابة الكاملة (عدم رصد مرض قابل للكشف): 67.1%.</li>'
       '<li>لم يُبلَّغ في الدراسة عن متلازمة إطلاق السيتوكين من الدرجة الرابعة.</li></ul>')),
+    dict(h='ما المعتمد من علاج CAR-T وما الذي لا يزال قيد الدراسة؟', faq=True, b=(
+      '<p>الاستطبابات المعتمدة اليوم تخص سرطانات دم محددة من الخلايا البائية: لمفومة الخلايا البائية الكبيرة، واللمفومة الجريبية، ولمفومة الخلايا الوشاحية، وابيضاض الدم الليمفاوي الحاد للخلايا البائية، والورم النقوي المتعدد. '
+      'وقد نال ' + R + ' الموافقة التنظيمية الكاملة في كوريا الجنوبية عام 2026 بعد الدراسة المحورية CRC01-01. أما المجالات التي لا تزال قيد الدراسة على المنصة نفسها فهي:</p>'
+      '<ul><li>ابيضاض الدم الليمفاوي الحاد للخلايا البائية لدى البالغين: قيد التطوير السريري.</li><li>لمفومة الجهاز العصبي المركزي: ضمن دراسة تجريبية.</li>'
+      '<li>الذئبة الشديدة: دراسة مبكرة لما يُعرف بإعادة ضبط المناعة.</li><li>الأورام الصلبة عمومًا: ما يزال استخدام CAR-T فيها في معظمه ضمن التجارب السريرية.</li></ul>')),
+    dict(h='ما آخر مستجدات CAR-T في تركيا وحول العالم؟', faq=True, b=(
+      '<p>في تركيا أصبح ' + R + ' متاحًا عبر برنامج Biruni Cell Therapy بتصنيع محلي بمعايير GMP بعد نقل التكنولوجيا من Curocell، وأعلنت Curocell في 25 فبراير 2026 أن أحد المشاركين الأوائل المصابين بلمفومة الخلايا البائية الكبيرة حافظ على استجابة كاملة خمس سنوات دون انتكاس (حالة فردية واحدة). '
+      'وحول العالم حوّلت إدارة الغذاء والدواء الأمريكية في أبريل 2026 موافقة معجّلة إلى موافقة كاملة لعلاج CAR-T في لمفومة الخلايا الوشاحية، وذُكرت موافقة تنظيمية في الصين على علاج CAR-T لورم صلب يستهدف Claudin 18.2، وأُعلن في أكتوبر 2026 توسيع دراسة محورية في ابيضاض ولمفومة الخلايا التائية. '
+      'اقرأ <a href="/ar/news/car-t-updates-october-2026/">مستجدات CAR-T: أسئلة شائعة (أكتوبر 2026)</a>.</p>')),
     dict(h='من يقرر أن علاج CAR-T مناسب لي؟', faq=True, b=(
       '<p>يقرر ذلك مجلس طبي متعدد التخصصات لكل حالة على حدة. ويدرس المجلس نوع المرض ومرحلته، والعلاجات السابقة ونتائجها، وحالة المرض الحالية، ووظائف القلب والكلى والكبد، ووجود عدوى نشطة، واللياقة العامة. '
       'وبعد المراجعة نوضح لك القرار والخطة المقترحة بلغة واضحة.</p>')),
@@ -51,62 +70,101 @@ PAGES['is-car-t-available-in-turkey'] = dict(
       '<p>نعم، نستقبل تقارير الأطفال واليافعين ونحيلها إلى الفريق المختص، إذ يشارك مركز زراعة نخاع العظم للأطفال في إدارة البرنامج. ومن أبرز الحالات التي تُقيَّم ابيضاض الدم الليمفاوي الحاد للخلايا البائية بعد الانتكاس أو عدم الاستجابة الكاملة للعلاج الكيميائي.</p>')),
     dict(h='كم تبلغ تكلفة علاج CAR-T في تركيا؟', faq=True, b=(
       '<p>تُحدَّد التكلفة لكل حالة بعد مراجعة التقارير، لأنها تتبع التشخيص والعلاج التمهيدي ومدة المراقبة والإقامة. ونقدم لك تقديرًا مكتوبًا يوضح ما يشمله. '
-      'اقرأ <a href="/ar/car-t-bmt-cost-turkey/">تكلفة علاج CAR-T وزراعة النخاع في تركيا</a>.</p>')),
+      'اقرأ <a href="/ar/car-t-cost-turkey/">تكلفة علاج CAR-T في تركيا</a>.</p>')),
     dict(h='كيف أبدأ؟', faq=True, b='<p>' + START + '</p>'),
   ],
-  sources=SRC_CART + [SRC_NCI],
+  sources=SRC_CART + [SRC_NEWS, SRC_NCI],
   chips=['أمراض الدم', 'العلاج الخلوي وCAR-T', 'زراعة النخاع للبالغين', 'زراعة النخاع للأطفال'],
-  related=['car-t-cell-therapy-turkey', 'car-t-treatment-journey-turkey', 'car-t-vs-bmt-vs-chemotherapy', 'car-t-side-effects-crs-icans', 'car-t-bmt-cost-turkey', '/ar/medical-centers/cellular-therapy/|العلاج الخلوي وCAR-T', '/ar/medical-centers/hematology/|مركز أمراض الدم'],
+  related=['car-t-cell-therapy-turkey', 'car-t-treatment-journey-turkey', 'car-t-vs-bmt-vs-chemotherapy', 'car-t-side-effects-crs-icans', 'car-t-cost-turkey', '/ar/medical-centers/cellular-therapy/|العلاج الخلوي وCAR-T', '/ar/medical-centers/hematology/|مركز أمراض الدم'],
 )
 
-# 2 ─ Cost of CAR-T and BMT
-PAGES['car-t-bmt-cost-turkey'] = dict(
-  title='تكلفة علاج CAR-T وزراعة النخاع في تركيا | بيروني بريدج',
-  meta='تكلفة علاج CAR-T وزراعة نخاع العظم في تركيا: ما الذي يحدد المبلغ، وما يشمله التقدير المكتوب، وسعر الزراعة ابتداءً من 15,000 يورو، وكيف تطلب تقديرك.',
-  h1='تكلفة علاج CAR-T وزراعة نخاع العظم في تركيا',
-  crumb='تكلفة CAR-T وزراعة النخاع',
-  lead=('سعر زراعة نخاع العظم في تركيا ابتداءً من 15,000 يورو، أما تكلفة علاج CAR-T فتُحدَّد لكل مريض بعد مراجعة ملفه، لأنها تتبع التشخيص والعلاج التمهيدي ومدة المراقبة. '
-        'ونقدم لك نحن في بيروني بريدج، بالتنسيق مع فريق مستشفى بيروني، تقديرًا مكتوبًا يوضح ما يشمله المبلغ قبل السفر.'),
+# 2a ─ CAR-T cost
+PAGES['car-t-cost-turkey'] = dict(
+  title='تكلفة علاج CAR-T في تركيا 2026: ما يشمله السعر | بيروني بريدج',
+  meta='تكلفة علاج CAR-T في تركيا 2026: أسعار القائمة المنشورة في الولايات المتحدة والمملكة المتحدة، وما يشمله التقدير وما لا يشمله، والعوامل التي تحدد المبلغ.',
+  h1='تكلفة علاج CAR-T في تركيا 2026',
+  crumb='تكلفة علاج CAR-T',
+  lead=('تُحدَّد تكلفة علاج CAR-T في تركيا لكل مريض بعد مراجعة ملفه، لأنها تتبع التشخيص والعلاج التمهيدي ومدة المراقبة والإقامة. '
+        'ونقدم لك نحن في بيروني بريدج، بالتنسيق مع فريق مستشفى بيروني، تقديرًا مكتوبًا يوضح ما يشمله المبلغ وما لا يشمله قبل السفر.'),
   sections=[
-    dict(h='كم تبلغ تكلفة علاج CAR-T في تركيا؟', faq=True, b=(
-      '<p>لا ننشر رقمًا واحدًا لعلاج CAR-T، لأن كل خطة تُبنى على حالة المريض. وبعد مراجعة تقاريرك يصلك تقدير مكتوب مفصّل، يُبيّن المراحل المشمولة ومدة الإقامة المتوقعة في المستشفى وقربه.</p>')),
-    dict(h='ما العوامل التي تحدد تكلفة علاج CAR-T؟', faq=True, b=(
+    dict(h='لماذا لا ننشر رقمًا واحدًا لعلاج CAR-T؟', faq=True, b=(
+      '<p>لأن كل خطة تُبنى على حالة المريض: فبعض المرضى يحتاجون إلى علاج تجسيري في أثناء التصنيع، وبعضهم يحتاج إلى مراقبة أطول أو عناية مركزة. لذلك يصلك بعد مراجعة تقاريرك تقدير مكتوب مفصّل لحالتك أنت، لا رقم عام.</p>')),
+    dict(h='كم يكلف علاج CAR-T في دول أخرى؟', faq=True, b=(
+      '<p>أسعار القائمة المنشورة لمنتجات CAR-T المعتمدة مرتفعة في الدول التي تعلنها، وهي تخص المنتج وحده من دون الإقامة في المستشفى والمتابعة:</p>'
+      '<ul><li>الولايات المتحدة: تجاوز سعر القائمة لعدد من المنتجات المعتمدة 500,000 دولار في 2025، ومنها 593,533 دولارًا لـ Kymriah و503,580 دولارًا لـ Yescarta.</li>'
+      '<li>المملكة المتحدة: تذكر NICE سعر قائمة قدره 282,000 جنيه إسترليني للحقنة الواحدة من Kymriah.</li></ul>'
+      '<p>وتضاف إلى هذه الأسعار في تلك الدول تكاليف المستشفى والمراقبة والأدوية الداعمة.</p>')),
+    dict(h='ماذا يشمل تقدير CAR-T الذي نقدمه؟', faq=True, b=(
       '<ul><li>التقييم قبل العلاج: الفحوص المخبرية والتصوير وتقييم وظائف القلب والرئتين.</li>'
       '<li>جمع الخلايا التائية بالفصادة (فصل الخلايا من الدم بجهاز خاص).</li>'
       '<li>التصنيع المحلي بمعايير GMP مع فحوص الهوية والتعقيم والجودة والتتبع.</li>'
-      '<li>العلاج التجسيري (علاج مؤقت يضبط المرض في أثناء التصنيع) إن احتاجت إليه الحالة.</li>'
       '<li>العلاج المستنفد للخلايا الليمفاوية (كيميائي قصير منخفض الجرعة يهيّئ الجسم قبل الحقن).</li>'
-      '<li>الحقن ومدة المراقبة في المستشفى، والعناية المركزة إن لزمت، والأدوية الداعمة.</li>'
-      '<li>الإقامة قرب المركز في الأسابيع الأولى، وسكن المرافق، والنقل، والمتابعة بعد العودة.</li></ul>')),
-    dict(h='كم تبلغ تكلفة زراعة نخاع العظم في تركيا؟', faq=True, b=(
-      '<p>سعر زراعة نخاع العظم ابتداءً من 15,000 يورو. ويُحدَّد المبلغ النهائي في عرض مكتوب بعد مراجعة الملف ونوع الزراعة المناسب لحالتك.</p>')),
-    dict(h='ما الذي يغيّر تكلفة زراعة نخاع العظم؟', faq=True, b=(
-      '<ul><li>نوع الزراعة: ذاتية (من خلايا المريض نفسه) أو خيفية (من متبرع).</li>'
-      '<li>المتبرع: فحص الأنسجة HLA للمريض والأقارب، وفحص المتبرع وجمع خلاياه، أو البحث في سجلات المتبرعين.</li>'
-      '<li>العلاج التحضيري (كيميائي عالي الجرعة، وأحيانًا إشعاع) ومدة الإقامة في غرف العزل حتى الالتحام (بدء الخلايا الجديدة في إنتاج الدم).</li>'
-      '<li>نقل الدم ومشتقاته، وأدوية الوقاية من العدوى ومن داء الطعم ضد المضيف.</li>'
-      '<li>مدة البقاء قرب المركز بعد الخروج، وزيارات المتابعة.</li></ul>')),
-    dict(h='ماذا يشمل التقدير المكتوب الذي نقدمه؟', faq=True, b=(
-      '<p>يذكر التقدير المراحل الطبية المشمولة، ومدة الإقامة المتوقعة في المستشفى، والأدوية الأساسية، ويوضح البنود التي تُحسب منفصلة إن وُجدت، مثل سكن المرافق والنقل. '
-      'ويُرسل إليك مكتوبًا لتقارن على أساس واضح، ويمكن تقديمه إلى جهة التمويل أو التأمين مع التقارير الطبية المترجمة.</p>')),
-    dict(h='هل يغطي التأمين الدولي علاج CAR-T أو زراعة النخاع؟', faq=True, b=(
-      '<p>تختلف التغطية بحسب الوثيقة وجهة التأمين. ونرسل إلى شركة التأمين أو الجهة الحكومية الممولة التقرير الطبي والتقدير المكتوب، وننسق الموافقة المسبقة قبل السفر. '
+      '<li>الحقن ومدة المراقبة المخطط لها في المستشفى، والأدوية الداعمة الأساسية.</li></ul>')),
+    dict(h='ما البنود التي قد تُحسب منفصلة؟', faq=True, b=(
+      '<ul><li>العلاج التجسيري (علاج مؤقت يضبط المرض في أثناء التصنيع) إن احتاجت إليه الحالة.</li>'
+      '<li>العناية المركزة أو تمديد الإقامة إذا ظهرت مضاعفات تحتاج إلى علاج إضافي.</li>'
+      '<li>الإقامة قرب المركز بعد الخروج، وسكن المرافق، والنقل، وتذاكر السفر.</li>'
+      '<li>التحاليل والتصوير في أثناء المتابعة بعد العودة إلى بلدك.</li></ul>'
+      '<p>ويذكر التقدير المكتوب كل بند من هذه البنود صراحةً، فتعرف ما يشمله المبلغ قبل السفر.</p>')),
+    dict(h='ما العوامل التي تغيّر تكلفة علاج CAR-T؟', faq=True, b=(
+      '<ul><li>نوع المرض ومرحلته ونشاطه عند الوصول.</li><li>الحاجة إلى علاج تجسيري ونوعه.</li>'
+      '<li>مدة المراقبة بعد الحقن، وظهور متلازمة إطلاق السيتوكين أو السمية العصبية ودرجتهما.</li>'
+      '<li>مدة البقاء قرب المركز، وعدد المرافقين.</li></ul>')),
+    dict(h='هل يغطي التأمين أو جهة التمويل علاج CAR-T؟', faq=True, b=(
+      '<p>تختلف التغطية بحسب الوثيقة والجهة. ونرسل إلى شركة التأمين أو الجهة الحكومية الممولة التقرير الطبي والتقدير المكتوب، وننسق الموافقة المسبقة قبل السفر. '
       'اقرأ <a href="/ar/international-insurance/">التأمين الدولي</a>.</p>')),
     dict(h='كيف أحصل على تقدير لحالتي؟', faq=True, b='<p>' + START + '</p>'),
   ],
-  sources=['التقدير لكل حالة يصدر مكتوبًا عن بيروني بريدج بالتنسيق مع فريق مستشفى بيروني بعد مراجعة الملف الطبي.', SRC_NCI_BMT, SRC_NCI],
-  chips=['العلاج الخلوي وCAR-T', 'زراعة النخاع للبالغين', 'زراعة النخاع للأطفال', 'أمراض الدم'],
-  related=['car-t-cell-therapy-turkey', 'is-car-t-available-in-turkey', 'bone-marrow-transplant-turkey', 'car-t-vs-bmt-vs-chemotherapy', 'hla-matching-bone-marrow-donor', '/ar/international-insurance/|التأمين الدولي'],
+  sources=[SRC_HMPI, SRC_NICE] + SRC_CART[:1] + ['التقدير لكل حالة يصدر مكتوبًا عن بيروني بريدج بالتنسيق مع فريق مستشفى بيروني بعد مراجعة الملف الطبي.'],
+  chips=['العلاج الخلوي وCAR-T', 'أمراض الدم', 'زراعة النخاع للبالغين', 'الأورام الطبية'],
+  related=['car-t-cell-therapy-turkey', 'is-car-t-available-in-turkey', 'car-t-treatment-journey-turkey', 'bone-marrow-transplant-cost-turkey', 'car-t-vs-bmt-vs-chemotherapy', '/ar/international-insurance/|التأمين الدولي'],
+)
+
+# 2b ─ BMT cost
+PAGES['bone-marrow-transplant-cost-turkey'] = dict(
+  title='تكلفة زراعة نخاع العظم في تركيا: ذاتية ومن متبرع | بيروني بريدج',
+  meta='تكلفة زراعة نخاع العظم في تركيا ابتداءً من 15,000 يورو: الفرق بين الزراعة الذاتية والزراعة من متبرع، ومدة الإقامة، والبنود الإضافية، والتقدير المكتوب.',
+  h1='تكلفة زراعة نخاع العظم في تركيا: الزراعة الذاتية والزراعة من متبرع',
+  crumb='تكلفة زراعة نخاع العظم',
+  lead=('سعر زراعة نخاع العظم في تركيا ابتداءً من 15,000 يورو، ويُحدَّد المبلغ النهائي بحسب نوع الزراعة (ذاتية أو من متبرع) ومدة الإقامة. '
+        'ونقدم لك نحن في بيروني بريدج، بالتنسيق مع فريق مستشفى بيروني، عرضًا مكتوبًا بعد مراجعة ملفك يوضح ما يشمله المبلغ.'),
+  sections=[
+    dict(h='كم تبلغ تكلفة زراعة نخاع العظم في تركيا؟', faq=True, b=(
+      '<p>سعر زراعة نخاع العظم ابتداءً من 15,000 يورو. وهو سعر ابتداءً للفئة، ولا ننشر هنا تقسيمًا بين الزراعة الذاتية والزراعة من متبرع، لأن الرقم النهائي يُبنى على الخطة التي يقترحها فريق الزراعة بعد مراجعة الملف.</p>')),
+    dict(h='ما الفرق بين الزراعة الذاتية والزراعة من متبرع في التكلفة؟', faq=True, b=(
+      '<p>في الزراعة الذاتية تُجمع خلايا المريض نفسه وتُعاد إليه بعد العلاج عالي الجرعة، فلا توجد تكاليف متبرع، وتكون الإقامة أقصر في الغالب. '
+      'وفي الزراعة من متبرع (الخيفية) تُضاف فحوص HLA للمتبرعين المحتملين، وفحص المتبرع وجمع خلاياه، وأدوية الوقاية من داء الطعم ضد المضيف، وفترة متابعة أطول. لذلك تكون تكلفتها أعلى عادةً.</p>')),
+    dict(h='كم تستغرق الإقامة في زراعة نخاع العظم؟', faq=True, b=(
+      '<ul><li>الزراعة الذاتية: إقامة في المستشفى حتى الالتحام (بدء الخلايا الجديدة في إنتاج الدم)، ثم متابعة قريبة قبل السفر، وهي أقصر في الغالب.</li>'
+      '<li>الزراعة من متبرع: أسابيع في غرف العزل حتى الالتحام، ثم بقاء قرب المركز حتى نحو مئة يوم بعد الزراعة إذا سارت الأمور دون مضاعفات.</li></ul>'
+      '<p>ويحدد الفريق الجدول المتوقع لحالتك في الخطة المكتوبة.</p>')),
+    dict(h='ما البنود الإضافية التي قد تُحسب منفصلة؟', faq=True, b=(
+      '<ul><li>فحص HLA للأقارب، أو البحث عن متبرع غير قريب في السجلات الدولية.</li>'
+      '<li>سفر المتبرع وإقامته وفحصه وجمع خلاياه.</li>'
+      '<li>نقل الدم ومشتقاته عند الحاجة، والعناية المركزة إن لزمت.</li>'
+      '<li>علاج المضاعفات مثل العدوى أو داء الطعم ضد المضيف إذا ظهرت.</li>'
+      '<li>الإقامة قرب المركز بعد الخروج، وسكن المرافق، والنقل.</li></ul>'
+      '<p>ويذكر العرض المكتوب كل بند منها صراحةً قبل السفر.</p>')),
+    dict(h='ماذا يشمل العرض المكتوب؟', faq=True, b=(
+      '<p>يذكر العرض نوع الزراعة المقترح، والمراحل الطبية المشمولة، ومدة الإقامة المتوقعة في المستشفى وقربه، والأدوية الأساسية، والبنود التي تُحسب منفصلة. '
+      'ويمكن تقديمه إلى جهة التمويل أو التأمين مع التقارير الطبية المترجمة. اقرأ <a href="/ar/international-insurance/">التأمين الدولي</a>.</p>')),
+    dict(h='كيف أحصل على عرض لحالتي؟', faq=True, b='<p>' + START + '</p>'),
+  ],
+  sources=[SRC_NCI_BMT, SRC_ONC, 'السعر الابتدائي والعرض لكل حالة يصدران مكتوبين عن بيروني بريدج بالتنسيق مع فريق مستشفى بيروني.'],
+  chips=['زراعة النخاع للبالغين', 'زراعة النخاع للأطفال', 'أمراض الدم', 'المختبر والمناعة النسيجية'],
+  related=['bone-marrow-transplant-turkey', 'hla-matching-bone-marrow-donor', 'pediatric-bone-marrow-transplant-turkey', 'car-t-cost-turkey', 'car-t-vs-bmt-vs-chemotherapy', '/ar/medical-centers/bone-marrow-transplant/|مركز زراعة نخاع العظم'],
 )
 
 # 3 ─ CAR-T vs BMT vs chemotherapy
 TABLE_AR = ('<div class="tscroll"><table class="ptable"><thead><tr><th>وجه المقارنة</th><th>العلاج الكيميائي</th><th>زراعة نخاع العظم</th><th>علاج CAR-T</th></tr></thead><tbody>'
  '<tr><td>طريقة العمل</td><td>أدوية تستهدف الخلايا سريعة الانقسام</td><td>علاج تحضيري عالي الجرعة ثم ضخ خلايا جذعية تعيد بناء الدم والمناعة</td><td>خلايا تائية من المريض تُبرمج لتتعرف على هدف على سطح الخلايا السرطانية</td></tr>'
+ '<tr><td>الاستطبابات الرئيسية</td><td>معظم سرطانات الدم والأورام الصلبة في مراحل مختلفة</td><td>ابيضاض الدم الحاد، والورم النقوي، وبعض اللمفومات، وفشل النخاع، وبعض أمراض الدم الوراثية</td><td>سرطانات دم محددة من الخلايا البائية بعد الانتكاس أو المقاومة</td></tr>'
  '<tr><td>مصدر الخلايا</td><td>لا يحتاج إلى خلايا</td><td>المريض نفسه (ذاتية) أو متبرع متوافق (خيفية)</td><td>خلايا المريض نفسه، فلا يحتاج إلى متبرع</td></tr>'
- '<tr><td>عدد مرات الإعطاء</td><td>دورات متكررة</td><td>ضخ واحد بعد علاج تحضيري</td><td>حقنة واحدة غالبًا بعد علاج مستنفد قصير</td></tr>'
- '<tr><td>المدة المعتادة في المستشفى</td><td>غالبًا جلسات يومية أو إقامات قصيرة</td><td>أسابيع في غرف العزل حتى الالتحام</td><td>مراقبة في المستشفى بعد الحقن ثم بقاء قرب المركز</td></tr>'
+ '<tr><td>التحضير وعدد مرات الإعطاء</td><td>دورات متكررة على أسابيع أو أشهر</td><td>علاج تحضيري ثم ضخ واحد</td><td>علاج مستنفد قصير ثم حقنة واحدة غالبًا</td></tr>'
+ '<tr><td>المدة المعتادة</td><td>أشهر من الدورات، غالبًا بجلسات يومية أو إقامات قصيرة</td><td>أسابيع في غرف العزل حتى الالتحام، وفي الزراعة من متبرع بقاء قرب المركز حتى نحو مئة يوم</td><td>نحو 2 إلى 4 أسابيع من جمع الخلايا حتى الحقن، ثم مراقبة وبقاء قرب المركز في الأسابيع الأولى</td></tr>'
  '<tr><td>أبرز الآثار الجانبية</td><td>انخفاض تعداد الدم، والغثيان، وتساقط الشعر</td><td>العدوى، والتهاب الأغشية المخاطية، وداء الطعم ضد المضيف في الزراعة من متبرع</td><td>متلازمة إطلاق السيتوكين، والسمية العصبية ICANS، وانخفاض تعداد الدم</td></tr>'
- '<tr><td>موقعه المعتاد في الخطة</td><td>خط علاجي أول في كثير من الحالات</td><td>تثبيت الاستجابة أو علاج حالات عالية الخطورة أو فشل النخاع</td><td>سرطانات دم محددة بعد الانتكاس أو المقاومة</td></tr>'
+ '<tr><td>المتابعة بعد العلاج</td><td>تحاليل وتصوير بين الدورات وبعدها</td><td>متابعة قريبة ثم طويلة الأمد، وإعادة التطعيمات بعد الزراعة</td><td>مراقبة لصيقة في الأسابيع الأولى، ثم متابعة الاستجابة ومستوى الأجسام المضادة على المدى الطويل</td></tr>'
+ '<tr><td>موقعه المعتاد في الخطة</td><td>خط علاجي أول في كثير من الحالات</td><td>تثبيت الاستجابة أو علاج حالات عالية الخطورة أو فشل النخاع</td><td>بعد خطوط علاجية سابقة في استطبابات محددة</td></tr>'
  '</tbody></table></div>')
 PAGES['car-t-vs-bmt-vs-chemotherapy'] = dict(
   title='CAR-T أم زراعة النخاع أم الكيميائي؟ مقارنة | بيروني بريدج',
@@ -135,7 +193,7 @@ PAGES['car-t-vs-bmt-vs-chemotherapy'] = dict(
   ],
   sources=SRC_CART[:1] + [SRC_NCI, SRC_NCI_BMT],
   chips=['أمراض الدم', 'العلاج الخلوي وCAR-T', 'زراعة النخاع للبالغين', 'الأورام الطبية'],
-  related=['car-t-cell-therapy-turkey', 'bone-marrow-transplant-turkey', 'is-car-t-available-in-turkey', 'car-t-bmt-cost-turkey', '/ar/news/gene-therapy-vs-car-t/|الفرق بين العلاج الجيني وCAR-T', '/ar/medical-centers/hematology/|مركز أمراض الدم'],
+  related=['car-t-cell-therapy-turkey', 'bone-marrow-transplant-turkey', 'is-car-t-available-in-turkey', 'car-t-cost-turkey', 'bone-marrow-transplant-cost-turkey', '/ar/news/gene-therapy-vs-car-t/|الفرق بين العلاج الجيني وCAR-T', '/ar/medical-centers/hematology/|مركز أمراض الدم'],
 )
 
 # 4 ─ CAR-T journey
@@ -168,12 +226,12 @@ PAGES['car-t-treatment-journey-turkey'] = dict(
     dict(h='هل أحتاج إلى مرافق؟', faq=True, b=(
       '<p>نعم، يُطلب وجود مرافق بالغ يبقى مع المريض طوال فترة العلاج والإقامة القريبة من المستشفى، لأن بعض الأعراض قد تظهر متأخرة وتحتاج إلى تقييم سريع. ونرتب سكنًا مناسبًا للمريض والمرافق.</p>')),
     dict(h='هل يمكنني قيادة السيارة بعد الحقن؟', faq=True, b=(
-      '<p>يُنصح بعدم القيادة أو تشغيل الآلات مدة بعد الحقن يحددها الطبيب، وتوصي البروتوكولات الدولية لمنتجات CAR-T غالبًا بثمانية أسابيع، بسبب احتمال حدوث أعراض عصبية.</p>')),
+      '<p>يُنصح بعدم القيادة أو تشغيل الآلات مدة بعد الحقن يحددها الطبيب، بسبب احتمال حدوث أعراض عصبية. وتنص النشرات المعتمدة لدى إدارة الغذاء والدواء الأمريكية منذ يونيو 2025 على تجنب القيادة أسبوعين على الأقل بعد الحقن، والبقاء قرب مرفق صحي أسبوعين على الأقل.</p>')),
     dict(h='كيف أبدأ؟', faq=True, b='<p>' + START + '</p>'),
   ],
-  sources=SRC_CART + [SRC_NCI],
+  sources=SRC_CART + [SRC_FDA_REMS, SRC_NCI],
   chips=['العلاج الخلوي وCAR-T', 'أمراض الدم', 'زراعة النخاع للبالغين', 'العناية المركزة'],
-  related=['car-t-cell-therapy-turkey', 'is-car-t-available-in-turkey', 'car-t-side-effects-crs-icans', 'car-t-bmt-cost-turkey', '/ar/patient-journey/|رحلة المريض', '/ar/medical-centers/cellular-therapy/|العلاج الخلوي وCAR-T'],
+  related=['car-t-cell-therapy-turkey', 'is-car-t-available-in-turkey', 'car-t-side-effects-crs-icans', 'car-t-cost-turkey', '/ar/patient-journey/|رحلة المريض', '/ar/medical-centers/cellular-therapy/|العلاج الخلوي وCAR-T'],
 )
 
 # 5 ─ CRS / ICANS
@@ -207,15 +265,28 @@ PAGES['car-t-side-effects-crs-icans'] = dict(
       '<p>من الآثار المعروفة انخفاض تعداد خلايا الدم لأسابيع، وزيادة خطر العدوى، وانخفاض الأجسام المضادة لفترة لأن العلاج يستهدف الخلايا البائية. ويتابع الفريق التحاليل ويصف أدوية الوقاية من العدوى، وقد يعطي الغلوبولين المناعي عند الحاجة.</p>')),
     dict(h='ما الذي يراقبه المرافق بعد الخروج؟', faq=True, b=(
       '<p>يتعلم المرافق قبل الخروج علامات تستدعي الاتصال فورًا بالفريق: الحمّى، أو الدوخة، أو ضيق التنفس، أو التشوش، أو صعوبة الكلام، أو النعاس غير المعتاد، أو الرعشة. '
-      'ولهذا يبقى المريض قرب المركز في الأسابيع الأولى، ويُنصح بعدم القيادة مدة يحددها الطبيب، وتوصي البروتوكولات الدولية غالبًا بثمانية أسابيع.</p>')),
+      'ولهذا يبقى المريض قرب المركز في الأسابيع الأولى، ويُنصح بعدم القيادة مدة يحددها الطبيب، وتنص النشرات المعتمدة لدى إدارة الغذاء والدواء الأمريكية منذ يونيو 2025 على أسبوعين على الأقل.</p>')),
     dict(h='كيف أبدأ؟', faq=True, b='<p>' + START + '</p>'),
   ],
-  sources=SRC_CART[:1] + [SRC_ASTCT, SRC_NCI],
+  sources=SRC_CART[:1] + [SRC_ASTCT, SRC_FDA_REMS, SRC_NCI],
   chips=['العلاج الخلوي وCAR-T', 'أمراض الدم', 'العناية المركزة', 'طب الأعصاب'],
   related=['car-t-cell-therapy-turkey', 'car-t-treatment-journey-turkey', 'is-car-t-available-in-turkey', 'car-t-vs-bmt-vs-chemotherapy', '/ar/medical-centers/cellular-therapy/|العلاج الخلوي وCAR-T'],
 )
 
 # 6 ─ HLA
+HLA_SVG_AR = ('<figure style="margin:18px 0 6px"><svg viewBox="0 0 640 300" width="100%" role="img" aria-labelledby="hlaT hlaD" style="max-width:640px;display:block;background:#fff;border:1px solid var(--line);border-radius:16px">'
+ '<title id="hlaT">وراثة HLA وفرص التطابق بين الإخوة</title><desc id="hlaD">يرث كل طفل نصف HLA من الأب ونصفه من الأم. من بين أربع تركيبات ممكنة، يطابق أخ واحد المريض كليًا بنسبة 25%، ويطابقه نصفيًا اثنان (أي اثنان من كل أربعة)، ولا يطابقه واحد بنسبة 25%. والوالدان متطابقان نصفيًا دائمًا.</desc>'
+ '<g font-family="inherit" font-size="15" text-anchor="middle" fill="#0b2a4a" direction="rtl">'
+ '<text x="200" y="28" font-weight="700">الأب</text><rect x="165" y="38" width="30" height="40" rx="6" fill="#0BA5C4"/><rect x="205" y="38" width="30" height="40" rx="6" fill="#7FD3E3"/><text x="180" y="64" fill="#fff" font-weight="700">A</text><text x="220" y="64" font-weight="700">B</text>'
+ '<text x="440" y="28" font-weight="700">الأم</text><rect x="405" y="38" width="30" height="40" rx="6" fill="#F29F3D"/><rect x="445" y="38" width="30" height="40" rx="6" fill="#F7D08A"/><text x="420" y="64" fill="#fff" font-weight="700">C</text><text x="460" y="64" font-weight="700">D</text>'
+ '<path d="M200 82 V112 M80 112 H560" stroke="#9fb3c8" stroke-width="2" fill="none"/><path d="M440 82 V112" stroke="#9fb3c8" stroke-width="2"/>'
+ '<path d="M80 112 V138 M240 112 V138 M400 112 V138 M560 112 V138" stroke="#9fb3c8" stroke-width="2"/>'
+ '<rect x="50" y="142" width="28" height="38" rx="6" fill="#0BA5C4"/><rect x="82" y="142" width="28" height="38" rx="6" fill="#F29F3D"/><text x="64" y="167" fill="#fff" font-weight="700">A</text><text x="96" y="167" fill="#fff" font-weight="700">C</text><text x="80" y="204" font-weight="700">المريض</text>'
+ '<rect x="210" y="142" width="28" height="38" rx="6" fill="#0BA5C4"/><rect x="242" y="142" width="28" height="38" rx="6" fill="#F29F3D"/><text x="224" y="167" fill="#fff" font-weight="700">A</text><text x="256" y="167" fill="#fff" font-weight="700">C</text><text x="240" y="204">تطابق كامل</text><text x="240" y="224" font-size="13">25%</text>'
+ '<rect x="370" y="142" width="28" height="38" rx="6" fill="#0BA5C4"/><rect x="402" y="142" width="28" height="38" rx="6" fill="#F7D08A"/><text x="384" y="167" fill="#fff" font-weight="700">A</text><text x="416" y="167" font-weight="700">D</text><text x="400" y="204">تطابق نصفي</text><text x="400" y="224" font-size="13">25%، ومثلها BC</text>'
+ '<rect x="530" y="142" width="28" height="38" rx="6" fill="#7FD3E3"/><rect x="562" y="142" width="28" height="38" rx="6" fill="#F7D08A"/><text x="544" y="167" font-weight="700">B</text><text x="576" y="167" font-weight="700">D</text><text x="560" y="204">غير متطابق</text><text x="560" y="224" font-size="13">25%</text>'
+ '<text x="320" y="270" font-size="14">التطابق النصفي بين الإخوة في اثنين من كل أربعة، والوالدان والأبناء متطابقون نصفيًا دائمًا</text>'
+ '</g></svg><figcaption style="font-size:14px;margin-top:8px">رسم توضيحي: كل حرف يمثل مجموعة HLA موروثة من أحد الوالدين.</figcaption></figure>')
 PAGES['hla-matching-bone-marrow-donor'] = dict(
   title='فحص HLA لزراعة النخاع واختيار المتبرع | بيروني بريدج',
   meta='ما فحص HLA لزراعة نخاع العظم؟ معنى التطابق الكامل والنصفي، وفرصة تطابق الأخ أو الأخت، والمتبرع من السجلات، وما الذي ترسله من بلدك قبل السفر إلى تركيا.',
@@ -225,11 +296,11 @@ PAGES['hla-matching-bone-marrow-donor'] = dict(
   sections=[
     dict(h='ما HLA ولماذا يهم في الزراعة؟', faq=True, b=(
       '<p>HLA (مستضدات الكريات البيضاء البشرية) بروتينات يستخدمها جهاز المناعة للتمييز بين خلايا الجسم والخلايا الغريبة. وكلما كان التطابق أقرب بين المريض والمتبرع، قلّ خطر رفض الطعم وداء الطعم ضد المضيف (أن تهاجم خلايا المتبرع جسم المريض). '
-      'ويُرث الإنسان نصف جينات HLA من الأم ونصفها من الأب.</p>')),
+      'ويُرث الإنسان نصف جينات HLA من الأم ونصفها من الأب.</p>' + HLA_SVG_AR)),
     dict(h='ما المواقع التي يفحصها المختبر؟', faq=True, b=(
       '<p>يُجرى الفحص بالدقة العالية على المواقع HLA-A وHLA-B وHLA-C وHLA-DRB1، وكثيرًا ما يُضاف HLA-DQB1. ويُعبَّر عن التطابق بعدد المواقع المتطابقة، مثل 8 من 8 أو 10 من 10.</p>')),
     dict(h='ما أنواع المتبرعين؟', faq=True, b=(
-      '<ul><li>أخ أو أخت متطابق كليًا: الخيار المفضل عادةً، وفرصة كل منهم نحو 25%.</li>'
+      '<ul><li>أخ أو أخت متطابق كليًا: الخيار المفضل عادةً، وفرصة كل منهم نحو 25%، وفرصة كل منهم ليكون متطابقًا نصفيًا اثنان من كل أربعة.</li>'
       '<li>متبرع متطابق نصفيًا (هابلو): أحد الوالدين أو الأبناء أو أخ متطابق نصفيًا، مع بروتوكولات حديثة للوقاية من داء الطعم ضد المضيف.</li>'
       '<li>متبرع غير قريب من السجلات الدولية للمتبرعين، ويستغرق البحث والترتيب وقتًا أطول.</li></ul>')),
     dict(h='هل يمكن إجراء فحص HLA في بلدي قبل السفر؟', faq=True, b=(
@@ -244,9 +315,9 @@ PAGES['hla-matching-bone-marrow-donor'] = dict(
     dict(h='ما المستندات التي أرسلها؟', faq=True, b=(
       '<p>أحدث تقرير طبي بالتشخيص، وتقرير خزعة نخاع العظم والفحوص الوراثية الخلوية أو الجزيئية، وتحاليل الدم الحديثة، وقائمة العلاجات السابقة بتواريخها، ونتائج HLA للمريض والأقارب إن توفرت. ' + START + '</p>')),
   ],
-  sources=[SRC_NMDP, SRC_NCI_BMT, SRC_ONC],
+  sources=[SRC_NMDP, SRC_EBMT, SRC_NCI_BMT, SRC_ONC],
   chips=['زراعة النخاع للبالغين', 'زراعة النخاع للأطفال', 'أمراض الدم', 'المختبر والمناعة النسيجية'],
-  related=['bone-marrow-transplant-turkey', 'pediatric-bone-marrow-transplant-turkey', 'car-t-bmt-cost-turkey', 'car-t-vs-bmt-vs-chemotherapy', '/ar/medical-centers/bone-marrow-transplant/|مركز زراعة نخاع العظم'],
+  related=['bone-marrow-transplant-turkey', 'pediatric-bone-marrow-transplant-turkey', 'bone-marrow-transplant-cost-turkey', 'car-t-vs-bmt-vs-chemotherapy', '/ar/medical-centers/bone-marrow-transplant/|مركز زراعة نخاع العظم'],
 )
 
 # 7 ─ Pediatric BMT
@@ -265,7 +336,7 @@ PAGES['pediatric-bone-marrow-transplant-turkey'] = dict(
       '<li>أمراض نقص المناعة الأولية الشديدة وبعض الأمراض الاستقلابية الوراثية.</li>'
       '<li>بعض الأورام الصلبة مثل الورم الأرومي العصبي، بالزراعة الذاتية بعد العلاج الكيميائي عالي الجرعة.</li></ul>')),
     dict(h='من يتبرع لطفلي؟', faq=True, b=(
-      '<p>الأخ أو الأخت المتطابق كليًا هو الخيار المفضل عادةً، ولكل منهم فرصة نحو 25%. وإن لم يوجد، فالوالدان متطابقان نصفيًا دائمًا ويمكن أن يكون أحدهما متبرعًا ببروتوكولات حديثة، أو يُبحث عن متبرع في السجلات الدولية. '
+      '<p>الأخ أو الأخت المتطابق كليًا هو الخيار المفضل عادةً، ولكل منهم فرصة نحو 25% للتطابق الكامل وفرصة التطابق النصفي اثنان من كل أربعة. وإن لم يوجد، فالوالدان متطابقان نصفيًا دائمًا ويمكن أن يكون أحدهما متبرعًا ببروتوكولات حديثة، أو يُبحث عن متبرع في السجلات الدولية. '
       'وإذا كان المتبرع طفلًا آخر في الأسرة، يقيّمه طبيب مستقل ويُراعى عمره وراحته في كل خطوة. اقرأ <a href="/ar/hla-matching-bone-marrow-donor/">فحص HLA واختيار المتبرع</a>.</p>')),
     dict(h='ما مراحل زراعة النخاع للطفل؟', faq=True, b=(
       '<ol><li>التقييم والفحوص، بما فيها فحص HLA للطفل والأسرة.</li><li>تركيب قسطرة وريدية مركزية تجنّب الطفل الوخز المتكرر.</li>'
@@ -282,9 +353,9 @@ PAGES['pediatric-bone-marrow-transplant-turkey'] = dict(
     dict(h='ما المستندات التي أرسلها لتقييم حالة طفلي؟', faq=True, b=(
       '<p>أحدث تقرير طبي بالتشخيص، وتقرير خزعة نخاع العظم والفحوص الوراثية، وتحاليل الدم الحديثة، وقائمة العلاجات السابقة بتواريخها، ونتائج HLA للطفل والإخوة والوالدين إن توفرت، ووزن الطفل وطوله. ' + START + '</p>')),
   ],
-  sources=[SRC_NCI_BMT, SRC_NMDP, SRC_ONC],
+  sources=[SRC_NCI_BMT, SRC_NMDP, SRC_EBMT, SRC_ONC],
   chips=['زراعة النخاع للأطفال', 'أمراض الدم والأورام لدى الأطفال', 'العناية المركزة للأطفال', 'العلاج الخلوي وCAR-T'],
-  related=['bone-marrow-transplant-turkey', 'hla-matching-bone-marrow-donor', 'car-t-cell-therapy-turkey', 'car-t-bmt-cost-turkey', '/ar/medical-centers/pediatric-hematology-oncology/|أمراض الدم والأورام لدى الأطفال', '/ar/medical-centers/bone-marrow-transplant/|مركز زراعة نخاع العظم'],
+  related=['bone-marrow-transplant-turkey', 'hla-matching-bone-marrow-donor', 'car-t-cell-therapy-turkey', 'bone-marrow-transplant-cost-turkey', '/ar/medical-centers/pediatric-hematology-oncology/|أمراض الدم والأورام لدى الأطفال', '/ar/medical-centers/bone-marrow-transplant/|مركز زراعة نخاع العظم'],
   img='/assets/img/fac/child-exam.webp',
 )
 
@@ -305,13 +376,13 @@ PAGES['second-opinion-turkey'] = dict(
       'ومن أساتذة مركز الأورام البروفيسور الدكتور Özcan Yıldız والبروفيسور الدكتور Mustafa Teoman Yanmaz في طب الأورام، والبروفيسور الدكتور Metin Güden في علاج الأورام بالإشعاع، والبروفيسور الدكتور Burçak Yılmaz في الطب النووي. '
       'وتُحال حالات أمراض الدم والزراعة والعلاج الخلوي إلى فريقها المختص.</p>')),
     dict(h='ما المستندات التي أرسلها؟', faq=True, b=(
-      '<ul><li>أحدث تقرير طبي يذكر التشخيص والمرحلة.</li><li>تقرير الخزعة أو علم الأمراض، ونتائج الفحوص المناعية والجزيئية والوراثية إن وُجدت.</li>'
-      '<li>صور الأشعة بصيغة DICOM (الملفات الأصلية للتصوير) مع تقاريرها: الرنين المغناطيسي، والتصوير المقطعي، وPET/CT.</li>'
-      '<li>تحاليل الدم الحديثة.</li><li>قائمة العلاجات السابقة بتواريخها وجرعاتها والاستجابة لها.</li></ul>')),
+      '<p>قائمة التحقق قبل الإرسال:</p><ul class="checks"><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg><span>أحدث تقرير طبي يذكر التشخيص والمرحلة.</span></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg><span>تقرير الخزعة أو علم الأمراض، ونتائج الفحوص المناعية والجزيئية والوراثية إن وُجدت.</span></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg><span>صور الأشعة بصيغة DICOM (الملفات الأصلية للتصوير) مع تقاريرها: الرنين المغناطيسي، والتصوير المقطعي، وPET/CT.</span></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg><span>تحاليل الدم الحديثة.</span></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg><span>قائمة العلاجات السابقة بتواريخها وجرعاتها والاستجابة لها.</span></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg><span>جواز السفر أو الهوية، وبلد الإقامة، ورقم واتساب للتواصل.</span></li></ul>')),
     dict(h='كيف أرسل صور DICOM الكبيرة؟', faq=True, b=(
       '<p>اطلب من مركز الأشعة نسخة على قرص أو ذاكرة، أو رابط تحميل. ثم أرسل الرابط أو الملف المضغوط عبر واتساب أو البريد، ونرسل لك طريقة رفع آمنة للملفات الكبيرة عند الحاجة.</p>')),
     dict(h='هل يحتاج الفريق إلى شرائح الخزعة الأصلية؟', faq=True, b=(
       '<p>في بعض الحالات يطلب اختصاصي علم الأمراض إعادة قراءة الشرائح أو كتلة النسيج المحفوظة في البارافين، خاصة في اللمفومة والأورام النادرة، لأن إعادة القراءة قد تغيّر التصنيف والخطة. ونوضح لك طريقة الشحن إن طُلبت.</p>')),
+    dict(h='متى يصلني الرد؟', faq=True, b=(
+      '<p>عادةً تصلك خطة مقترحة خلال 24 إلى 48 ساعة من استلام ملف مكتمل، وقد تستغرق الحالات المعقدة وقتًا أطول. وإذا احتاج الفريق إلى مستند إضافي، نطلبه منك عبر واتساب.</p>')),
     dict(h='ماذا أتلقى بعد المراجعة؟', faq=True, b=(
       '<p>تتلقى خطة مقترحة مكتوبة توضح رأي الفريق في التشخيص والخيارات العلاجية المناسبة، وهل تحتاج إلى فحوص إضافية، وهل يلزم السفر إلى إسطنبول أم يمكن المتابعة مع طبيبك. وإذا اقترحت الخطة العلاج في إسطنبول، نرفق تقديرًا مكتوبًا ومدة الإقامة المتوقعة.</p>')),
     dict(h='هل يمكن أن يتواصل الفريق مع طبيبي المحلي؟', faq=True, b=(
@@ -325,7 +396,7 @@ PAGES['second-opinion-turkey'] = dict(
 )
 
 # 9–11 ─ Market pages
-def market(country, demonym_title, slug, visa_html, flight_html, fund_html, meta, title, img):
+def market(country, demonym_title, slug, visa_html, flight_html, fund_html, meta, title, img, flight_src=()):
     return dict(
       title=title, meta=meta,
       h1='علاج CAR-T وزراعة النخاع والأورام في تركيا للمرضى من ' + country,
@@ -347,37 +418,37 @@ def market(country, demonym_title, slug, visa_html, flight_html, fund_html, meta
         dict(h='ما المستندات التي أرسلها؟', faq=True, b=(
           '<p>أحدث تقرير طبي بالتشخيص، وتقرير الخزعة أو علم الأمراض، وصور الأشعة بصيغة DICOM مع تقاريرها، وتحاليل الدم الحديثة، وقائمة العلاجات السابقة بتواريخها، ونتائج HLA إن كانت الزراعة مطروحة. ' + START + '</p>')),
       ],
-      sources=[SRC_MFA] + SRC_CART[:1] + [SRC_ONC],
+      sources=[SRC_MFA] + list(flight_src) + SRC_CART[:1] + [SRC_ONC],
       chips=['العلاج الخلوي وCAR-T', 'زراعة النخاع للبالغين', 'زراعة النخاع للأطفال', 'الأورام الطبية'],
-      related=['car-t-cell-therapy-turkey', 'is-car-t-available-in-turkey', 'bone-marrow-transplant-turkey', 'car-t-bmt-cost-turkey', 'second-opinion-turkey', '/ar/international-insurance/|التأمين الدولي', '/ar/patient-journey/|رحلة المريض'],
+      related=['car-t-cell-therapy-turkey', 'is-car-t-available-in-turkey', 'bone-marrow-transplant-turkey', 'car-t-cost-turkey', 'bone-marrow-transplant-cost-turkey', 'second-opinion-turkey', '/ar/international-insurance/|التأمين الدولي', '/ar/patient-journey/|رحلة المريض'],
       img=img,
     )
 
 PAGES['patients-from-saudi-arabia'] = market('السعودية', 'السعودية', 'patients-from-saudi-arabia',
   visa_html=('<p>لا، يُعفى حاملو جواز السفر السعودي العادي من التأشيرة لمدة تصل إلى 90 يومًا في أي 180 يومًا، بحسب وزارة الخارجية التركية، ويُنصح بأن يكون الجواز صالحًا ستة أشهر من تاريخ الوصول. '
              'وإذا تطلبت الخطة العلاجية إقامة أطول، نوضح لك الإجراء المناسب قبل السفر. وننسق خطاب الدعوة الطبي للمريض والمرافق عند الحاجة.</p>'),
-  flight_html=('<p>تتوفر رحلات مباشرة منتظمة من الرياض وجدة والدمام والمدينة المنورة إلى إسطنبول، وتستغرق الرحلة نحو أربع ساعات. ونرتب الاستقبال من المطار والنقل إلى السكن والمستشفى، وسكنًا مناسبًا للمريض والمرافق.</p>'),
+  flight_html=('<p>تتوفر رحلات مباشرة منتظمة إلى إسطنبول من الرياض وجدة والدمام والمدينة المنورة، وتستغرق نحو أربع ساعات من الرياض وجدة، ونحو ثلاث ساعات ونصف من المدينة المنورة. ونرتب الاستقبال من المطار والنقل إلى السكن والمستشفى، وسكنًا مناسبًا للمريض والمرافق.</p>'),
   fund_html=('<p>نعم، إذا كان علاجك ممولًا من جهة حكومية أو شركة تأمين أو جهة عمل، نرسل إليها التقرير الطبي المترجم والتقدير المكتوب، وننسق الموافقة قبل السفر. اقرأ <a href="/ar/international-insurance/">التأمين الدولي</a>.</p>'),
   meta='علاج CAR-T وزراعة النخاع والأورام في تركيا للمرضى من السعودية: الدخول دون تأشيرة حتى 90 يومًا، والرحلات المباشرة، والتمويل، والمتابعة بعد العودة.',
   title='علاج CAR-T وزراعة النخاع في تركيا من السعودية | بيروني بريدج',
-  img='/assets/img/airport.jpg')
+  img='/assets/img/airport.jpg', flight_src=[SRC_TK_SA])
 
 PAGES['patients-from-libya'] = market('ليبيا', 'ليبيا', 'patients-from-libya',
   visa_html=('<p>يعتمد ذلك على العمر. فبحسب وزارة الخارجية التركية، يُعفى حاملو الجواز الليبي العادي دون 16 عامًا وفوق 45 عامًا من التأشيرة لمدة تصل إلى 90 يومًا في أي 180 يومًا، ويحتاج من تتراوح أعمارهم بين 16 و45 عامًا إلى تأشيرة من البعثة التركية، '
              'ويمكن لمن يحمل منهم تأشيرة أو إقامة سارية من دول شنغن أو الولايات المتحدة أو المملكة المتحدة أو أيرلندا الحصول على تأشيرة إلكترونية لشهر واحد. ونرسل خطاب الدعوة الطبي للمريض والمرافق لدعم طلب التأشيرة.</p>'),
-  flight_html=('<p>تتوفر رحلات مباشرة من طرابلس (مطار معيتيقة) وبنغازي ومصراتة إلى إسطنبول، وتستغرق الرحلة نحو ثلاث ساعات. ونرتب الاستقبال من المطار والنقل إلى السكن والمستشفى، وسكنًا مناسبًا للمريض والمرافق.</p>'),
+  flight_html=('<p>تتوفر رحلات مباشرة إلى إسطنبول من طرابلس (مطار معيتيقة) ومصراتة وبنغازي، وتستغرق نحو ثلاث ساعات من طرابلس ومصراتة، ونحو ساعتين ونصف من بنغازي. ونرتب الاستقبال من المطار والنقل إلى السكن والمستشفى، وسكنًا مناسبًا للمريض والمرافق.</p>'),
   fund_html=('<p>نعم، إذا كان علاجك ممولًا من جهة حكومية أو لجنة علاج أو شركة تأمين أو جهة عمل، نرسل إليها التقرير الطبي المترجم والتقدير المكتوب بالصيغة التي تطلبها، وننسق الموافقة قبل السفر. اقرأ <a href="/ar/international-insurance/">التأمين الدولي</a>.</p>'),
   meta='علاج CAR-T وزراعة النخاع والأورام في تركيا للمرضى من ليبيا: شروط التأشيرة بحسب العمر، والرحلات المباشرة من طرابلس وبنغازي، والتمويل، والمتابعة.',
   title='علاج CAR-T وزراعة النخاع في تركيا من ليبيا | بيروني بريدج',
-  img='/assets/img/istanbul.jpg')
+  img='/assets/img/istanbul.jpg', flight_src=[SRC_TK_LY, SRC_FT_LY])
 
 PAGES['patients-from-kenya'] = market('كينيا', 'كينيا', 'patients-from-kenya',
   visa_html=('<p>نعم، يحتاج حاملو الجواز الكيني العادي إلى تأشيرة من البعثة التركية قبل السفر، بحسب وزارة الخارجية التركية. ونرسل خطاب الدعوة الطبي للمريض والمرافق لدعم الطلب، ويُنصح بالتقديم قبل موعد السفر بوقت كافٍ.</p>'),
-  flight_html=('<p>تتوفر رحلات مباشرة من نيروبي إلى إسطنبول، وتستغرق الرحلة نحو سبع ساعات. ونرتب الاستقبال من المطار والنقل إلى السكن والمستشفى، وسكنًا مناسبًا للمريض والمرافق.</p>'),
+  flight_html=('<p>تتوفر رحلة مباشرة يومية من نيروبي إلى إسطنبول، وتستغرق نحو سبع ساعات. ونرتب الاستقبال من المطار والنقل إلى السكن والمستشفى، وسكنًا مناسبًا للمريض والمرافق.</p>'),
   fund_html=('<p>نعم، إذا كان علاجك ممولًا من شركة تأمين أو جهة عمل أو جهة حكومية، نرسل إليها التقرير الطبي والتقدير المكتوب، وننسق الموافقة قبل السفر. اقرأ <a href="/ar/international-insurance/">التأمين الدولي</a>.</p>'),
   meta='علاج CAR-T وزراعة النخاع والأورام في تركيا للمرضى من كينيا: التأشيرة وخطاب الدعوة الطبي، والرحلات المباشرة من نيروبي، والتمويل، والمتابعة بعد العودة.',
   title='علاج CAR-T وزراعة النخاع في تركيا من كينيا | بيروني بريدج',
-  img='/assets/img/airport.jpg')
+  img='/assets/img/airport.jpg', flight_src=[SRC_DF_KE])
 # Kenya page: the team language line differs
 for s in PAGES['patients-from-kenya']['sections']:
     if s['h'].startswith('هل يتحدث الفريق'):
