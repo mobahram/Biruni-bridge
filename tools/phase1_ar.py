@@ -391,7 +391,7 @@ PAGES['second-opinion-turkey'] = dict(
   ],
   sources=[SRC_ONC, 'إجراءات استقبال الملفات الطبية في بيروني بريدج بالتنسيق مع فريق مستشفى بيروني.'],
   chips=['الأورام الطبية', 'أمراض الدم', 'علم الأمراض', 'الأشعة والطب النووي'],
-  related=['cancer-treatment-turkey', 'car-t-cell-therapy-turkey', 'bone-marrow-transplant-turkey', 'is-car-t-available-in-turkey', '/ar/medical-centers/oncology/|مركز الأورام', '/ar/patient-journey/|رحلة المريض'],
+  related=['/ar/how-we-review-cases/|كيف نراجع الحالات الطبية', 'cancer-treatment-turkey', 'car-t-cell-therapy-turkey', 'bone-marrow-transplant-turkey', 'is-car-t-available-in-turkey', '/ar/medical-centers/oncology/|مركز الأورام', '/ar/patient-journey/|رحلة المريض'],
   img='/assets/img/petct.jpg',
 )
 

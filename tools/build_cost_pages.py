@@ -12,6 +12,7 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA = json.loads((Path(__file__).with_name("cost_pages_data.json")).read_text(encoding="utf-8"))
 BASE = "https://birunibridge.com"
 TODAY = "2026-11-30"
+MODIFIED, MODIFIED_AR, MODIFIED_EN = "2026-12-01", "1 ديسمبر 2026", "1 December 2026"
 WIDTHS = [8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30, 32, 35, 38, 40, 42, 45, 48, 50, 55, 60, 65, 70, 75, 80, 85, 90, 95, 100]
 CRUMB_SVG_AR = '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>'
 CRUMB_SVG_EN = '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>'
@@ -304,9 +305,28 @@ def cta(lang: str, wa: str) -> str:
     )
 
 def attr(lang: str) -> str:
+    # Phase 2: visible "last updated" date next to the attribution (matches dateModified in the page schema)
     if lang == "ar":
-        return '<p class="pc-attr">أعدّته بيروني بريدج بالتنسيق مع فريق مستشفى بيروني.</p>'
-    return '<p class="pc-attr">Prepared by Biruni Bridge in coordination with the Biruni Hospital team.</p>'
+        return f'<p class="pc-attr">أعدّته بيروني بريدج بالتنسيق مع فريق مستشفى بيروني. آخر تحديث: <time datetime="{MODIFIED}">{MODIFIED_AR}</time>.</p>'
+    return f'<p class="pc-attr">Prepared by Biruni Bridge in coordination with the Biruni Hospital team. Last updated <time datetime="{MODIFIED}">{MODIFIED_EN}</time>.</p>'
+
+def page_schema(lang: str, path: str, name: str, desc: str, faq: dict, crumbs: list) -> dict:
+    """FAQPage (when there are questions) + MedicalWebPage with dateModified + BreadcrumbList."""
+    url = f"{BASE}/{lang}/{path}"
+    graph = []
+    if faq.get("mainEntity"):
+        f = {k: v for k, v in faq.items() if k != "@context"}
+        f["@id"] = url + "#faq"
+        graph.append(f)
+    page = {"@type": "MedicalWebPage", "@id": url + "#webpage", "url": url, "name": name, "description": desc,
+            "inLanguage": lang, "dateModified": MODIFIED, "publisher": {"@id": "https://birunibridge.com/#hospital"},
+            "breadcrumb": {"@id": url + "#breadcrumb"}}
+    if faq.get("mainEntity"):
+        page["mainEntity"] = {"@id": url + "#faq"}
+    graph.append(page)
+    graph.append({"@type": "BreadcrumbList", "@id": url + "#breadcrumb", "itemListElement": [
+        {"@type": "ListItem", "position": i + 1, "name": n, "item": BASE + u} for i, (n, u) in enumerate(crumbs)]})
+    return {"@context": "https://schema.org", "@graph": graph}
 
 def related_html(lang: str, related: list[dict]) -> str:
     if not related:
@@ -575,7 +595,10 @@ def main() -> None:
         topic = h["h1_ar"] if lang == "ar" else h["h1_en"]
         wa = wa_url(lang, topic)
         main_html, faqs = hub_main(lang, wa)
-        schema = faq_schema(lang, faqs)
+        home_l = "الرئيسية" if lang == "ar" else "Home"
+        cost_l = "أسعار العلاج" if lang == "ar" else "Treatment prices"
+        schema = page_schema(lang, "cost-of-treatment/", topic, desc, faq_schema(lang, faqs),
+                             [(home_l, f"/{lang}/"), (cost_l, f"/{lang}/cost-of-treatment/")])
         html = assemble(lang, "cost-of-treatment/", title, desc, schema, main_html, wa)
         dest = write_page(lang, "cost-of-treatment", title, desc, html)
         written.append(dest)
@@ -587,7 +610,8 @@ def main() -> None:
             topic = t["h1_ar"] if lang == "ar" else t["h1_en"]
             wa = wa_url(lang, topic)
             main_html = treatment_main(lang, t, wa)
-            schema = faq_schema(lang, t.get("faqs") or [])
+            schema = page_schema(lang, t["path"], topic, desc, faq_schema(lang, t.get("faqs") or []),
+                                 [(home_l, f"/{lang}/"), (cost_l, f"/{lang}/cost-of-treatment/"), (topic, f"/{lang}/{t['path']}")])
             html = assemble(lang, t["path"], title, desc, schema, main_html, wa)
             dest = write_page(lang, t["path"].rstrip("/"), title, desc, html)
             written.append(dest)

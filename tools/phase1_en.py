@@ -310,7 +310,7 @@ PAGES['second-opinion-turkey'] = dict(
   ],
   sources=[SRC_ONC, 'Biruni Bridge medical file intake procedure, in coordination with the Biruni Hospital team.'],
   chips=['Medical oncology', 'Hematology', 'Pathology', 'Radiology and nuclear medicine'],
-  related=['cancer-treatment-turkey', 'car-t-cell-therapy-turkey', 'bone-marrow-transplant-turkey', 'is-car-t-available-in-turkey', '/en/medical-centers/oncology/|Oncology center', '/en/patient-journey/|Patient journey'],
+  related=['/en/how-we-review-cases/|How we review medical cases', 'cancer-treatment-turkey', 'car-t-cell-therapy-turkey', 'bone-marrow-transplant-turkey', 'is-car-t-available-in-turkey', '/en/medical-centers/oncology/|Oncology center', '/en/patient-journey/|Patient journey'],
   img='/assets/img/petct.jpg',
 )
 
