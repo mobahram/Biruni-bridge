@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
-"""Add Phase 1 decision pages to the related-pages strip of the CAR-T and BMT hub pages (ar, en). Idempotent."""
+"""Add Phase 1 decision pages to the related-pages strip of the CAR-T and BMT hub pages (ar, en). Idempotent.
+Default: only /ar/car-t-cell-therapy-turkey/ (the other three hubs are single-line files also edited by the open phase0 PR).
+Run with --all after the phase0 PR is merged to link the remaining hubs."""
 import re, sys, os
 sys.path.insert(0, os.path.dirname(__file__))
 import phase1_ar, phase1_en
@@ -8,9 +10,11 @@ HUBS = {
   'car-t-cell-therapy-turkey': ['is-car-t-available-in-turkey', 'car-t-treatment-journey-turkey', 'car-t-side-effects-crs-icans', 'car-t-vs-bmt-vs-chemotherapy', 'car-t-bmt-cost-turkey', 'second-opinion-turkey'],
   'bone-marrow-transplant-turkey': ['hla-matching-bone-marrow-donor', 'pediatric-bone-marrow-transplant-turkey', 'car-t-vs-bmt-vs-chemotherapy', 'car-t-bmt-cost-turkey', 'second-opinion-turkey'],
 }
+ALL = '--all' in sys.argv
 for lang in ('ar', 'en'):
     for hub, slugs in HUBS.items():
         f = f'{lang}/{hub}/index.html'
+        if not ALL and f != 'ar/car-t-cell-therapy-turkey/index.html': continue
         s = open(f, encoding='utf-8').read()
         m = re.search(r'<div class="qa-rel">(.*?)</div>', s, re.S)
         inner = m.group(1)

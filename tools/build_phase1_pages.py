@@ -175,7 +175,10 @@ def main():
             sm = re.sub(r'<url><loc>' + re.escape(loc) + r'</loc>.*?</url>\n?', '', sm)
             links = ''.join(f'<xhtml:link rel="alternate" hreflang="{lg}" href="{BASE}/{lg}/{slug}/"/>' for lg in BUILT)
             links += f'<xhtml:link rel="alternate" hreflang="x-default" href="{BASE}/en/{slug}/"/>'
-            sm = sm.replace('</urlset>', f'<url><loc>{loc}</loc><lastmod>{DATE}</lastmod>{links}</url>\n</urlset>')
+            entry = f'<url><loc>{loc}</loc><lastmod>{DATE}</lastmod>{links}</url>\n'
+            # insert after the CAR-T hub group (keeps the end of the file free for other open PRs)
+            anchor = [m.end() for m in re.finditer(r'<url><loc>[^<]*/car-t-cell-therapy-turkey/</loc>.*?</url>\n', sm)][-1]
+            sm = sm[:anchor] + entry + sm[anchor:]
     open('sitemap.xml', 'w', encoding='utf-8').write(sm)
     print('\n'.join(written))
 
