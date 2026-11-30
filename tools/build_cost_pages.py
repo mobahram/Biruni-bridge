@@ -47,7 +47,8 @@ def bar_class(eur, max_eur) -> str:
     return f"pc-w-{snap_width(100 * eur / max_eur)}"
 
 def load_template(lang: str) -> str:
-    src = Path("/tmp/bb-ar-checkup-pretty.html" if lang == "ar" else "/tmp/bb-en-checkup.html")
+    # chrome (header, footer) from the current live check-up page in the repo
+    src = ROOT / lang / "check-up" / "index.html"
     return src.read_text(encoding="utf-8")
 
 def split_chrome(html: str) -> tuple[str, str]:
