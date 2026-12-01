@@ -39,6 +39,13 @@ Biruni Bridge (https://birunibridge.com/) works in coordination with the team of
 - [کیا ترکی میں CAR-T تھراپی دستیاب ہے؟ جواب اور مراحل](https://birunibridge.com/ur/is-car-t-available-in-turkey/): UR version. New in this update: returns 404 until the next deploy.
 - [CAR-T Cost in Turkey 2026: What It Covers](https://birunibridge.com/en/car-t-cost-turkey/): CAR-T cost in Turkey 2026: US and UK list prices for context, what our written estimate includes and excludes, and the factors that set the final amount.
 - [تكلفة علاج CAR-T في تركيا 2026: ما يشمله السعر](https://birunibridge.com/ar/car-t-cost-turkey/): AR version.
+- [Coste del CAR-T en Turquía 2026: qué incluye](https://birunibridge.com/es/car-t-cost-turkey/): ES version. New in this update: returns 404 until the next deploy.
+- [هزینه CAR-T در ترکیه ۲۰۲۶: چه مواردی را شامل می‌شود](https://birunibridge.com/fa/car-t-cost-turkey/): FA version. New in this update: returns 404 until the next deploy.
+- [Стоимость CAR-T в Турции 2026: что входит](https://birunibridge.com/ru/car-t-cost-turkey/): RU version. New in this update: returns 404 until the next deploy.
+- [Coût de la CAR-T en Turquie 2026 : ce que le devis couvre](https://birunibridge.com/fr/car-t-cost-turkey/): FR version. New in this update: returns 404 until the next deploy.
+- [Custo da CAR-T na Turquia 2026: o que está incluído](https://birunibridge.com/pt/car-t-cost-turkey/): PT version. New in this update: returns 404 until the next deploy.
+- [Türkiye’de CAR-T maliyeti 2026: neler kapsar](https://birunibridge.com/tr/car-t-cost-turkey/): TR version. New in this update: returns 404 until the next deploy.
+- [ترکی میں CAR-T کی لاگت 2026: اس میں کیا شامل ہے](https://birunibridge.com/ur/car-t-cost-turkey/): UR version. New in this update: returns 404 until the next deploy.
 - [Bone Marrow Transplant Cost in Turkey 2026](https://birunibridge.com/en/bone-marrow-transplant-cost-turkey/): Bone marrow transplant cost in Turkey from 15,000 EUR: autologous or donor transplant, length of stay, extra cost items and what the written quote covers.
 - [تكلفة زراعة نخاع العظم في تركيا: ذاتية ومن متبرع](https://birunibridge.com/ar/bone-marrow-transplant-cost-turkey/): AR version.
 - [Стоимость трансплантации костного мозга в Турции 2026](https://birunibridge.com/ru/bone-marrow-transplant-cost-turkey/): RU version. New in this update: returns 404 until the next deploy.
