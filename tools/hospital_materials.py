@@ -77,7 +77,7 @@ def zulola_video(l):
             f'<figcaption><b>{E(cap)}</b><span class="ltr">0:58</span></figcaption></figure>')
 for l in L9:
     h,p,cap=ZULOLA[l]
-    put(f'{l}/medical-centers/oncology/index.html','zulola',f'<div class="hm"><h2>{E(h)}</h2><p class="lead">{E(p)}</p>{zulola_video(l)}{btn(l,FREE[l])}</div>',SPEC)
+    put(f'{l}/medical-centers/oncology/index.html','zulola',f'<div class="hm"><h2>{E(h)}</h2><p class="lead">{E(p)}</p>{zulola_video(l)}{btn(l,FREE_ZULOLA[l])}</div>',SPEC)
 # 5) Bone marrow transplant: en slide 12; ar Trustpilot reviews from the BMT brochure p.11
 put('en/medical-centers/bone-marrow-transplant/index.html','bmt','<div class="hm"><h2>Rebuilding healthy blood</h2><p>A transplant replaces diseased or damaged bone marrow with healthy blood forming stem cells, restoring the body\'s ability to make normal blood and immune cells. It is used for leukaemia, lymphoma, multiple myeloma, aplastic anaemia and thalassaemia, with the patient\'s own cells (autologous) or a matched donor (allogeneic).</p><div class="hm-grid hm-one">'+F('bmt-rebuilding-blood','Rebuilding healthy blood: what a bone marrow transplant treats')+'</div>'+btn('en',FREE['en'],'bone marrow transplant')+'</div>',SPEC)
 TP=[('امتنان وتقدير','«استجابت بيروني لاستفسارنا فورًا، حتى يوم الأحد، وأبقتنا على اطلاع في كل خطوة. الفريق بأكمله من الاختصاصيين المتفانين ذوي الكفاءة العالية.»','Kalin S.','بلغاريا'),
