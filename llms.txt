@@ -59,6 +59,13 @@ Biruni Bridge (https://birunibridge.com/) works in coordination with the team of
 - [CAR-T أم زراعة النخاع أم الكيميائي؟ مقارنة](https://birunibridge.com/ar/car-t-vs-bmt-vs-chemotherapy/): AR version.
 - [CAR-T Treatment Journey in Turkey, Step by Step](https://birunibridge.com/en/car-t-treatment-journey-turkey/): The CAR-T journey in Turkey from sending reports to going home: assessment, cell collection, GMP manufacturing, infusion, monitoring and length of stay.
 - [رحلة علاج CAR-T في تركيا خطوة بخطوة](https://birunibridge.com/ar/car-t-treatment-journey-turkey/): AR version.
+- [El recorrido del tratamiento CAR-T en Turquía, paso a paso](https://birunibridge.com/es/car-t-treatment-journey-turkey/): ES version. New in this update: returns 404 until the next deploy.
+- [مسیر درمان CAR-T در ترکیه، گام به گام](https://birunibridge.com/fa/car-t-treatment-journey-turkey/): FA version. New in this update: returns 404 until the next deploy.
+- [Этапы CAR-T терапии в Турции шаг за шагом](https://birunibridge.com/ru/car-t-treatment-journey-turkey/): RU version. New in this update: returns 404 until the next deploy.
+- [Le parcours de traitement CAR-T en Turquie, étape par étape](https://birunibridge.com/fr/car-t-treatment-journey-turkey/): FR version. New in this update: returns 404 until the next deploy.
+- [O percurso do tratamento CAR-T na Turquia, passo a passo](https://birunibridge.com/pt/car-t-treatment-journey-turkey/): PT version. New in this update: returns 404 until the next deploy.
+- [Türkiye’de CAR-T tedavi yolculuğu, adım adım](https://birunibridge.com/tr/car-t-treatment-journey-turkey/): TR version. New in this update: returns 404 until the next deploy.
+- [ترکی میں CAR-T علاج کا سفر، قدم بہ قدم](https://birunibridge.com/ur/car-t-treatment-journey-turkey/): UR version. New in this update: returns 404 until the next deploy.
 - [CAR-T Side Effects: CRS and ICANS Explained](https://birunibridge.com/en/car-t-side-effects-crs-icans/): Cytokine release syndrome (CRS) and ICANS after CAR-T: when they appear, how they are graded and treated, and what a companion watches for after discharge.
 - [الآثار الجانبية لعلاج CAR-T: CRS وICANS](https://birunibridge.com/ar/car-t-side-effects-crs-icans/): AR version.
 - [Efectos secundarios del CAR-T: CRS e ICANS explicados](https://birunibridge.com/es/car-t-side-effects-crs-icans/): ES version. New in this update: returns 404 until the next deploy.
