@@ -114,6 +114,13 @@ Biruni Bridge (https://birunibridge.com/) works in coordination with the team of
 
 - [How We Review Medical Cases: Report to Plan](https://birunibridge.com/en/how-we-review-cases/): Who reads your reports at Biruni University Hospital (specialty doctors and the multidisciplinary tumour board), the steps to a written proposed plan within 24 to 48 hours of a complete file, and how files sent on WhatsApp are handled.
 - [كيف نراجع الحالات الطبية: من التقرير إلى الخطة](https://birunibridge.com/ar/how-we-review-cases/): AR version.
+- [Cómo revisamos los casos médicos: del informe al plan](https://birunibridge.com/es/how-we-review-cases/): ES version. New in this update: returns 404 until the next deploy.
+- [چگونه پرونده‌های پزشکی را بررسی می‌کنیم: از گزارش تا برنامه](https://birunibridge.com/fa/how-we-review-cases/): FA version. New in this update: returns 404 until the next deploy.
+- [Как мы рассматриваем медицинские случаи: от заключения к плану](https://birunibridge.com/ru/how-we-review-cases/): RU version. New in this update: returns 404 until the next deploy.
+- [Comment nous examinons les dossiers médicaux : du compte rendu au plan](https://birunibridge.com/fr/how-we-review-cases/): FR version. New in this update: returns 404 until the next deploy.
+- [Como revisamos os casos médicos: do laudo ao plano](https://birunibridge.com/pt/how-we-review-cases/): PT version. New in this update: returns 404 until the next deploy.
+- [Tıbbi olguları nasıl inceleriz: rapordan plana](https://birunibridge.com/tr/how-we-review-cases/): TR version. New in this update: returns 404 until the next deploy.
+- [ہم طبی کیسز کا جائزہ کیسے لیتے ہیں: رپورٹ سے منصوبے تک](https://birunibridge.com/ur/how-we-review-cases/): UR version. New in this update: returns 404 until the next deploy.
 - [Doctors at Biruni University Hospital](https://birunibridge.com/en/doctors/): Eight doctors named in the official hospital brochures for cardiovascular surgery, oncology and endoscopic spine surgery, with their specialties. Also in ar, ru, fr, fa, ur, es, tr and pt.
 - [CAR-T Therapy in Turkey with RIMQARTO®](https://birunibridge.com/en/car-t-cell-therapy-turkey/): RIMQARTO® (CD19, OVIST™ platform) through Biruni Cell Therapy with local GMP manufacturing; CRC01-01 phase 2 results: objective response 75.3%, complete response 67.1%.
 - [علاج CAR-T في تركيا بتقنية RIMQARTO®](https://birunibridge.com/ar/car-t-cell-therapy-turkey/): AR version.
