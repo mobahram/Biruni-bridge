@@ -12,112 +12,112 @@ Biruni Bridge (https://birunibridge.com/) works in coordination with the team of
 - [التأمين الدولي والدفع المباشر](https://birunibridge.com/ar/international-insurance/): AR version.
 - [Treatment prices in Istanbul](https://birunibridge.com/en/cost-of-treatment/): Starting prices per treatment, shown beside published UK and US figures where a source can be cited; the final price comes in a written quote.
 - [أسعار العلاج في إسطنبول](https://birunibridge.com/ar/cost-of-treatment/): AR version.
-- [Precios de tratamientos en Estambul, comparados](https://birunibridge.com/es/cost-of-treatment/): ES version. New in this update: returns 404 until the next deploy.
-- [مقایسه قیمت درمان‌ها در استانبول](https://birunibridge.com/fa/cost-of-treatment/): FA version. New in this update: returns 404 until the next deploy.
-- [Цены на лечение в Стамбуле в сравнении](https://birunibridge.com/ru/cost-of-treatment/): RU version. New in this update: returns 404 until the next deploy.
-- [Prix des traitements à Istanbul, comparés](https://birunibridge.com/fr/cost-of-treatment/): FR version. New in this update: returns 404 until the next deploy.
-- [Preços de tratamentos em Istambul, comparados](https://birunibridge.com/pt/cost-of-treatment/): PT version. New in this update: returns 404 until the next deploy.
-- [İstanbul’da tedavi fiyatlarının karşılaştırması](https://birunibridge.com/tr/cost-of-treatment/): TR version. New in this update: returns 404 until the next deploy.
-- [استنبول میں علاج کی قیمتوں کا موازنہ](https://birunibridge.com/ur/cost-of-treatment/): UR version. New in this update: returns 404 until the next deploy.
+- [Precios de tratamientos en Estambul, comparados](https://birunibridge.com/es/cost-of-treatment/): ES version.
+- [مقایسه قیمت درمان‌ها در استانبول](https://birunibridge.com/fa/cost-of-treatment/): FA version.
+- [Цены на лечение в Стамбуле в сравнении](https://birunibridge.com/ru/cost-of-treatment/): RU version.
+- [Prix des traitements à Istanbul, comparés](https://birunibridge.com/fr/cost-of-treatment/): FR version.
+- [Preços de tratamentos em Istambul, comparados](https://birunibridge.com/pt/cost-of-treatment/): PT version.
+- [İstanbul’da tedavi fiyatlarının karşılaştırması](https://birunibridge.com/tr/cost-of-treatment/): TR version.
+- [استنبول میں علاج کی قیمتوں کا موازنہ](https://birunibridge.com/ur/cost-of-treatment/): UR version.
 - [Heart bypass surgery price in Turkey](https://birunibridge.com/en/cost-of-treatment/cabg/): Heart bypass surgery starting from EUR 7,500, shown beside published UK and US figures.
 - [سعر جراحة مجازة القلب في تركيا](https://birunibridge.com/ar/cost-of-treatment/cabg/): AR version.
-- [Precio de la cirugía de bypass cardíaco en Turquía](https://birunibridge.com/es/cost-of-treatment/cabg/): ES version. New in this update: returns 404 until the next deploy.
-- [قیمت جراحی بای‌پس قلب در ترکیه](https://birunibridge.com/fa/cost-of-treatment/cabg/): FA version. New in this update: returns 404 until the next deploy.
-- [Цена аортокоронарного шунтирования в Турции](https://birunibridge.com/ru/cost-of-treatment/cabg/): RU version. New in this update: returns 404 until the next deploy.
-- [Prix du pontage cardiaque en Turquie](https://birunibridge.com/fr/cost-of-treatment/cabg/): FR version. New in this update: returns 404 until the next deploy.
-- [Preço da cirurgia de pontes de safena na Turquia](https://birunibridge.com/pt/cost-of-treatment/cabg/): PT version. New in this update: returns 404 until the next deploy.
-- [Türkiye’de koroner bypass ameliyatı fiyatı](https://birunibridge.com/tr/cost-of-treatment/cabg/): TR version. New in this update: returns 404 until the next deploy.
-- [ترکی میں ہارٹ بائی پاس سرجری کی قیمت](https://birunibridge.com/ur/cost-of-treatment/cabg/): UR version. New in this update: returns 404 until the next deploy.
+- [Precio de la cirugía de bypass cardíaco en Turquía](https://birunibridge.com/es/cost-of-treatment/cabg/): ES version.
+- [قیمت جراحی بای‌پس قلب در ترکیه](https://birunibridge.com/fa/cost-of-treatment/cabg/): FA version.
+- [Цена аортокоронарного шунтирования в Турции](https://birunibridge.com/ru/cost-of-treatment/cabg/): RU version.
+- [Prix du pontage cardiaque en Turquie](https://birunibridge.com/fr/cost-of-treatment/cabg/): FR version.
+- [Preço da cirurgia de pontes de safena na Turquia](https://birunibridge.com/pt/cost-of-treatment/cabg/): PT version.
+- [Türkiye’de koroner bypass ameliyatı fiyatı](https://birunibridge.com/tr/cost-of-treatment/cabg/): TR version.
+- [ترکی میں ہارٹ بائی پاس سرجری کی قیمت](https://birunibridge.com/ur/cost-of-treatment/cabg/): UR version.
 - [Hair transplant price in Turkey](https://birunibridge.com/en/cost-of-treatment/hair-transplant/): Hair transplant starting from USD 2,000, shown beside the official NHS published range.
 - [سعر زراعة الشعر في تركيا](https://birunibridge.com/ar/cost-of-treatment/hair-transplant/): AR version.
-- [Precio del injerto capilar en Turquía](https://birunibridge.com/es/cost-of-treatment/hair-transplant/): ES version. New in this update: returns 404 until the next deploy.
-- [قیمت کاشت مو در ترکیه](https://birunibridge.com/fa/cost-of-treatment/hair-transplant/): FA version. New in this update: returns 404 until the next deploy.
-- [Цена пересадки волос в Турции](https://birunibridge.com/ru/cost-of-treatment/hair-transplant/): RU version. New in this update: returns 404 until the next deploy.
-- [Prix de la greffe de cheveux en Turquie](https://birunibridge.com/fr/cost-of-treatment/hair-transplant/): FR version. New in this update: returns 404 until the next deploy.
-- [Preço do transplante capilar na Turquia](https://birunibridge.com/pt/cost-of-treatment/hair-transplant/): PT version. New in this update: returns 404 until the next deploy.
-- [Türkiye’de saç ekimi fiyatı](https://birunibridge.com/tr/cost-of-treatment/hair-transplant/): TR version. New in this update: returns 404 until the next deploy.
-- [ترکی میں بالوں کی پیوند کاری کی قیمت](https://birunibridge.com/ur/cost-of-treatment/hair-transplant/): UR version. New in this update: returns 404 until the next deploy.
+- [Precio del injerto capilar en Turquía](https://birunibridge.com/es/cost-of-treatment/hair-transplant/): ES version.
+- [قیمت کاشت مو در ترکیه](https://birunibridge.com/fa/cost-of-treatment/hair-transplant/): FA version.
+- [Цена пересадки волос в Турции](https://birunibridge.com/ru/cost-of-treatment/hair-transplant/): RU version.
+- [Prix de la greffe de cheveux en Turquie](https://birunibridge.com/fr/cost-of-treatment/hair-transplant/): FR version.
+- [Preço do transplante capilar na Turquia](https://birunibridge.com/pt/cost-of-treatment/hair-transplant/): PT version.
+- [Türkiye’de saç ekimi fiyatı](https://birunibridge.com/tr/cost-of-treatment/hair-transplant/): TR version.
+- [ترکی میں بالوں کی پیوند کاری کی قیمت](https://birunibridge.com/ur/cost-of-treatment/hair-transplant/): UR version.
 - [Endoscopic disc surgery price in Turkey](https://birunibridge.com/en/cost-of-treatment/endoscopic-disc-surgery/): Endoscopic disc surgery starting from EUR 4,750. Other country prices are omitted; no published source is used for that scope.
 - [سعر جراحة الديسك بالمنظار في تركيا](https://birunibridge.com/ar/cost-of-treatment/endoscopic-disc-surgery/): AR version.
-- [Precio de la cirugía endoscópica de disco en Turquía](https://birunibridge.com/es/cost-of-treatment/endoscopic-disc-surgery/): ES version. New in this update: returns 404 until the next deploy.
-- [قیمت جراحی آندوسکوپیک دیسک در ترکیه](https://birunibridge.com/fa/cost-of-treatment/endoscopic-disc-surgery/): FA version. New in this update: returns 404 until the next deploy.
-- [Цена эндоскопической операции на диске в Турции](https://birunibridge.com/ru/cost-of-treatment/endoscopic-disc-surgery/): RU version. New in this update: returns 404 until the next deploy.
-- [Prix de la chirurgie endoscopique du disque en Turquie](https://birunibridge.com/fr/cost-of-treatment/endoscopic-disc-surgery/): FR version. New in this update: returns 404 until the next deploy.
-- [Preço da cirurgia endoscópica de disco na Turquia](https://birunibridge.com/pt/cost-of-treatment/endoscopic-disc-surgery/): PT version. New in this update: returns 404 until the next deploy.
-- [Türkiye’de endoskopik disk cerrahisi fiyatı](https://birunibridge.com/tr/cost-of-treatment/endoscopic-disc-surgery/): TR version. New in this update: returns 404 until the next deploy.
-- [ترکی میں اینڈوسکوپک ڈسک سرجری کی قیمت](https://birunibridge.com/ur/cost-of-treatment/endoscopic-disc-surgery/): UR version. New in this update: returns 404 until the next deploy.
+- [Precio de la cirugía endoscópica de disco en Turquía](https://birunibridge.com/es/cost-of-treatment/endoscopic-disc-surgery/): ES version.
+- [قیمت جراحی آندوسکوپیک دیسک در ترکیه](https://birunibridge.com/fa/cost-of-treatment/endoscopic-disc-surgery/): FA version.
+- [Цена эндоскопической операции на диске в Турции](https://birunibridge.com/ru/cost-of-treatment/endoscopic-disc-surgery/): RU version.
+- [Prix de la chirurgie endoscopique du disque en Turquie](https://birunibridge.com/fr/cost-of-treatment/endoscopic-disc-surgery/): FR version.
+- [Preço da cirurgia endoscópica de disco na Turquia](https://birunibridge.com/pt/cost-of-treatment/endoscopic-disc-surgery/): PT version.
+- [Türkiye’de endoskopik disk cerrahisi fiyatı](https://birunibridge.com/tr/cost-of-treatment/endoscopic-disc-surgery/): TR version.
+- [ترکی میں اینڈوسکوپک ڈسک سرجری کی قیمت](https://birunibridge.com/ur/cost-of-treatment/endoscopic-disc-surgery/): UR version.
 - [Heart valve treatment price in Turkey](https://birunibridge.com/en/cost-of-treatment/heart-valve/): Heart valve treatment starting from EUR 12,500 for the surgery or replacement category, not one named procedure.
 - [سعر علاج صمامات القلب في تركيا](https://birunibridge.com/ar/cost-of-treatment/heart-valve/): AR version.
-- [Precio del tratamiento de la válvula cardíaca en Turquía](https://birunibridge.com/es/cost-of-treatment/heart-valve/): ES version. New in this update: returns 404 until the next deploy.
-- [قیمت درمان دریچه قلب در ترکیه](https://birunibridge.com/fa/cost-of-treatment/heart-valve/): FA version. New in this update: returns 404 until the next deploy.
-- [Цена лечения клапана сердца в Турции](https://birunibridge.com/ru/cost-of-treatment/heart-valve/): RU version. New in this update: returns 404 until the next deploy.
-- [Prix du traitement valvulaire cardiaque en Turquie](https://birunibridge.com/fr/cost-of-treatment/heart-valve/): FR version. New in this update: returns 404 until the next deploy.
-- [Preço do tratamento da válvula cardíaca na Turquia](https://birunibridge.com/pt/cost-of-treatment/heart-valve/): PT version. New in this update: returns 404 until the next deploy.
-- [Türkiye’de kalp kapağı tedavisi fiyatı](https://birunibridge.com/tr/cost-of-treatment/heart-valve/): TR version. New in this update: returns 404 until the next deploy.
-- [ترکی میں دل کے والو کے علاج کی قیمت](https://birunibridge.com/ur/cost-of-treatment/heart-valve/): UR version. New in this update: returns 404 until the next deploy.
+- [Precio del tratamiento de la válvula cardíaca en Turquía](https://birunibridge.com/es/cost-of-treatment/heart-valve/): ES version.
+- [قیمت درمان دریچه قلب در ترکیه](https://birunibridge.com/fa/cost-of-treatment/heart-valve/): FA version.
+- [Цена лечения клапана сердца в Турции](https://birunibridge.com/ru/cost-of-treatment/heart-valve/): RU version.
+- [Prix du traitement valvulaire cardiaque en Turquie](https://birunibridge.com/fr/cost-of-treatment/heart-valve/): FR version.
+- [Preço do tratamento da válvula cardíaca na Turquia](https://birunibridge.com/pt/cost-of-treatment/heart-valve/): PT version.
+- [Türkiye’de kalp kapağı tedavisi fiyatı](https://birunibridge.com/tr/cost-of-treatment/heart-valve/): TR version.
+- [ترکی میں دل کے والو کے علاج کی قیمت](https://birunibridge.com/ur/cost-of-treatment/heart-valve/): UR version.
 - [Robotic heart surgery price in Turkey](https://birunibridge.com/en/cost-of-treatment/robotic-cardiac-surgery/): Robotic heart surgery starting from EUR 20,000. Other country prices are omitted; no published source is used for that scope.
 - [سعر جراحة القلب الروبوتية في تركيا](https://birunibridge.com/ar/cost-of-treatment/robotic-cardiac-surgery/): AR version.
-- [Precio de la cirugía cardíaca robótica en Turquía](https://birunibridge.com/es/cost-of-treatment/robotic-cardiac-surgery/): ES version. New in this update: returns 404 until the next deploy.
-- [قیمت جراحی رباتیک قلب در ترکیه](https://birunibridge.com/fa/cost-of-treatment/robotic-cardiac-surgery/): FA version. New in this update: returns 404 until the next deploy.
-- [Цена роботизированной операции на сердце в Турции](https://birunibridge.com/ru/cost-of-treatment/robotic-cardiac-surgery/): RU version. New in this update: returns 404 until the next deploy.
-- [Prix de la chirurgie cardiaque robotique en Turquie](https://birunibridge.com/fr/cost-of-treatment/robotic-cardiac-surgery/): FR version. New in this update: returns 404 until the next deploy.
-- [Preço da cirurgia cardíaca robótica na Turquia](https://birunibridge.com/pt/cost-of-treatment/robotic-cardiac-surgery/): PT version. New in this update: returns 404 until the next deploy.
-- [Türkiye’de robotik kalp cerrahisi fiyatı](https://birunibridge.com/tr/cost-of-treatment/robotic-cardiac-surgery/): TR version. New in this update: returns 404 until the next deploy.
-- [ترکی میں روبوٹک دل کی سرجری کی قیمت](https://birunibridge.com/ur/cost-of-treatment/robotic-cardiac-surgery/): UR version. New in this update: returns 404 until the next deploy.
+- [Precio de la cirugía cardíaca robótica en Turquía](https://birunibridge.com/es/cost-of-treatment/robotic-cardiac-surgery/): ES version.
+- [قیمت جراحی رباتیک قلب در ترکیه](https://birunibridge.com/fa/cost-of-treatment/robotic-cardiac-surgery/): FA version.
+- [Цена роботизированной операции на сердце в Турции](https://birunibridge.com/ru/cost-of-treatment/robotic-cardiac-surgery/): RU version.
+- [Prix de la chirurgie cardiaque robotique en Turquie](https://birunibridge.com/fr/cost-of-treatment/robotic-cardiac-surgery/): FR version.
+- [Preço da cirurgia cardíaca robótica na Turquia](https://birunibridge.com/pt/cost-of-treatment/robotic-cardiac-surgery/): PT version.
+- [Türkiye’de robotik kalp cerrahisi fiyatı](https://birunibridge.com/tr/cost-of-treatment/robotic-cardiac-surgery/): TR version.
+- [ترکی میں روبوٹک دل کی سرجری کی قیمت](https://birunibridge.com/ur/cost-of-treatment/robotic-cardiac-surgery/): UR version.
 - [Robotic hip replacement price](https://birunibridge.com/en/cost-of-treatment/hip-replacement/): Robotic hip replacement starting from EUR 8,000, shown beside published UK package and US insurance figures.
 - [سعر تغيير مفصل الورك الروبوتي في تركيا](https://birunibridge.com/ar/cost-of-treatment/hip-replacement/): AR version.
-- [Precio de la prótesis de cadera robótica](https://birunibridge.com/es/cost-of-treatment/hip-replacement/): ES version. New in this update: returns 404 until the next deploy.
-- [قیمت تعویض رباتیک مفصل ران](https://birunibridge.com/fa/cost-of-treatment/hip-replacement/): FA version. New in this update: returns 404 until the next deploy.
-- [Цена роботизированной замены тазобедренного сустава](https://birunibridge.com/ru/cost-of-treatment/hip-replacement/): RU version. New in this update: returns 404 until the next deploy.
-- [Prix de la prothèse de hanche robotique](https://birunibridge.com/fr/cost-of-treatment/hip-replacement/): FR version. New in this update: returns 404 until the next deploy.
-- [Preço da prótese de quadril robótica](https://birunibridge.com/pt/cost-of-treatment/hip-replacement/): PT version. New in this update: returns 404 until the next deploy.
-- [Robotik kalça protezi fiyatı](https://birunibridge.com/tr/cost-of-treatment/hip-replacement/): TR version. New in this update: returns 404 until the next deploy.
-- [روبوٹک ہپ ریپلیسمنٹ کی قیمت](https://birunibridge.com/ur/cost-of-treatment/hip-replacement/): UR version. New in this update: returns 404 until the next deploy.
+- [Precio de la prótesis de cadera robótica](https://birunibridge.com/es/cost-of-treatment/hip-replacement/): ES version.
+- [قیمت تعویض رباتیک مفصل ران](https://birunibridge.com/fa/cost-of-treatment/hip-replacement/): FA version.
+- [Цена роботизированной замены тазобедренного сустава](https://birunibridge.com/ru/cost-of-treatment/hip-replacement/): RU version.
+- [Prix de la prothèse de hanche robotique](https://birunibridge.com/fr/cost-of-treatment/hip-replacement/): FR version.
+- [Preço da prótese de quadril robótica](https://birunibridge.com/pt/cost-of-treatment/hip-replacement/): PT version.
+- [Robotik kalça protezi fiyatı](https://birunibridge.com/tr/cost-of-treatment/hip-replacement/): TR version.
+- [روبوٹک ہپ ریپلیسمنٹ کی قیمت](https://birunibridge.com/ur/cost-of-treatment/hip-replacement/): UR version.
 - [Knee replacement price in Turkey](https://birunibridge.com/en/cost-of-treatment/knee-replacement/): Knee replacement starting from EUR 6,000 and robotic knee surgery from EUR 10,000, shown beside published UK and US figures.
 - [سعر تغيير مفصل الركبة في تركيا](https://birunibridge.com/ar/cost-of-treatment/knee-replacement/): AR version.
-- [Precio de la prótesis de rodilla en Turquía](https://birunibridge.com/es/cost-of-treatment/knee-replacement/): ES version. New in this update: returns 404 until the next deploy.
-- [قیمت تعویض مفصل زانو در ترکیه](https://birunibridge.com/fa/cost-of-treatment/knee-replacement/): FA version. New in this update: returns 404 until the next deploy.
-- [Цена замены коленного сустава в Турции](https://birunibridge.com/ru/cost-of-treatment/knee-replacement/): RU version. New in this update: returns 404 until the next deploy.
-- [Prix de la prothèse de genou en Turquie](https://birunibridge.com/fr/cost-of-treatment/knee-replacement/): FR version. New in this update: returns 404 until the next deploy.
-- [Preço da prótese de joelho na Turquia](https://birunibridge.com/pt/cost-of-treatment/knee-replacement/): PT version. New in this update: returns 404 until the next deploy.
-- [Türkiye’de diz protezi fiyatı](https://birunibridge.com/tr/cost-of-treatment/knee-replacement/): TR version. New in this update: returns 404 until the next deploy.
-- [ترکی میں گھٹنے کی تبدیلی کی قیمت](https://birunibridge.com/ur/cost-of-treatment/knee-replacement/): UR version. New in this update: returns 404 until the next deploy.
+- [Precio de la prótesis de rodilla en Turquía](https://birunibridge.com/es/cost-of-treatment/knee-replacement/): ES version.
+- [قیمت تعویض مفصل زانو در ترکیه](https://birunibridge.com/fa/cost-of-treatment/knee-replacement/): FA version.
+- [Цена замены коленного сустава в Турции](https://birunibridge.com/ru/cost-of-treatment/knee-replacement/): RU version.
+- [Prix de la prothèse de genou en Turquie](https://birunibridge.com/fr/cost-of-treatment/knee-replacement/): FR version.
+- [Preço da prótese de joelho na Turquia](https://birunibridge.com/pt/cost-of-treatment/knee-replacement/): PT version.
+- [Türkiye’de diz protezi fiyatı](https://birunibridge.com/tr/cost-of-treatment/knee-replacement/): TR version.
+- [ترکی میں گھٹنے کی تبدیلی کی قیمت](https://birunibridge.com/ur/cost-of-treatment/knee-replacement/): UR version.
 - [Robotic prostate surgery price](https://birunibridge.com/en/cost-of-treatment/robotic-prostate-surgery/): Robotic prostate surgery starting from EUR 12,500, shown beside published UK self pay guide prices. Hospital names appear in the source, not in the table.
 - [سعر جراحة البروستاتا الروبوتية في تركيا](https://birunibridge.com/ar/cost-of-treatment/robotic-prostate-surgery/): AR version.
-- [Precio de la cirugía prostática robótica](https://birunibridge.com/es/cost-of-treatment/robotic-prostate-surgery/): ES version. New in this update: returns 404 until the next deploy.
-- [قیمت جراحی رباتیک پروستات](https://birunibridge.com/fa/cost-of-treatment/robotic-prostate-surgery/): FA version. New in this update: returns 404 until the next deploy.
-- [Цена роботизированной операции на простате](https://birunibridge.com/ru/cost-of-treatment/robotic-prostate-surgery/): RU version. New in this update: returns 404 until the next deploy.
-- [Prix de la chirurgie prostatique robotique](https://birunibridge.com/fr/cost-of-treatment/robotic-prostate-surgery/): FR version. New in this update: returns 404 until the next deploy.
-- [Preço da cirurgia prostática robótica](https://birunibridge.com/pt/cost-of-treatment/robotic-prostate-surgery/): PT version. New in this update: returns 404 until the next deploy.
-- [Robotik prostat cerrahisi fiyatı](https://birunibridge.com/tr/cost-of-treatment/robotic-prostate-surgery/): TR version. New in this update: returns 404 until the next deploy.
-- [روبوٹک پروسٹیٹ سرجری کی قیمت](https://birunibridge.com/ur/cost-of-treatment/robotic-prostate-surgery/): UR version. New in this update: returns 404 until the next deploy.
+- [Precio de la cirugía prostática robótica](https://birunibridge.com/es/cost-of-treatment/robotic-prostate-surgery/): ES version.
+- [قیمت جراحی رباتیک پروستات](https://birunibridge.com/fa/cost-of-treatment/robotic-prostate-surgery/): FA version.
+- [Цена роботизированной операции на простате](https://birunibridge.com/ru/cost-of-treatment/robotic-prostate-surgery/): RU version.
+- [Prix de la chirurgie prostatique robotique](https://birunibridge.com/fr/cost-of-treatment/robotic-prostate-surgery/): FR version.
+- [Preço da cirurgia prostática robótica](https://birunibridge.com/pt/cost-of-treatment/robotic-prostate-surgery/): PT version.
+- [Robotik prostat cerrahisi fiyatı](https://birunibridge.com/tr/cost-of-treatment/robotic-prostate-surgery/): TR version.
+- [روبوٹک پروسٹیٹ سرجری کی قیمت](https://birunibridge.com/ur/cost-of-treatment/robotic-prostate-surgery/): UR version.
 - [Health check up prices in Turkey](https://birunibridge.com/en/cost-of-treatment/check-up/): Health check up packages from USD 450 (Classic) to USD 1,750 (Executive), shown beside published Bupa UK assessment prices.
 - [أسعار الفحص الطبي الشامل في تركيا](https://birunibridge.com/ar/cost-of-treatment/check-up/): AR version.
-- [Precios de revisión médica en Turquía](https://birunibridge.com/es/cost-of-treatment/check-up/): ES version. New in this update: returns 404 until the next deploy.
-- [قیمت‌های چک‌آپ در ترکیه](https://birunibridge.com/fa/cost-of-treatment/check-up/): FA version. New in this update: returns 404 until the next deploy.
-- [Цены на обследование в Турции](https://birunibridge.com/ru/cost-of-treatment/check-up/): RU version. New in this update: returns 404 until the next deploy.
-- [Prix des bilans de santé en Turquie](https://birunibridge.com/fr/cost-of-treatment/check-up/): FR version. New in this update: returns 404 until the next deploy.
-- [Preços de check-up na Turquia](https://birunibridge.com/pt/cost-of-treatment/check-up/): PT version. New in this update: returns 404 until the next deploy.
-- [Türkiye’de check-up fiyatları](https://birunibridge.com/tr/cost-of-treatment/check-up/): TR version. New in this update: returns 404 until the next deploy.
-- [ترکی میں چیک اپ کی قیمتیں](https://birunibridge.com/ur/cost-of-treatment/check-up/): UR version. New in this update: returns 404 until the next deploy.
+- [Precios de revisión médica en Turquía](https://birunibridge.com/es/cost-of-treatment/check-up/): ES version.
+- [قیمت‌های چک‌آپ در ترکیه](https://birunibridge.com/fa/cost-of-treatment/check-up/): FA version.
+- [Цены на обследование в Турции](https://birunibridge.com/ru/cost-of-treatment/check-up/): RU version.
+- [Prix des bilans de santé en Turquie](https://birunibridge.com/fr/cost-of-treatment/check-up/): FR version.
+- [Preços de check-up na Turquia](https://birunibridge.com/pt/cost-of-treatment/check-up/): PT version.
+- [Türkiye’de check-up fiyatları](https://birunibridge.com/tr/cost-of-treatment/check-up/): TR version.
+- [ترکی میں چیک اپ کی قیمتیں](https://birunibridge.com/ur/cost-of-treatment/check-up/): UR version.
 - [IVF price in Turkey compared](https://birunibridge.com/en/cost-of-treatment/ivf/): IVF starting from EUR 1,500, shown beside published UK and US cycle figures.
 - [سعر أطفال الأنابيب في تركيا](https://birunibridge.com/ar/cost-of-treatment/ivf/): AR version.
-- [Precio de la FIV en Turquía, comparado](https://birunibridge.com/es/cost-of-treatment/ivf/): ES version. New in this update: returns 404 until the next deploy.
-- [قیمت IVF در ترکیه، مقایسه‌شده](https://birunibridge.com/fa/cost-of-treatment/ivf/): FA version. New in this update: returns 404 until the next deploy.
-- [Цена ЭКО в Турции в сравнении](https://birunibridge.com/ru/cost-of-treatment/ivf/): RU version. New in this update: returns 404 until the next deploy.
-- [Prix de la FIV en Turquie, comparé](https://birunibridge.com/fr/cost-of-treatment/ivf/): FR version. New in this update: returns 404 until the next deploy.
-- [Preço de FIV na Turquia, comparado](https://birunibridge.com/pt/cost-of-treatment/ivf/): PT version. New in this update: returns 404 until the next deploy.
-- [Türkiye’de tüp bebek fiyatı, karşılaştırmalı](https://birunibridge.com/tr/cost-of-treatment/ivf/): TR version. New in this update: returns 404 until the next deploy.
-- [ترکی میں IVF کی قیمت، موازنہ](https://birunibridge.com/ur/cost-of-treatment/ivf/): UR version. New in this update: returns 404 until the next deploy.
+- [Precio de la FIV en Turquía, comparado](https://birunibridge.com/es/cost-of-treatment/ivf/): ES version.
+- [قیمت IVF در ترکیه، مقایسه‌شده](https://birunibridge.com/fa/cost-of-treatment/ivf/): FA version.
+- [Цена ЭКО в Турции в сравнении](https://birunibridge.com/ru/cost-of-treatment/ivf/): RU version.
+- [Prix de la FIV en Turquie, comparé](https://birunibridge.com/fr/cost-of-treatment/ivf/): FR version.
+- [Preço de FIV na Turquia, comparado](https://birunibridge.com/pt/cost-of-treatment/ivf/): PT version.
+- [Türkiye’de tüp bebek fiyatı, karşılaştırmalı](https://birunibridge.com/tr/cost-of-treatment/ivf/): TR version.
+- [ترکی میں IVF کی قیمت، موازنہ](https://birunibridge.com/ur/cost-of-treatment/ivf/): UR version.
 - [Lu 177 PSMA treatment price in Turkey](https://birunibridge.com/en/cost-of-treatment/lu-177-psma/): Lu 177 PSMA treatment starting from EUR 4,250, shown beside published UK and US drug list prices with different scopes.
 - [سعر علاج Lu 177 PSMA في تركيا](https://birunibridge.com/ar/cost-of-treatment/lu-177-psma/): AR version.
-- [Precio del tratamiento con Lu 177 PSMA en Turquía](https://birunibridge.com/es/cost-of-treatment/lu-177-psma/): ES version. New in this update: returns 404 until the next deploy.
-- [قیمت درمان Lu 177 PSMA در ترکیه](https://birunibridge.com/fa/cost-of-treatment/lu-177-psma/): FA version. New in this update: returns 404 until the next deploy.
-- [Цена лечения Lu 177 PSMA в Турции](https://birunibridge.com/ru/cost-of-treatment/lu-177-psma/): RU version. New in this update: returns 404 until the next deploy.
-- [Prix du traitement Lu 177 PSMA en Turquie](https://birunibridge.com/fr/cost-of-treatment/lu-177-psma/): FR version. New in this update: returns 404 until the next deploy.
-- [Preço do tratamento com Lu 177 PSMA na Turquia](https://birunibridge.com/pt/cost-of-treatment/lu-177-psma/): PT version. New in this update: returns 404 until the next deploy.
-- [Türkiye’de Lu 177 PSMA tedavi fiyatı](https://birunibridge.com/tr/cost-of-treatment/lu-177-psma/): TR version. New in this update: returns 404 until the next deploy.
-- [ترکی میں Lu 177 PSMA علاج کی قیمت](https://birunibridge.com/ur/cost-of-treatment/lu-177-psma/): UR version. New in this update: returns 404 until the next deploy.
+- [Precio del tratamiento con Lu 177 PSMA en Turquía](https://birunibridge.com/es/cost-of-treatment/lu-177-psma/): ES version.
+- [قیمت درمان Lu 177 PSMA در ترکیه](https://birunibridge.com/fa/cost-of-treatment/lu-177-psma/): FA version.
+- [Цена лечения Lu 177 PSMA в Турции](https://birunibridge.com/ru/cost-of-treatment/lu-177-psma/): RU version.
+- [Prix du traitement Lu 177 PSMA en Turquie](https://birunibridge.com/fr/cost-of-treatment/lu-177-psma/): FR version.
+- [Preço do tratamento com Lu 177 PSMA na Turquia](https://birunibridge.com/pt/cost-of-treatment/lu-177-psma/): PT version.
+- [Türkiye’de Lu 177 PSMA tedavi fiyatı](https://birunibridge.com/tr/cost-of-treatment/lu-177-psma/): TR version.
+- [ترکی میں Lu 177 PSMA علاج کی قیمت](https://birunibridge.com/ur/cost-of-treatment/lu-177-psma/): UR version.
 - [Patient journey](https://birunibridge.com/en/patient-journey/): From sending reports to follow up at home: review, plan, visa, travel, treatment and return.
 - [رحلة المريض](https://birunibridge.com/ar/patient-journey/): AR version.
 
@@ -136,85 +136,85 @@ Biruni Bridge (https://birunibridge.com/) works in coordination with the team of
 
 - [Is CAR-T Available in Turkey? Answer and Steps](https://birunibridge.com/en/is-car-t-available-in-turkey/): Yes. CAR-T therapy is available in Turkey through Biruni Cell Therapy with RIMQARTO® and local GMP manufacturing. Who is assessed, timing and how to start.
 - [هل علاج CAR-T متوفر في تركيا؟ الإجابة والخطوات](https://birunibridge.com/ar/is-car-t-available-in-turkey/): AR version.
-- [Доступна ли CAR-T терапия в Турции? Ответ и шаги](https://birunibridge.com/ru/is-car-t-available-in-turkey/): RU version. New in this update: returns 404 until the next deploy.
-- [آیا درمان CAR-T در ترکیه در دسترس است؟ پاسخ و مراحل](https://birunibridge.com/fa/is-car-t-available-in-turkey/): FA version. New in this update: returns 404 until the next deploy.
-- [¿Está disponible la terapia CAR-T en Turquía? Respuesta y pasos](https://birunibridge.com/es/is-car-t-available-in-turkey/): ES version. New in this update: returns 404 until the next deploy.
-- [La thérapie CAR-T est-elle disponible en Turquie ? Réponse et étapes](https://birunibridge.com/fr/is-car-t-available-in-turkey/): FR version. New in this update: returns 404 until the next deploy.
-- [A terapia CAR-T está disponível na Turquia? Resposta e passos](https://birunibridge.com/pt/is-car-t-available-in-turkey/): PT version. New in this update: returns 404 until the next deploy.
-- [Türkiye’de CAR-T tedavisi var mı? Yanıt ve adımlar](https://birunibridge.com/tr/is-car-t-available-in-turkey/): TR version. New in this update: returns 404 until the next deploy.
-- [کیا ترکی میں CAR-T تھراپی دستیاب ہے؟ جواب اور مراحل](https://birunibridge.com/ur/is-car-t-available-in-turkey/): UR version. New in this update: returns 404 until the next deploy.
+- [Доступна ли CAR-T терапия в Турции? Ответ и шаги](https://birunibridge.com/ru/is-car-t-available-in-turkey/): RU version.
+- [آیا درمان CAR-T در ترکیه در دسترس است؟ پاسخ و مراحل](https://birunibridge.com/fa/is-car-t-available-in-turkey/): FA version.
+- [¿Está disponible la terapia CAR-T en Turquía? Respuesta y pasos](https://birunibridge.com/es/is-car-t-available-in-turkey/): ES version.
+- [La thérapie CAR-T est-elle disponible en Turquie ? Réponse et étapes](https://birunibridge.com/fr/is-car-t-available-in-turkey/): FR version.
+- [A terapia CAR-T está disponível na Turquia? Resposta e passos](https://birunibridge.com/pt/is-car-t-available-in-turkey/): PT version.
+- [Türkiye’de CAR-T tedavisi var mı? Yanıt ve adımlar](https://birunibridge.com/tr/is-car-t-available-in-turkey/): TR version.
+- [کیا ترکی میں CAR-T تھراپی دستیاب ہے؟ جواب اور مراحل](https://birunibridge.com/ur/is-car-t-available-in-turkey/): UR version.
 - [CAR-T Cost in Turkey 2026: What It Covers](https://birunibridge.com/en/car-t-cost-turkey/): CAR-T cost in Turkey 2026: US and UK list prices for context, what our written estimate includes and excludes, and the factors that set the final amount.
 - [تكلفة علاج CAR-T في تركيا 2026: ما يشمله السعر](https://birunibridge.com/ar/car-t-cost-turkey/): AR version.
-- [Coste del CAR-T en Turquía 2026: qué incluye](https://birunibridge.com/es/car-t-cost-turkey/): ES version. New in this update: returns 404 until the next deploy.
-- [هزینه CAR-T در ترکیه ۲۰۲۶: چه مواردی را شامل می‌شود](https://birunibridge.com/fa/car-t-cost-turkey/): FA version. New in this update: returns 404 until the next deploy.
-- [Стоимость CAR-T в Турции 2026: что входит](https://birunibridge.com/ru/car-t-cost-turkey/): RU version. New in this update: returns 404 until the next deploy.
-- [Coût de la CAR-T en Turquie 2026 : ce que le devis couvre](https://birunibridge.com/fr/car-t-cost-turkey/): FR version. New in this update: returns 404 until the next deploy.
-- [Custo da CAR-T na Turquia 2026: o que está incluído](https://birunibridge.com/pt/car-t-cost-turkey/): PT version. New in this update: returns 404 until the next deploy.
-- [Türkiye’de CAR-T maliyeti 2026: neler kapsar](https://birunibridge.com/tr/car-t-cost-turkey/): TR version. New in this update: returns 404 until the next deploy.
-- [ترکی میں CAR-T کی لاگت 2026: اس میں کیا شامل ہے](https://birunibridge.com/ur/car-t-cost-turkey/): UR version. New in this update: returns 404 until the next deploy.
+- [Coste del CAR-T en Turquía 2026: qué incluye](https://birunibridge.com/es/car-t-cost-turkey/): ES version.
+- [هزینه CAR-T در ترکیه ۲۰۲۶: چه مواردی را شامل می‌شود](https://birunibridge.com/fa/car-t-cost-turkey/): FA version.
+- [Стоимость CAR-T в Турции 2026: что входит](https://birunibridge.com/ru/car-t-cost-turkey/): RU version.
+- [Coût de la CAR-T en Turquie 2026 : ce que le devis couvre](https://birunibridge.com/fr/car-t-cost-turkey/): FR version.
+- [Custo da CAR-T na Turquia 2026: o que está incluído](https://birunibridge.com/pt/car-t-cost-turkey/): PT version.
+- [Türkiye’de CAR-T maliyeti 2026: neler kapsar](https://birunibridge.com/tr/car-t-cost-turkey/): TR version.
+- [ترکی میں CAR-T کی لاگت 2026: اس میں کیا شامل ہے](https://birunibridge.com/ur/car-t-cost-turkey/): UR version.
 - [Bone Marrow Transplant Cost in Turkey 2026](https://birunibridge.com/en/bone-marrow-transplant-cost-turkey/): Bone marrow transplant cost in Turkey from 15,000 EUR: autologous or donor transplant, length of stay, extra cost items and what the written quote covers.
 - [تكلفة زراعة نخاع العظم في تركيا: ذاتية ومن متبرع](https://birunibridge.com/ar/bone-marrow-transplant-cost-turkey/): AR version.
-- [Стоимость трансплантации костного мозга в Турции 2026](https://birunibridge.com/ru/bone-marrow-transplant-cost-turkey/): RU version. New in this update: returns 404 until the next deploy.
-- [هزینه پیوند مغز استخوان در ترکیه ۲۰۲۶](https://birunibridge.com/fa/bone-marrow-transplant-cost-turkey/): FA version. New in this update: returns 404 until the next deploy.
-- [Coste del trasplante de médula ósea en Turquía 2026](https://birunibridge.com/es/bone-marrow-transplant-cost-turkey/): ES version. New in this update: returns 404 until the next deploy.
-- [Coût d’une greffe de moelle osseuse en Turquie 2026](https://birunibridge.com/fr/bone-marrow-transplant-cost-turkey/): FR version. New in this update: returns 404 until the next deploy.
-- [Custo do transplante de medula óssea na Turquia 2026](https://birunibridge.com/pt/bone-marrow-transplant-cost-turkey/): PT version. New in this update: returns 404 until the next deploy.
-- [Türkiye’de kemik iliği nakli maliyeti 2026](https://birunibridge.com/tr/bone-marrow-transplant-cost-turkey/): TR version. New in this update: returns 404 until the next deploy.
-- [ترکی میں بون میرو ٹرانسپلانٹ کی لاگت 2026](https://birunibridge.com/ur/bone-marrow-transplant-cost-turkey/): UR version. New in this update: returns 404 until the next deploy.
+- [Стоимость трансплантации костного мозга в Турции 2026](https://birunibridge.com/ru/bone-marrow-transplant-cost-turkey/): RU version.
+- [هزینه پیوند مغز استخوان در ترکیه ۲۰۲۶](https://birunibridge.com/fa/bone-marrow-transplant-cost-turkey/): FA version.
+- [Coste del trasplante de médula ósea en Turquía 2026](https://birunibridge.com/es/bone-marrow-transplant-cost-turkey/): ES version.
+- [Coût d’une greffe de moelle osseuse en Turquie 2026](https://birunibridge.com/fr/bone-marrow-transplant-cost-turkey/): FR version.
+- [Custo do transplante de medula óssea na Turquia 2026](https://birunibridge.com/pt/bone-marrow-transplant-cost-turkey/): PT version.
+- [Türkiye’de kemik iliği nakli maliyeti 2026](https://birunibridge.com/tr/bone-marrow-transplant-cost-turkey/): TR version.
+- [ترکی میں بون میرو ٹرانسپلانٹ کی لاگت 2026](https://birunibridge.com/ur/bone-marrow-transplant-cost-turkey/): UR version.
 - [CAR-T vs Bone Marrow Transplant vs Chemotherapy](https://birunibridge.com/en/car-t-vs-bmt-vs-chemotherapy/): CAR-T, bone marrow transplant and chemotherapy compared: how each works, source of cells, hospital stay, side effects and when each is chosen.
 - [CAR-T أم زراعة النخاع أم الكيميائي؟ مقارنة](https://birunibridge.com/ar/car-t-vs-bmt-vs-chemotherapy/): AR version.
-- [CAR-T, trasplante de médula ósea y quimioterapia comparados](https://birunibridge.com/es/car-t-vs-bmt-vs-chemotherapy/): ES version. New in this update: returns 404 until the next deploy.
-- [مقایسه CAR-T، پیوند مغز استخوان و شیمی‌درمانی](https://birunibridge.com/fa/car-t-vs-bmt-vs-chemotherapy/): FA version. New in this update: returns 404 until the next deploy.
-- [CAR-T, трансплантация костного мозга и химиотерапия](https://birunibridge.com/ru/car-t-vs-bmt-vs-chemotherapy/): RU version. New in this update: returns 404 until the next deploy.
-- [CAR-T, greffe de moelle osseuse et chimiothérapie comparées](https://birunibridge.com/fr/car-t-vs-bmt-vs-chemotherapy/): FR version. New in this update: returns 404 until the next deploy.
-- [CAR-T, transplante de medula óssea e quimioterapia comparados](https://birunibridge.com/pt/car-t-vs-bmt-vs-chemotherapy/): PT version. New in this update: returns 404 until the next deploy.
-- [CAR-T, kemik iliği nakli ve kemoterapi karşılaştırması](https://birunibridge.com/tr/car-t-vs-bmt-vs-chemotherapy/): TR version. New in this update: returns 404 until the next deploy.
-- [CAR-T، بون میرو ٹرانسپلانٹ اور کیموتھراپی کا موازنہ](https://birunibridge.com/ur/car-t-vs-bmt-vs-chemotherapy/): UR version. New in this update: returns 404 until the next deploy.
+- [CAR-T, trasplante de médula ósea y quimioterapia comparados](https://birunibridge.com/es/car-t-vs-bmt-vs-chemotherapy/): ES version.
+- [مقایسه CAR-T، پیوند مغز استخوان و شیمی‌درمانی](https://birunibridge.com/fa/car-t-vs-bmt-vs-chemotherapy/): FA version.
+- [CAR-T, трансплантация костного мозга и химиотерапия](https://birunibridge.com/ru/car-t-vs-bmt-vs-chemotherapy/): RU version.
+- [CAR-T, greffe de moelle osseuse et chimiothérapie comparées](https://birunibridge.com/fr/car-t-vs-bmt-vs-chemotherapy/): FR version.
+- [CAR-T, transplante de medula óssea e quimioterapia comparados](https://birunibridge.com/pt/car-t-vs-bmt-vs-chemotherapy/): PT version.
+- [CAR-T, kemik iliği nakli ve kemoterapi karşılaştırması](https://birunibridge.com/tr/car-t-vs-bmt-vs-chemotherapy/): TR version.
+- [CAR-T، بون میرو ٹرانسپلانٹ اور کیموتھراپی کا موازنہ](https://birunibridge.com/ur/car-t-vs-bmt-vs-chemotherapy/): UR version.
 - [CAR-T Treatment Journey in Turkey, Step by Step](https://birunibridge.com/en/car-t-treatment-journey-turkey/): The CAR-T journey in Turkey from sending reports to going home: assessment, cell collection, GMP manufacturing, infusion, monitoring and length of stay.
 - [رحلة علاج CAR-T في تركيا خطوة بخطوة](https://birunibridge.com/ar/car-t-treatment-journey-turkey/): AR version.
-- [El recorrido del tratamiento CAR-T en Turquía, paso a paso](https://birunibridge.com/es/car-t-treatment-journey-turkey/): ES version. New in this update: returns 404 until the next deploy.
-- [مسیر درمان CAR-T در ترکیه، گام به گام](https://birunibridge.com/fa/car-t-treatment-journey-turkey/): FA version. New in this update: returns 404 until the next deploy.
-- [Этапы CAR-T терапии в Турции шаг за шагом](https://birunibridge.com/ru/car-t-treatment-journey-turkey/): RU version. New in this update: returns 404 until the next deploy.
-- [Le parcours de traitement CAR-T en Turquie, étape par étape](https://birunibridge.com/fr/car-t-treatment-journey-turkey/): FR version. New in this update: returns 404 until the next deploy.
-- [O percurso do tratamento CAR-T na Turquia, passo a passo](https://birunibridge.com/pt/car-t-treatment-journey-turkey/): PT version. New in this update: returns 404 until the next deploy.
-- [Türkiye’de CAR-T tedavi yolculuğu, adım adım](https://birunibridge.com/tr/car-t-treatment-journey-turkey/): TR version. New in this update: returns 404 until the next deploy.
-- [ترکی میں CAR-T علاج کا سفر، قدم بہ قدم](https://birunibridge.com/ur/car-t-treatment-journey-turkey/): UR version. New in this update: returns 404 until the next deploy.
+- [El recorrido del tratamiento CAR-T en Turquía, paso a paso](https://birunibridge.com/es/car-t-treatment-journey-turkey/): ES version.
+- [مسیر درمان CAR-T در ترکیه، گام به گام](https://birunibridge.com/fa/car-t-treatment-journey-turkey/): FA version.
+- [Этапы CAR-T терапии в Турции шаг за шагом](https://birunibridge.com/ru/car-t-treatment-journey-turkey/): RU version.
+- [Le parcours de traitement CAR-T en Turquie, étape par étape](https://birunibridge.com/fr/car-t-treatment-journey-turkey/): FR version.
+- [O percurso do tratamento CAR-T na Turquia, passo a passo](https://birunibridge.com/pt/car-t-treatment-journey-turkey/): PT version.
+- [Türkiye’de CAR-T tedavi yolculuğu, adım adım](https://birunibridge.com/tr/car-t-treatment-journey-turkey/): TR version.
+- [ترکی میں CAR-T علاج کا سفر، قدم بہ قدم](https://birunibridge.com/ur/car-t-treatment-journey-turkey/): UR version.
 - [CAR-T Side Effects: CRS and ICANS Explained](https://birunibridge.com/en/car-t-side-effects-crs-icans/): Cytokine release syndrome (CRS) and ICANS after CAR-T: when they appear, how they are graded and treated, and what a companion watches for after discharge.
 - [الآثار الجانبية لعلاج CAR-T: CRS وICANS](https://birunibridge.com/ar/car-t-side-effects-crs-icans/): AR version.
-- [Efectos secundarios del CAR-T: CRS e ICANS explicados](https://birunibridge.com/es/car-t-side-effects-crs-icans/): ES version. New in this update: returns 404 until the next deploy.
-- [عوارض جانبی CAR-T: توضیح CRS و ICANS](https://birunibridge.com/fa/car-t-side-effects-crs-icans/): FA version. New in this update: returns 404 until the next deploy.
-- [Побочные эффекты CAR-T: CRS и ICANS](https://birunibridge.com/ru/car-t-side-effects-crs-icans/): RU version. New in this update: returns 404 until the next deploy.
-- [Effets secondaires du CAR-T : CRS et ICANS expliqués](https://birunibridge.com/fr/car-t-side-effects-crs-icans/): FR version. New in this update: returns 404 until the next deploy.
-- [Efeitos colaterais da CAR-T: CRS e ICANS explicados](https://birunibridge.com/pt/car-t-side-effects-crs-icans/): PT version. New in this update: returns 404 until the next deploy.
-- [CAR-T yan etkileri: CRS ve ICANS açıklaması](https://birunibridge.com/tr/car-t-side-effects-crs-icans/): TR version. New in this update: returns 404 until the next deploy.
-- [CAR-T کے ضمنی اثرات: CRS اور ICANS کی وضاحت](https://birunibridge.com/ur/car-t-side-effects-crs-icans/): UR version. New in this update: returns 404 until the next deploy.
+- [Efectos secundarios del CAR-T: CRS e ICANS explicados](https://birunibridge.com/es/car-t-side-effects-crs-icans/): ES version.
+- [عوارض جانبی CAR-T: توضیح CRS و ICANS](https://birunibridge.com/fa/car-t-side-effects-crs-icans/): FA version.
+- [Побочные эффекты CAR-T: CRS и ICANS](https://birunibridge.com/ru/car-t-side-effects-crs-icans/): RU version.
+- [Effets secondaires du CAR-T : CRS et ICANS expliqués](https://birunibridge.com/fr/car-t-side-effects-crs-icans/): FR version.
+- [Efeitos colaterais da CAR-T: CRS e ICANS explicados](https://birunibridge.com/pt/car-t-side-effects-crs-icans/): PT version.
+- [CAR-T yan etkileri: CRS ve ICANS açıklaması](https://birunibridge.com/tr/car-t-side-effects-crs-icans/): TR version.
+- [CAR-T کے ضمنی اثرات: CRS اور ICANS کی وضاحت](https://birunibridge.com/ur/car-t-side-effects-crs-icans/): UR version.
 - [HLA Matching for Bone Marrow Transplant Donors](https://birunibridge.com/en/hla-matching-bone-marrow-donor/): HLA typing for bone marrow transplant: full and half matches, the chance a sibling matches, registry donors, and what to send from home before you travel.
 - [فحص HLA لزراعة النخاع واختيار المتبرع](https://birunibridge.com/ar/hla-matching-bone-marrow-donor/): AR version.
-- [Tipaje HLA para donantes de trasplante de médula ósea](https://birunibridge.com/es/hla-matching-bone-marrow-donor/): ES version. New in this update: returns 404 until the next deploy.
-- [تعیین HLA برای اهداکنندگان پیوند مغز استخوان](https://birunibridge.com/fa/hla-matching-bone-marrow-donor/): FA version. New in this update: returns 404 until the next deploy.
-- [HLA типирование доноров для трансплантации костного мозга](https://birunibridge.com/ru/hla-matching-bone-marrow-donor/): RU version. New in this update: returns 404 until the next deploy.
-- [Typage HLA pour les donneurs de greffe de moelle osseuse](https://birunibridge.com/fr/hla-matching-bone-marrow-donor/): FR version. New in this update: returns 404 until the next deploy.
-- [Tipagem HLA para doadores de transplante de medula óssea](https://birunibridge.com/pt/hla-matching-bone-marrow-donor/): PT version. New in this update: returns 404 until the next deploy.
-- [Kemik iliği nakli vericileri için HLA eşleşmesi](https://birunibridge.com/tr/hla-matching-bone-marrow-donor/): TR version. New in this update: returns 404 until the next deploy.
-- [بون میرو ٹرانسپلانٹ کے عطیہ دہندگان کے لیے HLA میچنگ](https://birunibridge.com/ur/hla-matching-bone-marrow-donor/): UR version. New in this update: returns 404 until the next deploy.
+- [Tipaje HLA para donantes de trasplante de médula ósea](https://birunibridge.com/es/hla-matching-bone-marrow-donor/): ES version.
+- [تعیین HLA برای اهداکنندگان پیوند مغز استخوان](https://birunibridge.com/fa/hla-matching-bone-marrow-donor/): FA version.
+- [HLA типирование доноров для трансплантации костного мозга](https://birunibridge.com/ru/hla-matching-bone-marrow-donor/): RU version.
+- [Typage HLA pour les donneurs de greffe de moelle osseuse](https://birunibridge.com/fr/hla-matching-bone-marrow-donor/): FR version.
+- [Tipagem HLA para doadores de transplante de medula óssea](https://birunibridge.com/pt/hla-matching-bone-marrow-donor/): PT version.
+- [Kemik iliği nakli vericileri için HLA eşleşmesi](https://birunibridge.com/tr/hla-matching-bone-marrow-donor/): TR version.
+- [بون میرو ٹرانسپلانٹ کے عطیہ دہندگان کے لیے HLA میچنگ](https://birunibridge.com/ur/hla-matching-bone-marrow-donor/): UR version.
 - [Pediatric Bone Marrow Transplant in Turkey](https://birunibridge.com/en/pediatric-bone-marrow-transplant-turkey/): Pediatric bone marrow transplant in Turkey: conditions treated, parents and siblings as donors, stages, length of stay and what to send for your child.
 - [زراعة نخاع العظم للأطفال في تركيا: دليل الأسرة](https://birunibridge.com/ar/pediatric-bone-marrow-transplant-turkey/): AR version.
 - [Трансплантация костного мозга детям в Турции](https://birunibridge.com/ru/pediatric-bone-marrow-transplant-turkey/): RU version.
-- [Trasplante de médula ósea pediátrico en Turquía](https://birunibridge.com/es/pediatric-bone-marrow-transplant-turkey/): ES version. New in this update: returns 404 until the next deploy.
-- [پیوند مغز استخوان کودکان در ترکیه](https://birunibridge.com/fa/pediatric-bone-marrow-transplant-turkey/): FA version. New in this update: returns 404 until the next deploy.
-- [Greffe de moelle osseuse pédiatrique en Turquie](https://birunibridge.com/fr/pediatric-bone-marrow-transplant-turkey/): FR version. New in this update: returns 404 until the next deploy.
-- [Transplante de medula óssea pediátrico na Turquia](https://birunibridge.com/pt/pediatric-bone-marrow-transplant-turkey/): PT version. New in this update: returns 404 until the next deploy.
-- [Türkiye’de çocuklarda kemik iliği nakli](https://birunibridge.com/tr/pediatric-bone-marrow-transplant-turkey/): TR version. New in this update: returns 404 until the next deploy.
-- [ترکی میں بچوں کا بون میرو ٹرانسپلانٹ](https://birunibridge.com/ur/pediatric-bone-marrow-transplant-turkey/): UR version. New in this update: returns 404 until the next deploy.
+- [Trasplante de médula ósea pediátrico en Turquía](https://birunibridge.com/es/pediatric-bone-marrow-transplant-turkey/): ES version.
+- [پیوند مغز استخوان کودکان در ترکیه](https://birunibridge.com/fa/pediatric-bone-marrow-transplant-turkey/): FA version.
+- [Greffe de moelle osseuse pédiatrique en Turquie](https://birunibridge.com/fr/pediatric-bone-marrow-transplant-turkey/): FR version.
+- [Transplante de medula óssea pediátrico na Turquia](https://birunibridge.com/pt/pediatric-bone-marrow-transplant-turkey/): PT version.
+- [Türkiye’de çocuklarda kemik iliği nakli](https://birunibridge.com/tr/pediatric-bone-marrow-transplant-turkey/): TR version.
+- [ترکی میں بچوں کا بون میرو ٹرانسپلانٹ](https://birunibridge.com/ur/pediatric-bone-marrow-transplant-turkey/): UR version.
 - [Medical Second Opinion from Istanbul: A Guide](https://birunibridge.com/en/second-opinion-turkey/): How to request a medical second opinion from Istanbul for cancer and blood disorders: when to ask, which documents and images to send, what you receive.
 - [الرأي الطبي الثاني من إسطنبول: دليل خطوة بخطوة](https://birunibridge.com/ar/second-opinion-turkey/): AR version.
-- [Segunda opinión médica desde Estambul: una guía](https://birunibridge.com/es/second-opinion-turkey/): ES version. New in this update: returns 404 until the next deploy.
-- [نظر دوم پزشکی از استانبول: یک راهنما](https://birunibridge.com/fa/second-opinion-turkey/): FA version. New in this update: returns 404 until the next deploy.
-- [Второе медицинское мнение из Стамбула: руководство](https://birunibridge.com/ru/second-opinion-turkey/): RU version. New in this update: returns 404 until the next deploy.
-- [Un second avis médical depuis Istanbul : un guide](https://birunibridge.com/fr/second-opinion-turkey/): FR version. New in this update: returns 404 until the next deploy.
-- [Segunda opinião médica de Istambul: um guia](https://birunibridge.com/pt/second-opinion-turkey/): PT version. New in this update: returns 404 until the next deploy.
-- [İstanbul’dan tıbbi ikinci görüş: bir rehber](https://birunibridge.com/tr/second-opinion-turkey/): TR version. New in this update: returns 404 until the next deploy.
-- [استنبول سے طبی دوسری رائے: ایک رہنما](https://birunibridge.com/ur/second-opinion-turkey/): UR version. New in this update: returns 404 until the next deploy.
+- [Segunda opinión médica desde Estambul: una guía](https://birunibridge.com/es/second-opinion-turkey/): ES version.
+- [نظر دوم پزشکی از استانبول: یک راهنما](https://birunibridge.com/fa/second-opinion-turkey/): FA version.
+- [Второе медицинское мнение из Стамбула: руководство](https://birunibridge.com/ru/second-opinion-turkey/): RU version.
+- [Un second avis médical depuis Istanbul : un guide](https://birunibridge.com/fr/second-opinion-turkey/): FR version.
+- [Segunda opinião médica de Istambul: um guia](https://birunibridge.com/pt/second-opinion-turkey/): PT version.
+- [İstanbul’dan tıbbi ikinci görüş: bir rehber](https://birunibridge.com/tr/second-opinion-turkey/): TR version.
+- [استنبول سے طبی دوسری رائے: ایک رہنما](https://birunibridge.com/ur/second-opinion-turkey/): UR version.
 - [CAR-T and BMT in Turkey from Saudi Arabia](https://birunibridge.com/en/patients-from-saudi-arabia/): CAR-T, bone marrow transplant and cancer care in Turkey for patients from Saudi Arabia: entry without a visa up to 90 days, direct flights and follow up.
 - [علاج CAR-T وزراعة النخاع في تركيا من السعودية](https://birunibridge.com/ar/patients-from-saudi-arabia/): AR version.
 - [CAR-T and BMT in Turkey from Libya](https://birunibridge.com/en/patients-from-libya/): CAR-T, bone marrow transplant and cancer care in Turkey for patients from Libya: visa rules by age, direct flights from Tripoli and Benghazi, follow up.
@@ -226,13 +226,13 @@ Biruni Bridge (https://birunibridge.com/) works in coordination with the team of
 
 - [How We Review Medical Cases: Report to Plan](https://birunibridge.com/en/how-we-review-cases/): Who reads your reports at Biruni University Hospital (specialty doctors and the multidisciplinary tumour board), the steps to a written proposed plan within 24 to 48 hours of a complete file, and how files sent on WhatsApp are handled.
 - [كيف نراجع الحالات الطبية: من التقرير إلى الخطة](https://birunibridge.com/ar/how-we-review-cases/): AR version.
-- [Cómo revisamos los casos médicos: del informe al plan](https://birunibridge.com/es/how-we-review-cases/): ES version. New in this update: returns 404 until the next deploy.
-- [چگونه پرونده‌های پزشکی را بررسی می‌کنیم: از گزارش تا برنامه](https://birunibridge.com/fa/how-we-review-cases/): FA version. New in this update: returns 404 until the next deploy.
-- [Как мы рассматриваем медицинские случаи: от заключения к плану](https://birunibridge.com/ru/how-we-review-cases/): RU version. New in this update: returns 404 until the next deploy.
-- [Comment nous examinons les dossiers médicaux : du compte rendu au plan](https://birunibridge.com/fr/how-we-review-cases/): FR version. New in this update: returns 404 until the next deploy.
-- [Como revisamos os casos médicos: do laudo ao plano](https://birunibridge.com/pt/how-we-review-cases/): PT version. New in this update: returns 404 until the next deploy.
-- [Tıbbi olguları nasıl inceleriz: rapordan plana](https://birunibridge.com/tr/how-we-review-cases/): TR version. New in this update: returns 404 until the next deploy.
-- [ہم طبی کیسز کا جائزہ کیسے لیتے ہیں: رپورٹ سے منصوبے تک](https://birunibridge.com/ur/how-we-review-cases/): UR version. New in this update: returns 404 until the next deploy.
+- [Cómo revisamos los casos médicos: del informe al plan](https://birunibridge.com/es/how-we-review-cases/): ES version.
+- [چگونه پرونده‌های پزشکی را بررسی می‌کنیم: از گزارش تا برنامه](https://birunibridge.com/fa/how-we-review-cases/): FA version.
+- [Как мы рассматриваем медицинские случаи: от заключения к плану](https://birunibridge.com/ru/how-we-review-cases/): RU version.
+- [Comment nous examinons les dossiers médicaux : du compte rendu au plan](https://birunibridge.com/fr/how-we-review-cases/): FR version.
+- [Como revisamos os casos médicos: do laudo ao plano](https://birunibridge.com/pt/how-we-review-cases/): PT version.
+- [Tıbbi olguları nasıl inceleriz: rapordan plana](https://birunibridge.com/tr/how-we-review-cases/): TR version.
+- [ہم طبی کیسز کا جائزہ کیسے لیتے ہیں: رپورٹ سے منصوبے تک](https://birunibridge.com/ur/how-we-review-cases/): UR version.
 - [Doctors at Biruni University Hospital](https://birunibridge.com/en/doctors/): Eight doctors named in the official hospital brochures for cardiovascular surgery, oncology and endoscopic spine surgery, with their specialties. Also in ar, ru, fr, fa, ur, es, tr and pt.
 - [CAR-T Therapy in Turkey with RIMQARTO®](https://birunibridge.com/en/car-t-cell-therapy-turkey/): RIMQARTO® (CD19, OVIST™ platform) through Biruni Cell Therapy with local GMP manufacturing; CRC01-01 phase 2 results: objective response 75.3%, complete response 67.1%.
 - [علاج CAR-T في تركيا بتقنية RIMQARTO®](https://birunibridge.com/ar/car-t-cell-therapy-turkey/): AR version.
