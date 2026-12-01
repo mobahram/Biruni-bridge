@@ -19,6 +19,51 @@ Biruni Bridge (https://birunibridge.com/) works in coordination with the team of
 - [Preços de tratamentos em Istambul, comparados](https://birunibridge.com/pt/cost-of-treatment/): PT version. New in this update: returns 404 until the next deploy.
 - [İstanbul’da tedavi fiyatlarının karşılaştırması](https://birunibridge.com/tr/cost-of-treatment/): TR version. New in this update: returns 404 until the next deploy.
 - [استنبول میں علاج کی قیمتوں کا موازنہ](https://birunibridge.com/ur/cost-of-treatment/): UR version. New in this update: returns 404 until the next deploy.
+- [Heart bypass surgery price in Turkey](https://birunibridge.com/en/cost-of-treatment/cabg/): Heart bypass surgery starting from EUR 7,500, shown beside published UK and US figures.
+- [سعر جراحة مجازة القلب في تركيا](https://birunibridge.com/ar/cost-of-treatment/cabg/): AR version.
+- [Precio de la cirugía de bypass cardíaco en Turquía](https://birunibridge.com/es/cost-of-treatment/cabg/): ES version. New in this update: returns 404 until the next deploy.
+- [قیمت جراحی بای‌پس قلب در ترکیه](https://birunibridge.com/fa/cost-of-treatment/cabg/): FA version. New in this update: returns 404 until the next deploy.
+- [Цена аортокоронарного шунтирования в Турции](https://birunibridge.com/ru/cost-of-treatment/cabg/): RU version. New in this update: returns 404 until the next deploy.
+- [Prix du pontage cardiaque en Turquie](https://birunibridge.com/fr/cost-of-treatment/cabg/): FR version. New in this update: returns 404 until the next deploy.
+- [Preço da cirurgia de pontes de safena na Turquia](https://birunibridge.com/pt/cost-of-treatment/cabg/): PT version. New in this update: returns 404 until the next deploy.
+- [Türkiye’de koroner bypass ameliyatı fiyatı](https://birunibridge.com/tr/cost-of-treatment/cabg/): TR version. New in this update: returns 404 until the next deploy.
+- [ترکی میں ہارٹ بائی پاس سرجری کی قیمت](https://birunibridge.com/ur/cost-of-treatment/cabg/): UR version. New in this update: returns 404 until the next deploy.
+- [Hair transplant price in Turkey](https://birunibridge.com/en/cost-of-treatment/hair-transplant/): Hair transplant starting from USD 2,000, shown beside the official NHS published range.
+- [سعر زراعة الشعر في تركيا](https://birunibridge.com/ar/cost-of-treatment/hair-transplant/): AR version.
+- [Precio del injerto capilar en Turquía](https://birunibridge.com/es/cost-of-treatment/hair-transplant/): ES version. New in this update: returns 404 until the next deploy.
+- [قیمت کاشت مو در ترکیه](https://birunibridge.com/fa/cost-of-treatment/hair-transplant/): FA version. New in this update: returns 404 until the next deploy.
+- [Цена пересадки волос в Турции](https://birunibridge.com/ru/cost-of-treatment/hair-transplant/): RU version. New in this update: returns 404 until the next deploy.
+- [Prix de la greffe de cheveux en Turquie](https://birunibridge.com/fr/cost-of-treatment/hair-transplant/): FR version. New in this update: returns 404 until the next deploy.
+- [Preço do transplante capilar na Turquia](https://birunibridge.com/pt/cost-of-treatment/hair-transplant/): PT version. New in this update: returns 404 until the next deploy.
+- [Türkiye’de saç ekimi fiyatı](https://birunibridge.com/tr/cost-of-treatment/hair-transplant/): TR version. New in this update: returns 404 until the next deploy.
+- [ترکی میں بالوں کی پیوند کاری کی قیمت](https://birunibridge.com/ur/cost-of-treatment/hair-transplant/): UR version. New in this update: returns 404 until the next deploy.
+- [Endoscopic disc surgery price in Turkey](https://birunibridge.com/en/cost-of-treatment/endoscopic-disc-surgery/): Endoscopic disc surgery starting from EUR 4,750. Other country prices are omitted; no published source is used for that scope.
+- [سعر جراحة الديسك بالمنظار في تركيا](https://birunibridge.com/ar/cost-of-treatment/endoscopic-disc-surgery/): AR version.
+- [Precio de la cirugía endoscópica de disco en Turquía](https://birunibridge.com/es/cost-of-treatment/endoscopic-disc-surgery/): ES version. New in this update: returns 404 until the next deploy.
+- [قیمت جراحی آندوسکوپیک دیسک در ترکیه](https://birunibridge.com/fa/cost-of-treatment/endoscopic-disc-surgery/): FA version. New in this update: returns 404 until the next deploy.
+- [Цена эндоскопической операции на диске в Турции](https://birunibridge.com/ru/cost-of-treatment/endoscopic-disc-surgery/): RU version. New in this update: returns 404 until the next deploy.
+- [Prix de la chirurgie endoscopique du disque en Turquie](https://birunibridge.com/fr/cost-of-treatment/endoscopic-disc-surgery/): FR version. New in this update: returns 404 until the next deploy.
+- [Preço da cirurgia endoscópica de disco na Turquia](https://birunibridge.com/pt/cost-of-treatment/endoscopic-disc-surgery/): PT version. New in this update: returns 404 until the next deploy.
+- [Türkiye’de endoskopik disk cerrahisi fiyatı](https://birunibridge.com/tr/cost-of-treatment/endoscopic-disc-surgery/): TR version. New in this update: returns 404 until the next deploy.
+- [ترکی میں اینڈوسکوپک ڈسک سرجری کی قیمت](https://birunibridge.com/ur/cost-of-treatment/endoscopic-disc-surgery/): UR version. New in this update: returns 404 until the next deploy.
+- [Heart valve treatment price in Turkey](https://birunibridge.com/en/cost-of-treatment/heart-valve/): Heart valve treatment starting from EUR 12,500 for the surgery or replacement category, not one named procedure.
+- [سعر علاج صمامات القلب في تركيا](https://birunibridge.com/ar/cost-of-treatment/heart-valve/): AR version.
+- [Precio del tratamiento de la válvula cardíaca en Turquía](https://birunibridge.com/es/cost-of-treatment/heart-valve/): ES version. New in this update: returns 404 until the next deploy.
+- [قیمت درمان دریچه قلب در ترکیه](https://birunibridge.com/fa/cost-of-treatment/heart-valve/): FA version. New in this update: returns 404 until the next deploy.
+- [Цена лечения клапана сердца в Турции](https://birunibridge.com/ru/cost-of-treatment/heart-valve/): RU version. New in this update: returns 404 until the next deploy.
+- [Prix du traitement valvulaire cardiaque en Turquie](https://birunibridge.com/fr/cost-of-treatment/heart-valve/): FR version. New in this update: returns 404 until the next deploy.
+- [Preço do tratamento da válvula cardíaca na Turquia](https://birunibridge.com/pt/cost-of-treatment/heart-valve/): PT version. New in this update: returns 404 until the next deploy.
+- [Türkiye’de kalp kapağı tedavisi fiyatı](https://birunibridge.com/tr/cost-of-treatment/heart-valve/): TR version. New in this update: returns 404 until the next deploy.
+- [ترکی میں دل کے والو کے علاج کی قیمت](https://birunibridge.com/ur/cost-of-treatment/heart-valve/): UR version. New in this update: returns 404 until the next deploy.
+- [Robotic heart surgery price in Turkey](https://birunibridge.com/en/cost-of-treatment/robotic-cardiac-surgery/): Robotic heart surgery starting from EUR 20,000. Other country prices are omitted; no published source is used for that scope.
+- [سعر جراحة القلب الروبوتية في تركيا](https://birunibridge.com/ar/cost-of-treatment/robotic-cardiac-surgery/): AR version.
+- [Precio de la cirugía cardíaca robótica en Turquía](https://birunibridge.com/es/cost-of-treatment/robotic-cardiac-surgery/): ES version. New in this update: returns 404 until the next deploy.
+- [قیمت جراحی رباتیک قلب در ترکیه](https://birunibridge.com/fa/cost-of-treatment/robotic-cardiac-surgery/): FA version. New in this update: returns 404 until the next deploy.
+- [Цена роботизированной операции на сердце в Турции](https://birunibridge.com/ru/cost-of-treatment/robotic-cardiac-surgery/): RU version. New in this update: returns 404 until the next deploy.
+- [Prix de la chirurgie cardiaque robotique en Turquie](https://birunibridge.com/fr/cost-of-treatment/robotic-cardiac-surgery/): FR version. New in this update: returns 404 until the next deploy.
+- [Preço da cirurgia cardíaca robótica na Turquia](https://birunibridge.com/pt/cost-of-treatment/robotic-cardiac-surgery/): PT version. New in this update: returns 404 until the next deploy.
+- [Türkiye’de robotik kalp cerrahisi fiyatı](https://birunibridge.com/tr/cost-of-treatment/robotic-cardiac-surgery/): TR version. New in this update: returns 404 until the next deploy.
+- [ترکی میں روبوٹک دل کی سرجری کی قیمت](https://birunibridge.com/ur/cost-of-treatment/robotic-cardiac-surgery/): UR version. New in this update: returns 404 until the next deploy.
 - [Patient journey](https://birunibridge.com/en/patient-journey/): From sending reports to follow up at home: review, plan, visa, travel, treatment and return.
 - [رحلة المريض](https://birunibridge.com/ar/patient-journey/): AR version.
 
