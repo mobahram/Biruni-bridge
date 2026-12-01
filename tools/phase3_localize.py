@@ -45,6 +45,6 @@ def run(lang, rules, files=None):
     return changed
 
 if __name__ == '__main__':
-    for lang, rules in (('ru', R.RU), ('fr', R.FR), ('ur', R.UR), ('fa', R.FA)):
+    for lang, rules in (('ru', R.RU), ('fr', R.FR), ('ur', R.UR), ('fa', R.FA), ('es', R.ES)):
         c = run(lang, rules); print(lang, len(c), 'files changed')
     if SKIPPED: print('wa texts left as is (encoding):', len(SKIPPED))

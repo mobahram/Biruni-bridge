@@ -162,3 +162,15 @@ FA = [
  ('ما در Biruni Bridge، با هماهنگی تیم بیمارستان بیرونی، برنامه فیزیوتراپی', 'ما در Biruni Bridge، با هماهنگی تیم بیمارستان Biruni، برنامه فیزیوتراپی'),
  ('توانبخشی بیمارستان دانشگاهی بیرونی', 'توانبخشی بیمارستان دانشگاهی Biruni'),
 ]
+
+# One /es/ for Spain and Latin America: neutral Spanish, both forms where the word differs
+# (Mohamed, 30 Nov). Blood tests: «análisis de sangre» is understood on both sides; the cookie
+# category «Analítica» stays.
+ES = [
+ ('re:\\bvisados\\b(?!/visas)', 'visados/visas'),
+ ('re:\\b([Vv])isado\\b(?!/visa)', r'\1isado/visa'),
+ ('re:\\b([Cc])oste\\b(?!/costo)', r'\1oste/costo'),
+ ('Analítica completa y marcadores tumorales', 'Análisis de sangre completo y marcadores tumorales'),
+ ('analítica reciente completa', 'análisis de sangre completo y reciente'),
+ ('>Analítica completa<', '>Análisis de sangre completo<'),
+]
