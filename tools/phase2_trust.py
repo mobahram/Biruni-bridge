@@ -4,9 +4,9 @@ Idempotent. Order matters because the Phase 1 and cost builders copy chrome from
  1. English CAR-T hub brought to parity with the Arabic page (tools/phase2_cart_en.py)
  2. Footer link to /{ar,en}/how-we-review-cases/ on every ar/en page, plus contact page link
  3. Rebuild Phase 1 pages, build the methodology page (tools/phase2_method.py), rebuild cost pages
- 4. Doctors pages: Physician schema, attribution with last updated date, breadcrumb schema
+ 4. Doctors pages: Physician schema, last updated date, breadcrumb schema
  5. Doctor cards linked from oncology, CAR-T, BMT, second opinion, cardiology and neurosurgery pages
- 6. Attribution line + visible last updated date + dateModified on every medical page
+ 6. Visible last updated date + dateModified on every medical page
  7. sitemap.xml and llms.txt
 Re-run this script after running build_phase1_pages.py or build_cost_pages.py on their own."""
 import glob, html, json, os, re, subprocess, sys, importlib
@@ -50,20 +50,21 @@ def fmt_date(lang, iso):
     if lang in ('es', 'pt'): return f'{d} de {mon} de {y}'
     if lang == 'fa': return f'{d} {mon} {y}'.translate(FA_DIG)
     return f'{d} {mon} {y}'
-ATTR_KEY = {'ar': 'أعدّته بيروني بريدج|أعدته بيروني بريدج', 'en': 'Prepared by Biruni Bridge|Written by Biruni Bridge',
-            'ru': 'Подготовлено Biruni Bridge|Подготовлено командой Biruni Bridge', 'fr': 'Préparé par Biruni Bridge|Rédigé par Biruni Bridge',
-            'es': 'Preparado por Biruni Bridge|Elaborado por Biruni Bridge', 'pt': 'Preparado pela Biruni Bridge|Elaborado pela Biruni Bridge',
-            'tr': 'Biruni Bridge tarafından', 'fa': 'توسط Biruni Bridge', 'ur': 'Biruni Bridge نے'}
+DATE_KEY = {'ar': 'آخر تحديث', 'en': 'Last updated',
+            'ru': 'Последнее обновление', 'fr': 'Dernière mise à jour',
+            'es': 'Última actualización', 'pt': 'Última atualização',
+            'tr': 'Son güncelleme', 'fa': 'آخرین به‌روزرسانی', 'ur': 'آخری اپ ڈیٹ'}
+ATTR_KEY = DATE_KEY
 ATTR_TXT = {
- 'ar': ('أعدّته بيروني بريدج بالتنسيق مع فريق مستشفى بيروني. آخر تحديث: ', '.'),
- 'en': ('Prepared by Biruni Bridge in coordination with the Biruni Hospital team. Last updated ', '.'),
- 'ru': ('Подготовлено Biruni Bridge в координации с командой больницы Бируни. Последнее обновление: ', '.'),
- 'fr': ('Préparé par Biruni Bridge en coordination avec l’équipe de l’hôpital Biruni. Dernière mise à jour : ', '.'),
- 'es': ('Preparado por Biruni Bridge en coordinación con el equipo del Hospital Biruni. Última actualización: ', '.'),
- 'pt': ('Preparado pela Biruni Bridge em coordenação com a equipe do Hospital Biruni. Última atualização: ', '.'),
- 'tr': ('Biruni Bridge tarafından Biruni Hastanesi ekibiyle koordinasyon içinde hazırlanmıştır. Son güncelleme: ', '.'),
- 'fa': ('تهیه\u200cشده توسط Biruni Bridge با هماهنگی تیم بیمارستان Biruni. آخرین به\u200cروزرسانی: ', '.'),
- 'ur': ('یہ صفحہ Biruni Bridge نے Biruni Hospital کی ٹیم کے ساتھ ہم آہنگی میں تیار کیا ہے۔ آخری اپ ڈیٹ: ', '۔'),
+ 'ar': ('آخر تحديث: ', '.'),
+ 'en': ('Last updated ', '.'),
+ 'ru': ('Последнее обновление: ', '.'),
+ 'fr': ('Dernière mise à jour : ', '.'),
+ 'es': ('Última actualización: ', '.'),
+ 'pt': ('Última atualização: ', '.'),
+ 'tr': ('Son güncelleme: ', '.'),
+ 'fa': ('آخرین به‌روزرسانی: ', '.'),
+ 'ur': ('آخری اپ ڈیٹ: ', '۔'),
 }
 def attr_html(lang, iso):
     a, b = ATTR_TXT[lang]
@@ -221,7 +222,7 @@ def doctors_pages():
                 {"@type": "ListItem", "position": 2, "name": crumb, "item": url}]})
             s = s.replace(new_list, new_list + bc)
         s = re.sub(r'"dateModified":"[^"]+"', f'"dateModified":"{TODAY}"', s)
-        # visible attribution with "last updated" label
+        # visible last updated date
         s = re.sub(r"(<p class='note' style='margin-top:18px'>).*?(</p>)", lambda m: m.group(1) + attr_html(lang, TODAY) + m.group(2), s, count=1, flags=re.S)
         save(p, s)
 
@@ -279,7 +280,7 @@ def doctor_strips():
             s = s[:m.end()] + block + s[m.end():]
             save(p, s)
 
-# ───────────────────────── 6. attribution + last updated + dateModified on medical pages
+# ───────────────────────── 6. last updated date + dateModified on medical pages
 NONMED = {'', 'about', 'contact', 'legal/cookies', 'legal/medical-disclaimer', 'legal/privacy', 'thank-you', 'international-insurance',
           'medical-centers', 'news', 'faq', 'patient-journey', 'how-we-review-cases'}
 REPORT = []
@@ -295,16 +296,15 @@ def attribution():
         s = rd(p)
         url = f'{BASE}/{lang}/{slug}/'
         main = s[s.find('<main'):s.find('</main>')]
-        has_attr = bool(re.search(ATTR_KEY[lang], main))
-        has_time = bool(re.search('(?:' + ATTR_KEY[lang] + r')[^<]{0,260}<time ', main))
+        has_time = bool(re.search('(?:' + DATE_KEY[lang] + r')[^<]{0,260}<time ', main))
         has_dm = '"dateModified"' in s
-        missing = [x for x, ok in (('attribution', has_attr), ('last updated date', has_time), ('dateModified', has_dm)) if not ok]
+        missing = [x for x, ok in (('last updated date', has_time), ('dateModified', has_dm)) if not ok]
         if not missing: continue
         REPORT.append((p, missing))
         iso = git_date(p)
         m_dm = re.search(r'"dateModified":"(\d{4}-\d\d-\d\d)"', s)
         if m_dm: iso = m_dm.group(1)
-        if not has_attr:
+        if not has_time:
             para = f'<p class="p2-attr">{attr_html(lang, iso)}</p>'
             h1 = s.find('</h1>', s.find('<main'))
             ctas = s.find('<div class="ctas"', h1)
@@ -313,9 +313,6 @@ def attribution():
             else:
                 pe = s.find('</p>', h1) + 4
                 s = s[:pe] + para.replace('class="p2-attr"', 'class="note p2-attr"') + s[pe:]
-        elif not has_time:
-            # attribution sentence without a date: append the visible date to the same paragraph
-            s = re.sub(r'(<p[^>]*>)((?:' + ATTR_KEY[lang] + r')[^<]*)(</p>)', lambda m: m.group(1) + attr_html(lang, iso) + m.group(3), s, count=1)
         if not has_dm:
             if f'"@id":"{url}#webpage"' in s:
                 s = s.replace(f'"@id":"{url}#webpage"', f'"@id":"{url}#webpage","dateModified":"{iso}"', 1)
@@ -393,5 +390,5 @@ def css():
 if __name__ == '__main__':
     cart_en(); footer_links(); builders(); doctors_pages(); doctor_strips(); attribution(); sitemap(); css()
     print('changed files:', len(CHANGED))
-    print('pages that lacked attribution / last updated date / dateModified (fixed):')
+    print('pages that lacked last updated date / dateModified (fixed):')
     for p, miss in REPORT: print(' ', p, ':', ', '.join(miss))

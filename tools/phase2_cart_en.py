@@ -12,7 +12,7 @@ H1_PLAIN = 'CAR-T Cell Therapy in Turkey: Licensed RIMQARTO® and GMP Manufactur
 LEAD = (f'CAR-T cell therapy is a personalised living medicine: the patient’s own T cells are reprogrammed in the laboratory to recognise cancer cells, '
         f'then returned to the body in a single infusion. Through the Biruni Cell Therapy programme, {R}, licensed in its country of origin, is available in Turkey '
         f'with local GMP manufacturing at Biruni University Hospital, and we at Biruni Bridge, in coordination with the Biruni Hospital team, accompany you through it.')
-ATTR = f'Prepared by Biruni Bridge in coordination with the Biruni Hospital team. Last updated <time datetime="{DATE}">{DATE_EN}</time>.'
+ATTR = f'Last updated <time datetime="{DATE}">{DATE_EN}</time>.'
 
 # (id, heading, body_html, is_faq)  ids mirror the Arabic page q1..q24
 S = [

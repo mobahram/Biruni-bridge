@@ -83,7 +83,7 @@ def ck(s):
 put('en/check-up/index.html','ck','<section class="s"><div class="wrap"><h2>Nova Vita and Executive programs at Biruni</h2><p class="lead">Both programs are run by expert doctors at a university hospital, with full support for international patients. Nova Vita is a comprehensive, noninvasive screening of metabolism, vitamins, hormones, heart and cancer markers in one to two comfortable days.</p><div class="hm-grid hm-four">'+F('nova-vita-male','Nova Vita male check-up')+F('nova-vita-woman','Nova Vita check-up at Biruni')+F('executive-checkup-man','Executive check-up at Biruni, men')+F('executive-checkup-woman','Executive check-up at Biruni, women')+'</div></div></section>',ck)
 # 7) Endoscopic disc surgery cost page (en)
 put('en/cost-of-treatment/endoscopic-disc-surgery/index.html','endo','<div class="wrap hm"><h2>A minimally invasive approach to lumbar disc herniation</h2><p>Endoscopic spine surgery means less pain, a smaller scar and faster recovery. Send your MRI to the Biruni team for a free assessment.</p><div class="hm-grid hm-one">'+F('endoscopic-lumbar-en','Endoscopic spine surgery for lumbar disc herniation')+'</div><p class="hm-cta"><a class="btn" data-wa href="'+wa('Send your MRI for a free assessment : endoscopic disc surgery')+'">Send your MRI for a free assessment</a></p></div>','<section class="faq"')
-# dates on medical pages that carry the attribution date
+# dates on medical pages that carry the last-updated date
 for p in sorted(changed):
     l=p.split('/')[0]; s=open(p,encoding='utf-8').read()
     s2=re.sub(r'<time datetime="2026-1[01]-\d\d">[^<]*</time>',f'<time datetime="2026-12-01">{DATE[l]}</time>',s,count=1)
