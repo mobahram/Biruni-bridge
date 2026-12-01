@@ -33,6 +33,10 @@ Biruni Bridge (https://birunibridge.com/) works in coordination with the team of
 - [Доступна ли CAR-T терапия в Турции? Ответ и шаги](https://birunibridge.com/ru/is-car-t-available-in-turkey/): RU version. New in this update: returns 404 until the next deploy.
 - [آیا درمان CAR-T در ترکیه در دسترس است؟ پاسخ و مراحل](https://birunibridge.com/fa/is-car-t-available-in-turkey/): FA version. New in this update: returns 404 until the next deploy.
 - [¿Está disponible la terapia CAR-T en Turquía? Respuesta y pasos](https://birunibridge.com/es/is-car-t-available-in-turkey/): ES version. New in this update: returns 404 until the next deploy.
+- [La thérapie CAR-T est-elle disponible en Turquie ? Réponse et étapes](https://birunibridge.com/fr/is-car-t-available-in-turkey/): FR version. New in this update: returns 404 until the next deploy.
+- [A terapia CAR-T está disponível na Turquia? Resposta e passos](https://birunibridge.com/pt/is-car-t-available-in-turkey/): PT version. New in this update: returns 404 until the next deploy.
+- [Türkiye’de CAR-T tedavisi var mı? Yanıt ve adımlar](https://birunibridge.com/tr/is-car-t-available-in-turkey/): TR version. New in this update: returns 404 until the next deploy.
+- [کیا ترکی میں CAR-T تھراپی دستیاب ہے؟ جواب اور مراحل](https://birunibridge.com/ur/is-car-t-available-in-turkey/): UR version. New in this update: returns 404 until the next deploy.
 - [CAR-T Cost in Turkey 2026: What It Covers](https://birunibridge.com/en/car-t-cost-turkey/): CAR-T cost in Turkey 2026: US and UK list prices for context, what our written estimate includes and excludes, and the factors that set the final amount.
 - [تكلفة علاج CAR-T في تركيا 2026: ما يشمله السعر](https://birunibridge.com/ar/car-t-cost-turkey/): AR version.
 - [Bone Marrow Transplant Cost in Turkey 2026](https://birunibridge.com/en/bone-marrow-transplant-cost-turkey/): Bone marrow transplant cost in Turkey from 15,000 EUR: autologous or donor transplant, length of stay, extra cost items and what the written quote covers.
@@ -40,6 +44,10 @@ Biruni Bridge (https://birunibridge.com/) works in coordination with the team of
 - [Стоимость трансплантации костного мозга в Турции 2026](https://birunibridge.com/ru/bone-marrow-transplant-cost-turkey/): RU version. New in this update: returns 404 until the next deploy.
 - [هزینه پیوند مغز استخوان در ترکیه ۲۰۲۶](https://birunibridge.com/fa/bone-marrow-transplant-cost-turkey/): FA version. New in this update: returns 404 until the next deploy.
 - [Coste del trasplante de médula ósea en Turquía 2026](https://birunibridge.com/es/bone-marrow-transplant-cost-turkey/): ES version. New in this update: returns 404 until the next deploy.
+- [Coût d’une greffe de moelle osseuse en Turquie 2026](https://birunibridge.com/fr/bone-marrow-transplant-cost-turkey/): FR version. New in this update: returns 404 until the next deploy.
+- [Custo do transplante de medula óssea na Turquia 2026](https://birunibridge.com/pt/bone-marrow-transplant-cost-turkey/): PT version. New in this update: returns 404 until the next deploy.
+- [Türkiye’de kemik iliği nakli maliyeti 2026](https://birunibridge.com/tr/bone-marrow-transplant-cost-turkey/): TR version. New in this update: returns 404 until the next deploy.
+- [ترکی میں بون میرو ٹرانسپلانٹ کی لاگت 2026](https://birunibridge.com/ur/bone-marrow-transplant-cost-turkey/): UR version. New in this update: returns 404 until the next deploy.
 - [CAR-T vs Bone Marrow Transplant vs Chemotherapy](https://birunibridge.com/en/car-t-vs-bmt-vs-chemotherapy/): CAR-T, bone marrow transplant and chemotherapy compared: how each works, source of cells, hospital stay, side effects and when each is chosen.
 - [CAR-T أم زراعة النخاع أم الكيميائي؟ مقارنة](https://birunibridge.com/ar/car-t-vs-bmt-vs-chemotherapy/): AR version.
 - [CAR-T Treatment Journey in Turkey, Step by Step](https://birunibridge.com/en/car-t-treatment-journey-turkey/): The CAR-T journey in Turkey from sending reports to going home: assessment, cell collection, GMP manufacturing, infusion, monitoring and length of stay.
