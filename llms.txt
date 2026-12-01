@@ -129,7 +129,7 @@ Biruni Bridge (https://birunibridge.com/) works in coordination with the team of
 - [Портфолио лечения больницы Biruni](https://birunibridge.com/ru/treatment-portfolio/): RU version.
 - [فهرست درمان‌ها و خدمات بیمارستان Biruni](https://birunibridge.com/fa/treatment-portfolio/): FA version.
 - [Portafolio de tratamientos del Hospital Biruni](https://birunibridge.com/es/treatment-portfolio/): ES version.
-- [بیرونی ہسپتال کے علاج کی فہرست](https://birunibridge.com/ur/treatment-portfolio/): UR version.
+- [Biruni ہسپتال کے علاج کی فہرست](https://birunibridge.com/ur/treatment-portfolio/): UR version.
 - [Portfolio PDF](https://birunibridge.com/files/biruni-hospital-treatment-service-portfolio.pdf): 4-page PDF version (English).
 
 ## Decision guides: CAR-T, bone marrow transplant, second opinion
