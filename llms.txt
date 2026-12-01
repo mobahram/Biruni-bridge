@@ -94,6 +94,12 @@ Biruni Bridge (https://birunibridge.com/) works in coordination with the team of
 - [Pediatric Bone Marrow Transplant in Turkey](https://birunibridge.com/en/pediatric-bone-marrow-transplant-turkey/): Pediatric bone marrow transplant in Turkey: conditions treated, parents and siblings as donors, stages, length of stay and what to send for your child.
 - [زراعة نخاع العظم للأطفال في تركيا: دليل الأسرة](https://birunibridge.com/ar/pediatric-bone-marrow-transplant-turkey/): AR version.
 - [Трансплантация костного мозга детям в Турции](https://birunibridge.com/ru/pediatric-bone-marrow-transplant-turkey/): RU version.
+- [Trasplante de médula ósea pediátrico en Turquía](https://birunibridge.com/es/pediatric-bone-marrow-transplant-turkey/): ES version. New in this update: returns 404 until the next deploy.
+- [پیوند مغز استخوان کودکان در ترکیه](https://birunibridge.com/fa/pediatric-bone-marrow-transplant-turkey/): FA version. New in this update: returns 404 until the next deploy.
+- [Greffe de moelle osseuse pédiatrique en Turquie](https://birunibridge.com/fr/pediatric-bone-marrow-transplant-turkey/): FR version. New in this update: returns 404 until the next deploy.
+- [Transplante de medula óssea pediátrico na Turquia](https://birunibridge.com/pt/pediatric-bone-marrow-transplant-turkey/): PT version. New in this update: returns 404 until the next deploy.
+- [Türkiye’de çocuklarda kemik iliği nakli](https://birunibridge.com/tr/pediatric-bone-marrow-transplant-turkey/): TR version. New in this update: returns 404 until the next deploy.
+- [ترکی میں بچوں کا بون میرو ٹرانسپلانٹ](https://birunibridge.com/ur/pediatric-bone-marrow-transplant-turkey/): UR version. New in this update: returns 404 until the next deploy.
 - [Medical Second Opinion from Istanbul: A Guide](https://birunibridge.com/en/second-opinion-turkey/): How to request a medical second opinion from Istanbul for cancer and blood disorders: when to ask, which documents and images to send, what you receive.
 - [الرأي الطبي الثاني من إسطنبول: دليل خطوة بخطوة](https://birunibridge.com/ar/second-opinion-turkey/): AR version.
 - [Segunda opinión médica desde Estambul: una guía](https://birunibridge.com/es/second-opinion-turkey/): ES version. New in this update: returns 404 until the next deploy.
