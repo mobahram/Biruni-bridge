@@ -57,6 +57,13 @@ Biruni Bridge (https://birunibridge.com/) works in coordination with the team of
 - [ترکی میں بون میرو ٹرانسپلانٹ کی لاگت 2026](https://birunibridge.com/ur/bone-marrow-transplant-cost-turkey/): UR version. New in this update: returns 404 until the next deploy.
 - [CAR-T vs Bone Marrow Transplant vs Chemotherapy](https://birunibridge.com/en/car-t-vs-bmt-vs-chemotherapy/): CAR-T, bone marrow transplant and chemotherapy compared: how each works, source of cells, hospital stay, side effects and when each is chosen.
 - [CAR-T أم زراعة النخاع أم الكيميائي؟ مقارنة](https://birunibridge.com/ar/car-t-vs-bmt-vs-chemotherapy/): AR version.
+- [CAR-T, trasplante de médula ósea y quimioterapia comparados](https://birunibridge.com/es/car-t-vs-bmt-vs-chemotherapy/): ES version. New in this update: returns 404 until the next deploy.
+- [مقایسه CAR-T، پیوند مغز استخوان و شیمی‌درمانی](https://birunibridge.com/fa/car-t-vs-bmt-vs-chemotherapy/): FA version. New in this update: returns 404 until the next deploy.
+- [CAR-T, трансплантация костного мозга и химиотерапия](https://birunibridge.com/ru/car-t-vs-bmt-vs-chemotherapy/): RU version. New in this update: returns 404 until the next deploy.
+- [CAR-T, greffe de moelle osseuse et chimiothérapie comparées](https://birunibridge.com/fr/car-t-vs-bmt-vs-chemotherapy/): FR version. New in this update: returns 404 until the next deploy.
+- [CAR-T, transplante de medula óssea e quimioterapia comparados](https://birunibridge.com/pt/car-t-vs-bmt-vs-chemotherapy/): PT version. New in this update: returns 404 until the next deploy.
+- [CAR-T, kemik iliği nakli ve kemoterapi karşılaştırması](https://birunibridge.com/tr/car-t-vs-bmt-vs-chemotherapy/): TR version. New in this update: returns 404 until the next deploy.
+- [CAR-T، بون میرو ٹرانسپلانٹ اور کیموتھراپی کا موازنہ](https://birunibridge.com/ur/car-t-vs-bmt-vs-chemotherapy/): UR version. New in this update: returns 404 until the next deploy.
 - [CAR-T Treatment Journey in Turkey, Step by Step](https://birunibridge.com/en/car-t-treatment-journey-turkey/): The CAR-T journey in Turkey from sending reports to going home: assessment, cell collection, GMP manufacturing, infusion, monitoring and length of stay.
 - [رحلة علاج CAR-T في تركيا خطوة بخطوة](https://birunibridge.com/ar/car-t-treatment-journey-turkey/): AR version.
 - [El recorrido del tratamiento CAR-T en Turquía, paso a paso](https://birunibridge.com/es/car-t-treatment-journey-turkey/): ES version. New in this update: returns 404 until the next deploy.
