@@ -61,6 +61,13 @@ Biruni Bridge (https://birunibridge.com/) works in coordination with the team of
 - [رحلة علاج CAR-T في تركيا خطوة بخطوة](https://birunibridge.com/ar/car-t-treatment-journey-turkey/): AR version.
 - [CAR-T Side Effects: CRS and ICANS Explained](https://birunibridge.com/en/car-t-side-effects-crs-icans/): Cytokine release syndrome (CRS) and ICANS after CAR-T: when they appear, how they are graded and treated, and what a companion watches for after discharge.
 - [الآثار الجانبية لعلاج CAR-T: CRS وICANS](https://birunibridge.com/ar/car-t-side-effects-crs-icans/): AR version.
+- [Efectos secundarios del CAR-T: CRS e ICANS explicados](https://birunibridge.com/es/car-t-side-effects-crs-icans/): ES version. New in this update: returns 404 until the next deploy.
+- [عوارض جانبی CAR-T: توضیح CRS و ICANS](https://birunibridge.com/fa/car-t-side-effects-crs-icans/): FA version. New in this update: returns 404 until the next deploy.
+- [Побочные эффекты CAR-T: CRS и ICANS](https://birunibridge.com/ru/car-t-side-effects-crs-icans/): RU version. New in this update: returns 404 until the next deploy.
+- [Effets secondaires du CAR-T : CRS et ICANS expliqués](https://birunibridge.com/fr/car-t-side-effects-crs-icans/): FR version. New in this update: returns 404 until the next deploy.
+- [Efeitos colaterais da CAR-T: CRS e ICANS explicados](https://birunibridge.com/pt/car-t-side-effects-crs-icans/): PT version. New in this update: returns 404 until the next deploy.
+- [CAR-T yan etkileri: CRS ve ICANS açıklaması](https://birunibridge.com/tr/car-t-side-effects-crs-icans/): TR version. New in this update: returns 404 until the next deploy.
+- [CAR-T کے ضمنی اثرات: CRS اور ICANS کی وضاحت](https://birunibridge.com/ur/car-t-side-effects-crs-icans/): UR version. New in this update: returns 404 until the next deploy.
 - [HLA Matching for Bone Marrow Transplant Donors](https://birunibridge.com/en/hla-matching-bone-marrow-donor/): HLA typing for bone marrow transplant: full and half matches, the chance a sibling matches, registry donors, and what to send from home before you travel.
 - [فحص HLA لزراعة النخاع واختيار المتبرع](https://birunibridge.com/ar/hla-matching-bone-marrow-donor/): AR version.
 - [Tipaje HLA para donantes de trasplante de médula ósea](https://birunibridge.com/es/hla-matching-bone-marrow-donor/): ES version. New in this update: returns 404 until the next deploy.
