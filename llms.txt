@@ -64,6 +64,60 @@ Biruni Bridge (https://birunibridge.com/) works in coordination with the team of
 - [Preço da cirurgia cardíaca robótica na Turquia](https://birunibridge.com/pt/cost-of-treatment/robotic-cardiac-surgery/): PT version. New in this update: returns 404 until the next deploy.
 - [Türkiye’de robotik kalp cerrahisi fiyatı](https://birunibridge.com/tr/cost-of-treatment/robotic-cardiac-surgery/): TR version. New in this update: returns 404 until the next deploy.
 - [ترکی میں روبوٹک دل کی سرجری کی قیمت](https://birunibridge.com/ur/cost-of-treatment/robotic-cardiac-surgery/): UR version. New in this update: returns 404 until the next deploy.
+- [Robotic hip replacement price](https://birunibridge.com/en/cost-of-treatment/hip-replacement/): Robotic hip replacement starting from EUR 8,000, shown beside published UK package and US insurance figures.
+- [سعر تغيير مفصل الورك الروبوتي في تركيا](https://birunibridge.com/ar/cost-of-treatment/hip-replacement/): AR version.
+- [Precio de la prótesis de cadera robótica](https://birunibridge.com/es/cost-of-treatment/hip-replacement/): ES version. New in this update: returns 404 until the next deploy.
+- [قیمت تعویض رباتیک مفصل ران](https://birunibridge.com/fa/cost-of-treatment/hip-replacement/): FA version. New in this update: returns 404 until the next deploy.
+- [Цена роботизированной замены тазобедренного сустава](https://birunibridge.com/ru/cost-of-treatment/hip-replacement/): RU version. New in this update: returns 404 until the next deploy.
+- [Prix de la prothèse de hanche robotique](https://birunibridge.com/fr/cost-of-treatment/hip-replacement/): FR version. New in this update: returns 404 until the next deploy.
+- [Preço da prótese de quadril robótica](https://birunibridge.com/pt/cost-of-treatment/hip-replacement/): PT version. New in this update: returns 404 until the next deploy.
+- [Robotik kalça protezi fiyatı](https://birunibridge.com/tr/cost-of-treatment/hip-replacement/): TR version. New in this update: returns 404 until the next deploy.
+- [روبوٹک ہپ ریپلیسمنٹ کی قیمت](https://birunibridge.com/ur/cost-of-treatment/hip-replacement/): UR version. New in this update: returns 404 until the next deploy.
+- [Knee replacement price in Turkey](https://birunibridge.com/en/cost-of-treatment/knee-replacement/): Knee replacement starting from EUR 6,000 and robotic knee surgery from EUR 10,000, shown beside published UK and US figures.
+- [سعر تغيير مفصل الركبة في تركيا](https://birunibridge.com/ar/cost-of-treatment/knee-replacement/): AR version.
+- [Precio de la prótesis de rodilla en Turquía](https://birunibridge.com/es/cost-of-treatment/knee-replacement/): ES version. New in this update: returns 404 until the next deploy.
+- [قیمت تعویض مفصل زانو در ترکیه](https://birunibridge.com/fa/cost-of-treatment/knee-replacement/): FA version. New in this update: returns 404 until the next deploy.
+- [Цена замены коленного сустава в Турции](https://birunibridge.com/ru/cost-of-treatment/knee-replacement/): RU version. New in this update: returns 404 until the next deploy.
+- [Prix de la prothèse de genou en Turquie](https://birunibridge.com/fr/cost-of-treatment/knee-replacement/): FR version. New in this update: returns 404 until the next deploy.
+- [Preço da prótese de joelho na Turquia](https://birunibridge.com/pt/cost-of-treatment/knee-replacement/): PT version. New in this update: returns 404 until the next deploy.
+- [Türkiye’de diz protezi fiyatı](https://birunibridge.com/tr/cost-of-treatment/knee-replacement/): TR version. New in this update: returns 404 until the next deploy.
+- [ترکی میں گھٹنے کی تبدیلی کی قیمت](https://birunibridge.com/ur/cost-of-treatment/knee-replacement/): UR version. New in this update: returns 404 until the next deploy.
+- [Robotic prostate surgery price](https://birunibridge.com/en/cost-of-treatment/robotic-prostate-surgery/): Robotic prostate surgery starting from EUR 12,500, shown beside published UK self pay guide prices. Hospital names appear in the source, not in the table.
+- [سعر جراحة البروستاتا الروبوتية في تركيا](https://birunibridge.com/ar/cost-of-treatment/robotic-prostate-surgery/): AR version.
+- [Precio de la cirugía prostática robótica](https://birunibridge.com/es/cost-of-treatment/robotic-prostate-surgery/): ES version. New in this update: returns 404 until the next deploy.
+- [قیمت جراحی رباتیک پروستات](https://birunibridge.com/fa/cost-of-treatment/robotic-prostate-surgery/): FA version. New in this update: returns 404 until the next deploy.
+- [Цена роботизированной операции на простате](https://birunibridge.com/ru/cost-of-treatment/robotic-prostate-surgery/): RU version. New in this update: returns 404 until the next deploy.
+- [Prix de la chirurgie prostatique robotique](https://birunibridge.com/fr/cost-of-treatment/robotic-prostate-surgery/): FR version. New in this update: returns 404 until the next deploy.
+- [Preço da cirurgia prostática robótica](https://birunibridge.com/pt/cost-of-treatment/robotic-prostate-surgery/): PT version. New in this update: returns 404 until the next deploy.
+- [Robotik prostat cerrahisi fiyatı](https://birunibridge.com/tr/cost-of-treatment/robotic-prostate-surgery/): TR version. New in this update: returns 404 until the next deploy.
+- [روبوٹک پروسٹیٹ سرجری کی قیمت](https://birunibridge.com/ur/cost-of-treatment/robotic-prostate-surgery/): UR version. New in this update: returns 404 until the next deploy.
+- [Health check up prices in Turkey](https://birunibridge.com/en/cost-of-treatment/check-up/): Health check up packages from USD 450 (Classic) to USD 1,750 (Executive), shown beside published Bupa UK assessment prices.
+- [أسعار الفحص الطبي الشامل في تركيا](https://birunibridge.com/ar/cost-of-treatment/check-up/): AR version.
+- [Precios de revisión médica en Turquía](https://birunibridge.com/es/cost-of-treatment/check-up/): ES version. New in this update: returns 404 until the next deploy.
+- [قیمت‌های چک‌آپ در ترکیه](https://birunibridge.com/fa/cost-of-treatment/check-up/): FA version. New in this update: returns 404 until the next deploy.
+- [Цены на обследование в Турции](https://birunibridge.com/ru/cost-of-treatment/check-up/): RU version. New in this update: returns 404 until the next deploy.
+- [Prix des bilans de santé en Turquie](https://birunibridge.com/fr/cost-of-treatment/check-up/): FR version. New in this update: returns 404 until the next deploy.
+- [Preços de check-up na Turquia](https://birunibridge.com/pt/cost-of-treatment/check-up/): PT version. New in this update: returns 404 until the next deploy.
+- [Türkiye’de check-up fiyatları](https://birunibridge.com/tr/cost-of-treatment/check-up/): TR version. New in this update: returns 404 until the next deploy.
+- [ترکی میں چیک اپ کی قیمتیں](https://birunibridge.com/ur/cost-of-treatment/check-up/): UR version. New in this update: returns 404 until the next deploy.
+- [IVF price in Turkey compared](https://birunibridge.com/en/cost-of-treatment/ivf/): IVF starting from EUR 1,500, shown beside published UK and US cycle figures.
+- [سعر أطفال الأنابيب في تركيا](https://birunibridge.com/ar/cost-of-treatment/ivf/): AR version.
+- [Precio de la FIV en Turquía, comparado](https://birunibridge.com/es/cost-of-treatment/ivf/): ES version. New in this update: returns 404 until the next deploy.
+- [قیمت IVF در ترکیه، مقایسه‌شده](https://birunibridge.com/fa/cost-of-treatment/ivf/): FA version. New in this update: returns 404 until the next deploy.
+- [Цена ЭКО в Турции в сравнении](https://birunibridge.com/ru/cost-of-treatment/ivf/): RU version. New in this update: returns 404 until the next deploy.
+- [Prix de la FIV en Turquie, comparé](https://birunibridge.com/fr/cost-of-treatment/ivf/): FR version. New in this update: returns 404 until the next deploy.
+- [Preço de FIV na Turquia, comparado](https://birunibridge.com/pt/cost-of-treatment/ivf/): PT version. New in this update: returns 404 until the next deploy.
+- [Türkiye’de tüp bebek fiyatı, karşılaştırmalı](https://birunibridge.com/tr/cost-of-treatment/ivf/): TR version. New in this update: returns 404 until the next deploy.
+- [ترکی میں IVF کی قیمت، موازنہ](https://birunibridge.com/ur/cost-of-treatment/ivf/): UR version. New in this update: returns 404 until the next deploy.
+- [Lu 177 PSMA treatment price in Turkey](https://birunibridge.com/en/cost-of-treatment/lu-177-psma/): Lu 177 PSMA treatment starting from EUR 4,250, shown beside published UK and US drug list prices with different scopes.
+- [سعر علاج Lu 177 PSMA في تركيا](https://birunibridge.com/ar/cost-of-treatment/lu-177-psma/): AR version.
+- [Precio del tratamiento con Lu 177 PSMA en Turquía](https://birunibridge.com/es/cost-of-treatment/lu-177-psma/): ES version. New in this update: returns 404 until the next deploy.
+- [قیمت درمان Lu 177 PSMA در ترکیه](https://birunibridge.com/fa/cost-of-treatment/lu-177-psma/): FA version. New in this update: returns 404 until the next deploy.
+- [Цена лечения Lu 177 PSMA в Турции](https://birunibridge.com/ru/cost-of-treatment/lu-177-psma/): RU version. New in this update: returns 404 until the next deploy.
+- [Prix du traitement Lu 177 PSMA en Turquie](https://birunibridge.com/fr/cost-of-treatment/lu-177-psma/): FR version. New in this update: returns 404 until the next deploy.
+- [Preço do tratamento com Lu 177 PSMA na Turquia](https://birunibridge.com/pt/cost-of-treatment/lu-177-psma/): PT version. New in this update: returns 404 until the next deploy.
+- [Türkiye’de Lu 177 PSMA tedavi fiyatı](https://birunibridge.com/tr/cost-of-treatment/lu-177-psma/): TR version. New in this update: returns 404 until the next deploy.
+- [ترکی میں Lu 177 PSMA علاج کی قیمت](https://birunibridge.com/ur/cost-of-treatment/lu-177-psma/): UR version. New in this update: returns 404 until the next deploy.
 - [Patient journey](https://birunibridge.com/en/patient-journey/): From sending reports to follow up at home: review, plan, visa, travel, treatment and return.
 - [رحلة المريض](https://birunibridge.com/ar/patient-journey/): AR version.
 
