@@ -305,10 +305,10 @@ def cta(lang: str, wa: str) -> str:
     )
 
 def attr(lang: str) -> str:
-    # Phase 2: visible "last updated" date next to the attribution (matches dateModified in the page schema)
+    # Phase 2: visible "last updated" date (matches dateModified in the page schema)
     if lang == "ar":
-        return f'<p class="pc-attr">أعدّته بيروني بريدج بالتنسيق مع فريق مستشفى بيروني. آخر تحديث: <time datetime="{MODIFIED}">{MODIFIED_AR}</time>.</p>'
-    return f'<p class="pc-attr">Prepared by Biruni Bridge in coordination with the Biruni Hospital team. Last updated <time datetime="{MODIFIED}">{MODIFIED_EN}</time>.</p>'
+        return f'<p class="pc-attr">آخر تحديث: <time datetime="{MODIFIED}">{MODIFIED_AR}</time>.</p>'
+    return f'<p class="pc-attr">Last updated <time datetime="{MODIFIED}">{MODIFIED_EN}</time>.</p>'
 
 def page_schema(lang: str, path: str, name: str, desc: str, faq: dict, crumbs: list) -> dict:
     """FAQPage (when there are questions) + MedicalWebPage with dateModified + BreadcrumbList."""

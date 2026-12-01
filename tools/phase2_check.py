@@ -54,12 +54,12 @@ for p in pages:
         for need in ('"FAQPage"', '"BreadcrumbList"', 'hreflang="x-default"', '"dateModified"'):
             if need not in s: bad(p, f'missing {need}')
 
-# every medical page: attribution + visible date + dateModified
+# every medical page: visible last updated date + dateModified
 for lang, slug, p in T.medical_pages():
     s = T.rd(p); main = s[s.find('<main'):s.find('</main>')]
-    if not re.search('(?:' + T.ATTR_KEY[lang] + r')[^<]{0,260}<time ', main): bad(p, 'attribution with last updated date missing')
+    if not re.search('(?:' + T.DATE_KEY[lang] + r')[^<]{0,260}<time ', main): bad(p, 'last updated date missing')
     if '"dateModified"' not in s: bad(p, 'dateModified missing')
-    if main.count('p2-attr') > 1: bad(p, 'duplicate attribution')
+    if main.count('p2-attr') > 1: bad(p, 'duplicate last-updated line')
 
 # links: internal hrefs, doctor anchors, hreflang targets
 ids_cache = {}

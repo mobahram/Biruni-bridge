@@ -9,7 +9,7 @@ IMG='/assets/img/hospital-slides/'
 def wa(text): return 'https://wa.me/905368425597?text='+urllib.parse.quote(text+' (Biruni Bridge)')
 def btn(l,text,topic=''): return f'<p class="hm-cta"><a class="btn" data-wa href="{wa(text+(" : "+topic if topic else ""))}">{E(text)}</a></p>'
 def fig(src,alt,w,h,cls=''): return f'<figure class="hm-fig{cls}"><img src="{IMG}{src}" alt="{E(alt)}" width="{w}" height="{h}" loading="lazy" decoding="async"></figure>'
-SIZES={'dbs-less-med':(720,1044),'dbs-procedure-stay':(720,1021),'dbs-movement-disorders':(720,1048),'nova-vita-male':(720,1024),'nova-vita-woman':(720,955),'executive-checkup-woman':(720,955),'executive-checkup-man':(720,955),'bmt-rebuilding-blood':(720,1044),'oncology-therapies-en':(720,1069),'oncology-medical-ar':(720,1024),'oncology-tumor-guided-fr':(720,1062),'oncology-journey-ru':(720,1002),'endoscopic-lumbar-en':(720,1047),'oncology-medical-en':(720,1024),'oncology-medical-fr-wide':(1200,1242)}
+SIZES={'dbs-less-med':(900,1305),'dbs-procedure-stay':(900,1276),'dbs-movement-disorders':(900,1310),'nova-vita-male':(900,1280),'nova-vita-woman':(900,1194),'executive-checkup-woman':(900,1194),'executive-checkup-man':(900,1194),'bmt-rebuilding-blood':(900,1305),'oncology-therapies-en':(900,1336),'oncology-medical-ar':(900,1280),'oncology-tumor-guided-fr':(900,1328),'oncology-journey-ru':(900,1252),'endoscopic-lumbar-en':(900,1309),'oncology-medical-en':(900,1280),'oncology-medical-fr-wide':(1200,1242)}
 def F(k,alt,cls=''): w,h=SIZES[k]; return fig(k+'.webp',alt,w,h,cls)
 changed=set()
 def put(path,key,block,anchor,before=True):
@@ -92,7 +92,7 @@ def ck(s):
 put('en/check-up/index.html','ck','<section class="s"><div class="wrap"><h2>Nova Vita and Executive programs at Biruni</h2><p class="lead">Both programs are run by expert doctors at a university hospital, with full support for international patients. Nova Vita is a comprehensive, noninvasive screening of metabolism, vitamins, hormones, heart and cancer markers in one to two comfortable days.</p><div class="hm-grid hm-four">'+F('nova-vita-male','Nova Vita male check-up')+F('nova-vita-woman','Nova Vita check-up at Biruni')+F('executive-checkup-man','Executive check-up at Biruni, men')+F('executive-checkup-woman','Executive check-up at Biruni, women')+'</div></div></section>',ck)
 # 7) Endoscopic disc surgery cost page (en)
 put('en/cost-of-treatment/endoscopic-disc-surgery/index.html','endo','<div class="wrap hm"><h2>A minimally invasive approach to lumbar disc herniation</h2><p>Endoscopic spine surgery means less pain, a smaller scar and faster recovery. Send your MRI to the Biruni team for a free assessment.</p><div class="hm-grid hm-one">'+F('endoscopic-lumbar-en','Endoscopic spine surgery for lumbar disc herniation')+'</div><p class="hm-cta"><a class="btn" data-wa href="'+wa('Send your MRI for a free assessment : endoscopic disc surgery')+'">Send your MRI for a free assessment</a></p></div>','<section class="faq"')
-# dates on medical pages that carry the attribution date
+# dates on medical pages that carry the last-updated date
 for p in sorted(changed):
     l=p.split('/')[0]; s=open(p,encoding='utf-8').read()
     s2=re.sub(r'<time datetime="2026-1[01]-\d\d">[^<]*</time>',f'<time datetime="2026-12-01">{DATE[l]}</time>',s,count=1)
