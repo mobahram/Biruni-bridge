@@ -1,6 +1,19 @@
 # Biruni Bridge
 
-Biruni Bridge (https://birunibridge.com/) coordinates international patient care with partner hospitals in Istanbul. Biruni University Hospital is a primary partner.
+Biruni Bridge (https://birunibridge.com/) works in coordination with the team of Biruni University Hospital in Istanbul. We route international patients to the relevant specialty and treating physician at Biruni University Hospital, and the initial review of a medical file is free.
+
+## Main pages
+
+- [Biruni Bridge home](https://birunibridge.com/en/): International patient coordination in Istanbul with the Biruni University Hospital team. Also in ar, ru, fr, fa, ur, es, tr and pt.
+- [بيروني بريدج: الصفحة الرئيسية](https://birunibridge.com/ar/): AR version.
+- [FAQ for international patients](https://birunibridge.com/en/faq/): Questions on reports, the proposed plan, cost and insurance, visa, travel and stay, bone marrow transplant, CAR-T and privacy. Also in ar, ru, fr, fa, ur, es, tr and pt.
+- [الأسئلة الشائعة](https://birunibridge.com/ar/faq/): AR version.
+- [International insurance and direct billing](https://birunibridge.com/en/international-insurance/): Direct billing where an agreement exists, prior approval then reimbursement, or paying yourself with a written estimate before travel.
+- [التأمين الدولي والدفع المباشر](https://birunibridge.com/ar/international-insurance/): AR version.
+- [Treatment prices in Istanbul](https://birunibridge.com/en/cost-of-treatment/): Starting prices per treatment, shown beside published UK and US figures where a source can be cited; the final price comes in a written quote.
+- [أسعار العلاج في إسطنبول](https://birunibridge.com/ar/cost-of-treatment/): AR version.
+- [Patient journey](https://birunibridge.com/en/patient-journey/): From sending reports to follow up at home: review, plan, visa, travel, treatment and return.
+- [رحلة المريض](https://birunibridge.com/ar/patient-journey/): AR version.
 
 ## Pages
 
