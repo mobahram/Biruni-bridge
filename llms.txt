@@ -12,6 +12,13 @@ Biruni Bridge (https://birunibridge.com/) works in coordination with the team of
 - [التأمين الدولي والدفع المباشر](https://birunibridge.com/ar/international-insurance/): AR version.
 - [Treatment prices in Istanbul](https://birunibridge.com/en/cost-of-treatment/): Starting prices per treatment, shown beside published UK and US figures where a source can be cited; the final price comes in a written quote.
 - [أسعار العلاج في إسطنبول](https://birunibridge.com/ar/cost-of-treatment/): AR version.
+- [Precios de tratamientos en Estambul, comparados](https://birunibridge.com/es/cost-of-treatment/): ES version. New in this update: returns 404 until the next deploy.
+- [مقایسه قیمت درمان‌ها در استانبول](https://birunibridge.com/fa/cost-of-treatment/): FA version. New in this update: returns 404 until the next deploy.
+- [Цены на лечение в Стамбуле в сравнении](https://birunibridge.com/ru/cost-of-treatment/): RU version. New in this update: returns 404 until the next deploy.
+- [Prix des traitements à Istanbul, comparés](https://birunibridge.com/fr/cost-of-treatment/): FR version. New in this update: returns 404 until the next deploy.
+- [Preços de tratamentos em Istambul, comparados](https://birunibridge.com/pt/cost-of-treatment/): PT version. New in this update: returns 404 until the next deploy.
+- [İstanbul’da tedavi fiyatlarının karşılaştırması](https://birunibridge.com/tr/cost-of-treatment/): TR version. New in this update: returns 404 until the next deploy.
+- [استنبول میں علاج کی قیمتوں کا موازنہ](https://birunibridge.com/ur/cost-of-treatment/): UR version. New in this update: returns 404 until the next deploy.
 - [Patient journey](https://birunibridge.com/en/patient-journey/): From sending reports to follow up at home: review, plan, visa, travel, treatment and return.
 - [رحلة المريض](https://birunibridge.com/ar/patient-journey/): AR version.
 
