@@ -138,17 +138,17 @@ Biruni Bridge (https://birunibridge.com/) works in coordination with the team of
 - [هل علاج CAR-T متوفر في تركيا؟ الإجابة والخطوات](https://birunibridge.com/ar/is-car-t-available-in-turkey/): AR version.
 - [Доступна ли CAR-T терапия в Турции? Ответ и шаги](https://birunibridge.com/ru/is-car-t-available-in-turkey/): RU version.
 - [آیا درمان CAR-T در ترکیه در دسترس است؟ پاسخ و مراحل](https://birunibridge.com/fa/is-car-t-available-in-turkey/): FA version.
-- [¿Está disponible la terapia CAR-T en Turquía? Respuesta y pasos](https://birunibridge.com/es/is-car-t-available-in-turkey/): ES version.
-- [La thérapie CAR-T est-elle disponible en Turquie ? Réponse et étapes](https://birunibridge.com/fr/is-car-t-available-in-turkey/): FR version.
-- [A terapia CAR-T está disponível na Turquia? Resposta e passos](https://birunibridge.com/pt/is-car-t-available-in-turkey/): PT version.
+- [¿Está disponible la terapia CAR-T en Turquía? Respuesta](https://birunibridge.com/es/is-car-t-available-in-turkey/): ES version.
+- [La thérapie CAR-T est-elle disponible en Turquie ? Réponse](https://birunibridge.com/fr/is-car-t-available-in-turkey/): FR version.
+- [A terapia CAR-T está disponível na Turquia? Resposta](https://birunibridge.com/pt/is-car-t-available-in-turkey/): PT version.
 - [Türkiye’de CAR-T tedavisi var mı? Yanıt ve adımlar](https://birunibridge.com/tr/is-car-t-available-in-turkey/): TR version.
 - [کیا ترکی میں CAR-T تھراپی دستیاب ہے؟ جواب اور مراحل](https://birunibridge.com/ur/is-car-t-available-in-turkey/): UR version.
-- [CAR-T Cost in Turkey 2026: What It Covers](https://birunibridge.com/en/car-t-cost-turkey/): CAR-T cost in Turkey 2026: US and UK list prices for context, what our written estimate includes and excludes, and the factors that set the final amount.
-- [تكلفة علاج CAR-T في تركيا 2026: ما يشمله السعر](https://birunibridge.com/ar/car-t-cost-turkey/): AR version.
-- [Coste del CAR-T en Turquía 2026: qué incluye](https://birunibridge.com/es/car-t-cost-turkey/): ES version.
+- [CAR-T Cell Therapy Cost 2026: Turkey vs US/UK](https://birunibridge.com/en/car-t-cost-turkey/): CAR-T cost in Turkey 2026: US and UK list prices for context, what our written estimate includes and excludes, and the factors that set the final amount.
+- [تكلفة علاج CAR-T في تركيا 2026](https://birunibridge.com/ar/car-t-cost-turkey/): AR version.
+- [Terapia CAR-T precio 2026: coste en Turquía](https://birunibridge.com/es/car-t-cost-turkey/): ES version.
 - [هزینه CAR-T در ترکیه ۲۰۲۶: چه مواردی را شامل می‌شود](https://birunibridge.com/fa/car-t-cost-turkey/): FA version.
 - [Стоимость CAR-T в Турции 2026: что входит](https://birunibridge.com/ru/car-t-cost-turkey/): RU version.
-- [Coût de la CAR-T en Turquie 2026 : ce que le devis couvre](https://birunibridge.com/fr/car-t-cost-turkey/): FR version.
+- [CAR-T cell prix 2026 : coût en Turquie](https://birunibridge.com/fr/car-t-cost-turkey/): FR version.
 - [Custo da CAR-T na Turquia 2026: o que está incluído](https://birunibridge.com/pt/car-t-cost-turkey/): PT version.
 - [Türkiye’de CAR-T maliyeti 2026: neler kapsar](https://birunibridge.com/tr/car-t-cost-turkey/): TR version.
 - [ترکی میں CAR-T کی لاگت 2026: اس میں کیا شامل ہے](https://birunibridge.com/ur/car-t-cost-turkey/): UR version.
@@ -167,7 +167,7 @@ Biruni Bridge (https://birunibridge.com/) works in coordination with the team of
 - [مقایسه CAR-T، پیوند مغز استخوان و شیمی‌درمانی](https://birunibridge.com/fa/car-t-vs-bmt-vs-chemotherapy/): FA version.
 - [CAR-T, трансплантация костного мозга и химиотерапия](https://birunibridge.com/ru/car-t-vs-bmt-vs-chemotherapy/): RU version.
 - [CAR-T, greffe de moelle osseuse et chimiothérapie comparées](https://birunibridge.com/fr/car-t-vs-bmt-vs-chemotherapy/): FR version.
-- [CAR-T, transplante de medula óssea e quimioterapia comparados](https://birunibridge.com/pt/car-t-vs-bmt-vs-chemotherapy/): PT version.
+- [CAR-T, transplante de medula óssea e quimioterapia](https://birunibridge.com/pt/car-t-vs-bmt-vs-chemotherapy/): PT version.
 - [CAR-T, kemik iliği nakli ve kemoterapi karşılaştırması](https://birunibridge.com/tr/car-t-vs-bmt-vs-chemotherapy/): TR version.
 - [CAR-T، بون میرو ٹرانسپلانٹ اور کیموتھراپی کا موازنہ](https://birunibridge.com/ur/car-t-vs-bmt-vs-chemotherapy/): UR version.
 - [CAR-T Treatment Journey in Turkey, Step by Step](https://birunibridge.com/en/car-t-treatment-journey-turkey/): The CAR-T journey in Turkey from sending reports to going home: assessment, cell collection, GMP manufacturing, infusion, monitoring and length of stay.
@@ -228,8 +228,8 @@ Biruni Bridge (https://birunibridge.com/) works in coordination with the team of
 - [كيف نراجع الحالات الطبية: من التقرير إلى الخطة](https://birunibridge.com/ar/how-we-review-cases/): AR version.
 - [Cómo revisamos los casos médicos: del informe al plan](https://birunibridge.com/es/how-we-review-cases/): ES version.
 - [چگونه پرونده‌های پزشکی را بررسی می‌کنیم: از گزارش تا برنامه](https://birunibridge.com/fa/how-we-review-cases/): FA version.
-- [Как мы рассматриваем медицинские случаи: от заключения к плану](https://birunibridge.com/ru/how-we-review-cases/): RU version.
-- [Comment nous examinons les dossiers médicaux : du compte rendu au plan](https://birunibridge.com/fr/how-we-review-cases/): FR version.
+- [Как мы рассматриваем медицинские случаи](https://birunibridge.com/ru/how-we-review-cases/): RU version.
+- [Comment nous examinons les dossiers médicaux](https://birunibridge.com/fr/how-we-review-cases/): FR version.
 - [Como revisamos os casos médicos: do laudo ao plano](https://birunibridge.com/pt/how-we-review-cases/): PT version.
 - [Tıbbi olguları nasıl inceleriz: rapordan plana](https://birunibridge.com/tr/how-we-review-cases/): TR version.
 - [ہم طبی کیسز کا جائزہ کیسے لیتے ہیں: رپورٹ سے منصوبے تک](https://birunibridge.com/ur/how-we-review-cases/): UR version.
