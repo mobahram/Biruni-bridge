@@ -135,7 +135,7 @@ def build(lang, slug, p):
         cites.append({"@type": "CreativeWork", "name": plain(sline), **({"url": m.group(1)} if m else {})})
     ld_page = {"@context": "https://schema.org", "@type": "MedicalWebPage", "@id": url + '#webpage', "url": url, "name": plain(p['h1']),
                "description": p['meta'], "inLanguage": lang, "mainEntity": {"@id": url + '#faq'}, "breadcrumb": {"@id": url + '#breadcrumb'},
-               "publisher": {"@id": "https://birunibridge.com/#hospital"}, "medicalSpecialty": ["https://schema.org/Hematologic", "https://schema.org/Oncologic"],
+               "publisher": {"@id": "https://birunibridge.com/#hospital"}, "specialty": ["https://schema.org/Hematologic", "https://schema.org/Oncologic"],
                "dateModified": DATE, "datePublished": DATE, "citation": cites}
     ld = lambda d: '<script type="application/ld+json">' + json.dumps(d, ensure_ascii=False, separators=(',', ':')) + '</script>'
     head = (t['head_pre'] + f'<title>{esc(p["title"])}</title><meta name="description" content="{esc(p["meta"])}">\n\n'
