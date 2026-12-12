@@ -3,6 +3,7 @@
 Adds es-ES and es-419 alternates (same /es/ URL) right after every existing hreflang="es"
 alternate, in HTML <head> and in sitemap.xml. Idempotent. Run from the repo root."""
 import glob, re
+raise SystemExit("Retired 2026-12-12: es-ES and es-419 repeated the /es/ URL under three codes (Ahrefs: hreflang invalid, page referenced for more than one language). Keep a single hreflang=\"es\".")
 LINK = re.compile(r'(<link rel="alternate" hreflang="es" href="([^"]+)">)(?!\s*<link rel="alternate" hreflang="es-ES")')
 XLINK = re.compile(r'(<xhtml:link rel="alternate" hreflang="es" href="([^"]+)"/>)(?!<xhtml:link rel="alternate" hreflang="es-ES")')
 n = 0

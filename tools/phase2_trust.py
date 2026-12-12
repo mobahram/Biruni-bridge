@@ -96,7 +96,7 @@ def cart_en():
         cites.append({"@type": "CreativeWork", "name": plain(x), **({"url": m.group(1)} if m else {})})
     ld_page = {"@context": "https://schema.org", "@type": "MedicalWebPage", "@id": url + '#webpage', "url": url, "name": C.H1_PLAIN, "description": C.META,
                "inLanguage": "en", "about": {"@id": url + '#therapy'}, "mainEntity": {"@id": url + '#faq'}, "breadcrumb": {"@id": url + '#breadcrumb'},
-               "publisher": {"@id": "https://birunibridge.com/#hospital"}, "medicalSpecialty": ["https://schema.org/Hematologic"], "dateModified": C.DATE, "citation": cites}
+               "publisher": {"@id": "https://birunibridge.com/#hospital"}, "specialty": ["https://schema.org/Hematologic"], "dateModified": C.DATE, "citation": cites}
     ld_ther = {"@context": "https://schema.org", "@type": "MedicalTherapy", "@id": url + '#therapy', "name": "CAR-T cell therapy (RIMQARTO®)",
                "alternateName": ["RIMQARTO®", "Chimeric antigen receptor T cell therapy"], "description": C.THERAPY_DESC, "relevantSpecialty": "https://schema.org/Hematologic"}
     blocks = [m.group(0) for m in LD_RE.finditer(s)]
