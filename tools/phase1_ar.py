@@ -1,6 +1,6 @@
 # Arabic copy for Phase 1 decision pages (fusha). Voice: Biruni Bridge in coordination with the Biruni Hospital team.
 R = '<bdi dir="ltr">RIMQARTO®</bdi>'
-O = '<bdi dir="ltr">OVIST™</bdi>'
+O = '<bdi dir="ltr">OVIS™</bdi>'
 WA = '<a href="https://wa.me/905368425597" data-wa>+90 536 842 55 97</a>'
 EM = '<a href="mailto:info@birunibridge.com">info@birunibridge.com</a>'
 START = ('أرسل تقاريرك عبر واتساب (' + WA + ') أو البريد (' + EM + ') أو <a href="#form">النموذج</a>، '
