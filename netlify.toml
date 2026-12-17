@@ -121,6 +121,81 @@
 # Retired doctor directories → medical centers (all languages).
 
 
+# Removed medical-disclaimer pages (Mohamed, 16 Dec 2026): 301 to that language's home.
+# Placed after the Turkey geo rule (so TR visitors still get the block page) and before the language 404 rules.
+[[redirects]]
+  from = "/ar/legal/medical-disclaimer/"
+  to = "/ar/"
+  status = 301
+[[redirects]]
+  from = "/ar/legal/medical-disclaimer"
+  to = "/ar/"
+  status = 301
+[[redirects]]
+  from = "/en/legal/medical-disclaimer/"
+  to = "/en/"
+  status = 301
+[[redirects]]
+  from = "/en/legal/medical-disclaimer"
+  to = "/en/"
+  status = 301
+[[redirects]]
+  from = "/ru/legal/medical-disclaimer/"
+  to = "/ru/"
+  status = 301
+[[redirects]]
+  from = "/ru/legal/medical-disclaimer"
+  to = "/ru/"
+  status = 301
+[[redirects]]
+  from = "/es/legal/medical-disclaimer/"
+  to = "/es/"
+  status = 301
+[[redirects]]
+  from = "/es/legal/medical-disclaimer"
+  to = "/es/"
+  status = 301
+[[redirects]]
+  from = "/fr/legal/medical-disclaimer/"
+  to = "/fr/"
+  status = 301
+[[redirects]]
+  from = "/fr/legal/medical-disclaimer"
+  to = "/fr/"
+  status = 301
+[[redirects]]
+  from = "/ur/legal/medical-disclaimer/"
+  to = "/ur/"
+  status = 301
+[[redirects]]
+  from = "/ur/legal/medical-disclaimer"
+  to = "/ur/"
+  status = 301
+[[redirects]]
+  from = "/fa/legal/medical-disclaimer/"
+  to = "/fa/"
+  status = 301
+[[redirects]]
+  from = "/fa/legal/medical-disclaimer"
+  to = "/fa/"
+  status = 301
+[[redirects]]
+  from = "/tr/legal/medical-disclaimer/"
+  to = "/tr/"
+  status = 301
+[[redirects]]
+  from = "/tr/legal/medical-disclaimer"
+  to = "/tr/"
+  status = 301
+[[redirects]]
+  from = "/pt/legal/medical-disclaimer/"
+  to = "/pt/"
+  status = 301
+[[redirects]]
+  from = "/pt/legal/medical-disclaimer"
+  to = "/pt/"
+  status = 301
+
 # --- language 404 pages ---
 [[redirects]]
   from = "/ar/*"
