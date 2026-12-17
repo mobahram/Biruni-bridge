@@ -364,7 +364,7 @@ def sitemap():
             '- [How We Review Medical Cases: Report to Plan](https://birunibridge.com/en/how-we-review-cases/): Who reads your reports at Biruni University Hospital (specialty doctors and the multidisciplinary tumour board), the steps to a written proposed plan within 24 to 48 hours of a complete file, and how files sent on WhatsApp are handled.',
             '- [كيف نراجع الحالات الطبية: من التقرير إلى الخطة](https://birunibridge.com/ar/how-we-review-cases/): AR version.',
             '- [Doctors at Biruni University Hospital](https://birunibridge.com/en/doctors/): Eight doctors named in the official hospital brochures for cardiovascular surgery, oncology and endoscopic spine surgery, with their specialties. Also in ar, ru, fr, fa, ur, es, tr and pt.',
-            '- [CAR-T Therapy in Turkey with RIMQARTO®](https://birunibridge.com/en/car-t-cell-therapy-turkey/): RIMQARTO® (CD19, OVIST™ platform) through Biruni Cell Therapy with local GMP manufacturing; CRC01-01 phase 2 results: objective response 75.3%, complete response 67.1%.',
+            '- [CAR-T Therapy in Turkey with RIMQARTO®](https://birunibridge.com/en/car-t-cell-therapy-turkey/): RIMQARTO® (CD19, OVIS™ platform) through Biruni Cell Therapy with local GMP manufacturing; CRC01-01 phase 2 results: objective response 75.3%, complete response 67.1%.',
             '- [علاج CAR-T في تركيا بتقنية RIMQARTO®](https://birunibridge.com/ar/car-t-cell-therapy-turkey/): AR version.',
         ]) + '\n'
         save('llms.txt', t)

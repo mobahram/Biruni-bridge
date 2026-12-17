@@ -2,7 +2,7 @@
 from phase1_ar import SRC_NCI, SRC_ASTCT, SRC_NMDP, SRC_NCI_BMT, SRC_MFA, SRC_FDA_REMS, SRC_EBMT, SRC_TK_SA, SRC_TK_LY, SRC_FT_LY, SRC_DF_KE, SRC_HMPI, SRC_NICE
 SRC_NEWS = '<a href="/en/news/car-t-updates-october-2026/">Biruni Bridge: CAR-T updates, October 2026</a>'
 R = '<bdi dir="ltr">RIMQARTO®</bdi>'
-O = '<bdi dir="ltr">OVIST™</bdi>'
+O = '<bdi dir="ltr">OVIS™</bdi>'
 WA = '<a href="https://wa.me/905368425597" data-wa>+90 536 842 55 97</a>'
 EM = '<a href="mailto:info@birunibridge.com">info@birunibridge.com</a>'
 START = ('Send your reports on WhatsApp (' + WA + '), by email (' + EM + ') or through <a href="#form">the form</a>, and a coordinator who speaks your language will contact you. '

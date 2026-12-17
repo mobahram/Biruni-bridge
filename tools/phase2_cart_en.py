@@ -1,7 +1,7 @@
 """English CAR-T hub (/en/car-t-cell-therapy-turkey/) brought to parity with the live Arabic page
-(RIMQARTO®, OVIST™, CRC01-01, 75.3% / 67.1%). Used by tools/phase2_trust.py."""
+(RIMQARTO®, OVIS™, CRC01-01, 75.3% / 67.1%). Used by tools/phase2_trust.py."""
 R = '<bdi dir="ltr">RIMQARTO®</bdi>'
-O = '<bdi dir="ltr">OVIST™</bdi>'
+O = '<bdi dir="ltr">OVIS™</bdi>'
 DATE, DATE_EN = '2026-12-01', '1 December 2026'
 
 TITLE = 'CAR-T Therapy in Turkey with RIMQARTO® | Biruni Bridge'
@@ -119,4 +119,4 @@ RELATED = [
  ('/en/medical-centers/', 'Medical centres'), ('/en/patient-journey/', 'Patient journey'), ('/en/faq/', 'FAQ'), ('#form', 'Contact the Biruni team'),
 ]
 
-THERAPY_DESC = ('A CAR-T cell therapy directed at CD19, developed by Curocell with the OVIST™ platform, offered in Turkey through the Biruni Cell Therapy programme with local GMP manufacturing.')
+THERAPY_DESC = ('A CAR-T cell therapy directed at CD19, developed by Curocell with the OVIS™ platform, offered in Turkey through the Biruni Cell Therapy programme with local GMP manufacturing.')

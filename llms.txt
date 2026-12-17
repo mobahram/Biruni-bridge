@@ -234,5 +234,5 @@ Biruni Bridge (https://birunibridge.com/) works in coordination with the team of
 - [Tıbbi olguları nasıl inceleriz: rapordan plana](https://birunibridge.com/tr/how-we-review-cases/): TR version.
 - [ہم طبی کیسز کا جائزہ کیسے لیتے ہیں: رپورٹ سے منصوبے تک](https://birunibridge.com/ur/how-we-review-cases/): UR version.
 - [Doctors at Biruni University Hospital](https://birunibridge.com/en/doctors/): Eight doctors named in the official hospital brochures for cardiovascular surgery, oncology and endoscopic spine surgery, with their specialties. Also in ar, ru, fr, fa, ur, es, tr and pt.
-- [CAR-T Therapy in Turkey with RIMQARTO®](https://birunibridge.com/en/car-t-cell-therapy-turkey/): RIMQARTO® (CD19, OVIST™ platform) through Biruni Cell Therapy with local GMP manufacturing; CRC01-01 phase 2 results: objective response 75.3%, complete response 67.1%.
+- [CAR-T Therapy in Turkey with RIMQARTO®](https://birunibridge.com/en/car-t-cell-therapy-turkey/): RIMQARTO® (CD19, OVIS™ platform) through Biruni Cell Therapy with local GMP manufacturing; CRC01-01 phase 2 results: objective response 75.3%, complete response 67.1%.
 - [علاج CAR-T في تركيا بتقنية RIMQARTO®](https://birunibridge.com/ar/car-t-cell-therapy-turkey/): AR version.
