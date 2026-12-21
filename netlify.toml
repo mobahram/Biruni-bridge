@@ -18,14 +18,23 @@
   status = 301
   force = true
 
-# ALL COUNTRIES. Every visitor on every path gets a 404 whose body is /unavailable/index.html.
-# Includes /unavailable itself. Site files stay in the repo so this can be reversed later.
-# To reopen the site: restore the previous Turkey-only geo block (or delete this block) and push to main.
+# TURKEY ONLY. GeoIP country code TR (cookie override: nf_country=tr).
+# Visitors in Turkey get a 404 whose body is /unavailable/index.html. Everyone else falls through to the normal site.
+# To remove the block: delete this block and the unavailable/ folder, then push to main.
+[[redirects]]
+  from = "/unavailable"
+  to = "/unavailable/index.html"
+  status = 200
+[[redirects]]
+  from = "/unavailable/*"
+  to = "/unavailable/index.html"
+  status = 200
 [[redirects]]
   from = "/*"
   to = "/unavailable/index.html"
   status = 404
   force = true
+  conditions = {Country = ["tr"]}
 
 # --- root: send visitors to their browser language (fallback English) ---
 [[redirects]]
