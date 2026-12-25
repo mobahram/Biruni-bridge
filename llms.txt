@@ -222,6 +222,16 @@ Biruni Bridge (https://birunibridge.com/) works in coordination with the team of
 - [CAR-T and BMT in Turkey from Kenya](https://birunibridge.com/en/patients-from-kenya/): CAR-T, bone marrow transplant and cancer care in Turkey for patients from Kenya: visa and invitation letter, direct flights from Nairobi, and follow up.
 - [علاج CAR-T وزراعة النخاع في تركيا من كينيا](https://birunibridge.com/ar/patients-from-kenya/): AR version.
 
+- [Advanced Cancer Treatments in Turkey: 2026 Reference](https://birunibridge.com/en/advanced-cancer-treatments-turkey-reference/): December 2026 reference on CAR-T cell therapy, bone marrow transplant and cancer treatment in Turkey: what each is, who it suits and published costs.
+- [العلاجات المتقدمة للسرطان في تركيا: مرجع 2026](https://birunibridge.com/ar/advanced-cancer-treatments-turkey-reference/): AR version.
+- [Tratamientos avanzados del cáncer en Turquía: guía 2026](https://birunibridge.com/es/advanced-cancer-treatments-turkey-reference/): ES version.
+- [درمان‌های پیشرفته سرطان در ترکیه: مرجع ۲۰۲۶](https://birunibridge.com/fa/advanced-cancer-treatments-turkey-reference/): FA version.
+- [Современные методы лечения рака в Турции: справочник 2026](https://birunibridge.com/ru/advanced-cancer-treatments-turkey-reference/): RU version.
+- [Traitements avancés du cancer en Turquie : référence 2026](https://birunibridge.com/fr/advanced-cancer-treatments-turkey-reference/): FR version.
+- [Tratamentos avançados do câncer na Turquia: referência 2026](https://birunibridge.com/pt/advanced-cancer-treatments-turkey-reference/): PT version.
+- [Türkiye’de ileri kanser tedavileri: 2026 referansı](https://birunibridge.com/tr/advanced-cancer-treatments-turkey-reference/): TR version.
+- [ترکی میں کینسر کے جدید علاج: 2026 کا حوالہ](https://birunibridge.com/ur/advanced-cancer-treatments-turkey-reference/): UR version.
+
 ## Trust: doctors and how cases are reviewed
 
 - [How We Review Medical Cases: Report to Plan](https://birunibridge.com/en/how-we-review-cases/): Who reads your reports at Biruni University Hospital (specialty doctors and the multidisciplinary tumour board), the steps to a written proposed plan within 24 to 48 hours of a complete file, and how files sent on WhatsApp are handled.
